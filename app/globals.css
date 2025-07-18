@@ -1,0 +1,98 @@
+@import "tailwindcss";
+
+:root {
+  --width: 1550px;
+  --content-width: 1200px;
+
+  --white: #ffffff;
+  --black: #000000;
+  --text: #979694;
+  --accent: #bc060c;
+  --accent2: #f4e9c9;
+  --accentLight: #ffefe6;
+
+  --transition: all 0.5s ease-in-out;
+}
+
+.transition {
+  transition: var(--transition);
+}
+
+.anim {
+  animation: bounce2 1.5s linear infinite;
+  animation-direction: alternate;
+}
+
+@keyframes bounce2 {
+  0%,
+  100% {
+    right: 0px;
+  }
+  50% {
+    right: -20px;
+  }
+}
+
+*,
+*::before,
+*::after {
+  font-family: "Poppins", sans-serif;
+}
+
+.parent {
+  width: 100%;
+
+  .container {
+    max-width: var(--content-width);
+    width: 100%;
+    margin: 0 auto;
+    height: 100%;
+    padding: 0px 10px;
+  }
+}
+
+.btn {
+  padding: 10px 30px;
+  border-radius: 5px;
+  border: none;
+  background-color: var(--accent);
+  color: var(--white);
+  font-size: 1.1rem;
+  transition: var(--transition);
+  cursor: pointer;
+
+  &:hover {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+  }
+}
+
+
+
+.home-slider{
+
+  .swiper {
+    width: 100%;
+    height: 100%;
+  }
+  
+  .swiper-slide {
+    text-align: center;
+    font-size: 30px;
+    background: #444;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    padding-bottom: 60px;
+    font-weight: 700;
+    color: var(--white);
+  
+  }
+  
+
+}
+
+
+.swiper-pagination-bullet{
+  background: var(--accent) !important;
+}
