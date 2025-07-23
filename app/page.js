@@ -1,19 +1,23 @@
 import HomeMarquee from "@/components/HomeMarquee";
 import HomeSlider from "@/components/HomeSlider";
+import LangaugeToggle from "@/components/LangaugeToggle";
 import Image from "next/image";
 
 export default function Home() {
   const data = [
-    { img: "/residential.jpg", title: "Residential" },
-    { img: "/commercial.jpg", title: "commercial" },
-    { img: "/school.jpg", title: "school" },
-    { img: "/hospital.jpg", title: "hospital" },
-    { img: "/environment.jpg", title: "environment" },
-    { img: "/economic.jpg", title: "economic growth" },
+    { img: "/residential.jpg", title: "निवासी" },
+    { img: "/commercial.jpg", title: "व्यावसायिक" },
+    { img: "/school.jpg", title: "शाळा" },
+    { img: "/hospital.jpg", title: "हॉस्पिटल" },
+    { img: "/environment.jpg", title: "पर्यावरण" },
+    { img: "/economic.jpg", title: "आर्थिक विकास" },
   ];
 
   return (
     <>
+
+
+    <LangaugeToggle  addr="/home-en"/>
       <div className="mt-[55px]"></div>
 
       <HomeMarquee />

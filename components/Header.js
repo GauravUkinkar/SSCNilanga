@@ -6,7 +6,6 @@ import { useState } from "react";
 import { IoMenu } from "react-icons/io5";
 import { IoMdClose } from "react-icons/io";
 
-
 const Header = () => {
   const data = [
     {
@@ -19,7 +18,7 @@ const Header = () => {
     },
     {
       title: "Features",
-      link: "/fatures",
+      link: "/features",
     },
     {
       title: "Central Business District",
@@ -42,7 +41,12 @@ const Header = () => {
       <div className="parent h-[80px] bg-[var(--accent2)] fixed top-0 left-0 z-50">
         <div className="container flex items-center justify-between !max-w-[var(--width)]  ">
           <Link href="/">
-            <Image src={"/logo.png"} width={80} height={50} alt="Smart city logo"/>
+            <Image
+              src={"/logo.png"}
+              width={80}
+              height={50}
+              alt="Smart city logo"
+            />
           </Link>
 
           <Link href={"/"} className="flex flex-col items-center">
@@ -80,33 +84,14 @@ const Header = () => {
             );
           })}
         </div>
-
       </div>
-
-0
 
       <div className="flex fixed right-0 top-[160px] items-center bg-[var(--accent)] px-4 py-2 gap-2 !pl-0 anim rounded-l-lg">
-        <Image src={'/logo.png'} width={50} height={80} alt="Smart city logo" />
-        <p className="text-base/4 text-white ">Enquire <br/> Now</p>
+        <Image src={"/logo.png"} width={50} height={80} alt="Smart city logo" />
+        <p className="text-base/4 text-white ">
+          Enquire <br /> Now
+        </p>
       </div>
-
-
-
-
-
-
-
-
-
-      <div className="flex fixed right-[20px] bottom-[50px] items-center bg-[var(--accent)] p-1 rounded-lg">
-        <Image src={'/language.png'} width={40} height={80} alt="Smart city logo" />
-      </div>
-
-
-
-
-
-
     </>
   );
 };
