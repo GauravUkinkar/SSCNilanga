@@ -1,7 +1,9 @@
+import HeaderMarthi from "@/components/HeaderMarathi";
 import HomeMarquee from "@/components/HomeMarquee";
 import HomeSlider from "@/components/HomeSlider";
 import LangaugeToggle from "@/components/LangaugeToggle";
 import Image from "next/image";
+
 
 export default function Home() {
   const data = [
@@ -15,9 +17,10 @@ export default function Home() {
 
   return (
     <>
+      <HeaderMarthi />
 
 
-    <LangaugeToggle  addr="/home-en"/>
+      <LangaugeToggle addr="/home-en" />
       <div className="mt-[55px]"></div>
 
       <HomeMarquee />

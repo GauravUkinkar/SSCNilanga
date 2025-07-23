@@ -1,3 +1,4 @@
+import Header from "@/components/Header";
 import HomeMarquee from "@/components/HomeMarquee";
 import HomeSlider from "@/components/HomeSlider";
 import LangaugeToggle from "@/components/LangaugeToggle";
@@ -15,9 +16,9 @@ export default function Home() {
 
   return (
     <>
+      <Header />
 
-
-    <LangaugeToggle  addr="/"/>
+      <LangaugeToggle addr="/" />
       <div className="mt-[55px]"></div>
 
       <HomeMarquee />

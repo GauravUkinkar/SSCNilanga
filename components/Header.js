@@ -10,27 +10,27 @@ const Header = () => {
   const data = [
     {
       title: "Home",
-      link: "/",
+      link: "/home-en",
     },
     {
       title: "About Us",
-      link: "/about",
+      link: "/about-en",
     },
     {
       title: "Features",
-      link: "/features",
+      link: "/features-en",
     },
     {
       title: "Central Business District",
-      link: "/cbd",
+      link: "/centralbuisnessdistrcit-en",
     },
     {
       title: "News",
-      link: "/news",
+      link: "/news-en",
     },
     {
       title: "Contact Us",
-      link: "/contact",
+      link: "/contact-en",
     },
   ];
 
@@ -66,9 +66,8 @@ const Header = () => {
       </div>
 
       <div
-        className={`w-full h-[calc(100vh-80px)] transition fixed top-[80px] ${
-          nav ? "right-0" : "-right-full"
-        } z-50 bg-white flex items-center justify-center `}
+        className={`w-full h-[calc(100vh-80px)] transition fixed top-[80px] ${nav ? "right-0" : "-right-full"
+          } z-50 bg-white flex items-center justify-center `}
       >
         <div className="flex flex-col justify-center items-center">
           {data.map((item, index) => {
