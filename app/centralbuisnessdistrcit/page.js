@@ -1,10 +1,13 @@
 import React from "react";
 import LangaugeToggle from "@/components/LangaugeToggle";
 import Image from "next/image";
+import FooterMarathi from "@/components/FooterMarathi";
+import HeaderMarthi from "@/components/HeaderMarathi";
 
 const centralbuisnessdistrcit = () => {
   return (
     <>
+      <HeaderMarthi />
       <LangaugeToggle addr="/centralbuisnessdistrcit-en" />
       <div className="mt-[60px]"></div>
       <h1 className="text-5xl text-center font-bold mt-[120px] mb-[40px]">
@@ -153,6 +156,7 @@ const centralbuisnessdistrcit = () => {
           </div>
         </div>
       </div>
+      <FooterMarathi />
     </>
   );
 };

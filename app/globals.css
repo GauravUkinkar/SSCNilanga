@@ -80,9 +80,9 @@
     display: flex;
     justify-content: center;
     align-items: end;
-    padding-bottom: 60px;
     font-weight: 700;
     color: var(--white);
+    position: relative;
   }
 }
 
@@ -95,13 +95,11 @@
   display: grid;
   grid-template-columns: 2fr 2fr 2fr 3fr;
   gap: 1rem;
- 
 
   .footer-col {
     border-right: 1px solid white;
     height: 100%;
     padding: 0px 10px;
-
 
     &:nth-child(1) {
       display: flex;
@@ -113,10 +111,7 @@
   }
 
   .footer-col:last-child {
-    
     border-right: none !important;
-
-   
   }
 }
 
@@ -126,57 +121,49 @@
   }
 }
 
-
 @media only screen and (max-width: 900px) {
   .footer-middle {
     grid-template-columns: 1fr;
   }
 
   .footer-col:last-child {
-    
     flex-direction: column !important;
-
-   
   }
 
-  .footer-col{
+  .footer-col {
     border-right: none !important;
     border-bottom: 1px solid white !important;
   }
 }
 
-
-.content-p{
-  line-height:30px;
-  color:var(--text);
+.content-p {
+  line-height: 30px;
+  color: var(--text);
   text-align: justify;
 }
 
-
-ul{
-  position:  relative;
+ul {
+  position: relative;
   left: 25px;
 
-
-  li{
-    line-height:30px;
-    color:var(--text);
+  li {
+    line-height: 30px;
+    color: var(--text);
     text-align: justify;
     position: relative;
     margin: 10px 0px;
 
-    &::before{
+    &::before {
       content: "";
       display: block;
       height: 20px;
       aspect-ratio: 1;
-      background: url("../public/check.png") center center ;
+      background: url("../public/check.png") center center;
       background-size: contain;
       background-repeat: no-repeat;
       position: absolute;
       top: 5px;
       left: -12%;
-
     }
   }
 }

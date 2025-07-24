@@ -1,3 +1,4 @@
+import Footer from "@/components/Footer";
 import HomeSlider from "@/components/HomeSlider";
 import LangaugeToggle from "@/components/LangaugeToggle";
 import Image from "next/image";
@@ -201,6 +202,7 @@ const Features = () => {
           </div>
         </div>
       </div>
+      <Footer />
     </>
   );
 };

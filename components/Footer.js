@@ -89,19 +89,27 @@ const Footer = () => {
             </div>
 
             <div className="flex flex-col footer-col gap-2">
-              <h2 className="text-xl font-[700] text-white text-center">Site Office</h2>
-              <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Nilanga</h3>
-              <p className="text-white">Shree Swami Samarth Smart City Nilanga, Latur- 413521</p>
+              <h2 className="text-xl font-[700] text-white text-center">Branch Office</h2>
+              <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Latur</h3>
+              <p className="text-white">Office no. 9/10, Ishaan Square,
+                Baarshi Ring Road, Latur -413521</p>
             </div>
+
+
+
 
             <div className="flex  footer-col gap-2">
               <div className="flex flex-col gap-2">
-              <h2 className="text-xl font-[700] text-white text-center">Site Office</h2>
-              <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Nilanga</h3>
-              <p className="text-white">Shree Swami Samarth Smart City Nilanga, Latur- 413521</p>
+                <h2 className="text-xl font-[700] text-white text-center">Head Office</h2>
+                <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Pune</h3>
+                <p className="text-white">1016, Nyati Empress,
+                  Viman Nagar, Pune- 411014</p>
               </div>
-             <div className="flex items-center justify-center p-4 rounded-lg bg-white">
-             <Image src={'/nvm logo.png'} alt="NVM Infratech logo" width={186} height={147}/> </div> 
+
+
+
+              <div className="flex items-center justify-center p-4 rounded-lg bg-white">
+                <Image src={'/nvm logo.png'} alt="NVM Infratech logo" width={186} height={147} /> </div>
             </div>
 
           </div>

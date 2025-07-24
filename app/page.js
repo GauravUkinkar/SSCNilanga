@@ -1,6 +1,7 @@
+import FooterMarathi from "@/components/FooterMarathi";
 import HeaderMarthi from "@/components/HeaderMarathi";
 import HomeMarquee from "@/components/HomeMarquee";
-import HomeSlider from "@/components/HomeSlider";
+import HomeSliderMarathi from "@/components/HomeSliderMarathi";
 import LangaugeToggle from "@/components/LangaugeToggle";
 import Image from "next/image";
 
@@ -24,7 +25,8 @@ export default function Home() {
       <div className="mt-[55px]"></div>
 
       <HomeMarquee />
-      <HomeSlider />
+      <HomeSliderMarathi />
+
 
       <div className="parent min-h-[600px] mt-8 ">
         <div className="container grid grid-cols-1  sm:grid-cols-2 lg:grid-cols-3 ">
@@ -49,6 +51,7 @@ export default function Home() {
           ))}
         </div>
       </div>
+      <FooterMarathi />
     </>
   );
 }

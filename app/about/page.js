@@ -1,3 +1,5 @@
+import FooterMarathi from "@/components/FooterMarathi";
+import HeaderMarthi from "@/components/HeaderMarathi";
 import LangaugeToggle from "@/components/LangaugeToggle";
 import Image from "next/image";
 import React from "react";
@@ -6,6 +8,7 @@ import React from "react";
 const About = () => {
   return (
     <>
+      <HeaderMarthi />
 
       <LangaugeToggle addr="/about-en" />
 
@@ -73,7 +76,7 @@ const About = () => {
 
 
 
-
+      <FooterMarathi />
 
 
     </>

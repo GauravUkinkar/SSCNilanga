@@ -1,3 +1,5 @@
+import Footer from "@/components/Footer";
+import Header from "@/components/Header";
 import LangaugeToggle from "@/components/LangaugeToggle";
 import Image from "next/image";
 import React from "react";
@@ -6,6 +8,7 @@ import React from "react";
 const About = () => {
   return (
     <>
+      <Header />
 
       <LangaugeToggle addr="/about" />
 
@@ -59,6 +62,7 @@ const About = () => {
           </div>
         </div>
       </div >
+      <Footer />
 
 
 
