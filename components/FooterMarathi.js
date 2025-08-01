@@ -86,7 +86,7 @@ const FooterMarathi = () => {
             <Link href="https://maps.app.goo.gl/8U4wMYC5hdDzdhTL9" target="_blank" className="flex flex-col footer-col gap-2   ">
               <h2 className="text-xl font-[700] text-white text-center">साईट ऑफिस</h2>
               <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >निलंगा</h3>
-              <p className="text-white">श्री स्वामी समर्थ स्मार्ट सिटी निलंगा, लातूर- ४१३५२१</p>
+              <p className="text-white text-center">श्री स्वामी समर्थ स्मार्ट सिटी निलंगा, लातूर- ४१३५२१</p>
             </Link>
 
 
@@ -95,7 +95,7 @@ const FooterMarathi = () => {
             <Link href="https://maps.app.goo.gl/QuQuMunxpbsLfWV47" target="_blank" className="flex flex-col footer-col gap-2">
               <h2 className="text-xl font-[700] text-white text-center">शाखा कार्यालय</h2>
               <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >लातूर</h3>
-              <p className="text-white">ऑफिस नं. ९/१०, ईशान स्क्वेअर,
+              <p className="text-white text-center">ऑफिस नं. ९/१०, ईशान स्क्वेअर,
                 बार्शी रिंग रोड, लातूर-४१३५१२</p>
             </Link>
 
@@ -106,7 +106,7 @@ const FooterMarathi = () => {
               <Link href="https://maps.app.goo.gl/gBMkN1fby53vQSVE6" target="_blank" className="flex flex-col gap-2">
                 <h2 className="text-xl font-[700] text-white text-center">मुख्य कार्यालय</h2>
                 <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >पुणे</h3>
-                <p className="text-white">१०१६, न्याती इम्प्रेस,
+                <p className="text-white text-center">१०१६, न्याती इम्प्रेस,
                   विमान नगर, पुणे- ४११०१४</p>
               </Link>
 

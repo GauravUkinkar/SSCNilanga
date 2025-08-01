@@ -86,7 +86,7 @@ const Footer = () => {
             <Link href="https://maps.app.goo.gl/8U4wMYC5hdDzdhTL9" target="_blank" className="flex flex-col footer-col gap-2   ">
               <h2 className="text-xl font-[700] text-white text-center">Site Office</h2>
               <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Nilanga</h3>
-              <p className="text-white">Shree Swami Samarth Smart City Nilanga, Latur- 413521</p>
+              <p className="text-white text-center">Shree Swami Samarth Smart City Nilanga, Latur- 413521</p>
             </Link>
 
 
@@ -94,7 +94,7 @@ const Footer = () => {
             <Link href="https://maps.app.goo.gl/QuQuMunxpbsLfWV47" target="_blank" className="flex flex-col footer-col gap-2">
               <h2 className="text-xl font-[700] text-white text-center">Branch Office</h2>
               <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Latur</h3>
-              <p className="text-white">Office no. 9/10, Ishaan Square,
+              <p className="text-white text-center">Office no. 9/10, Ishaan Square,
                 Baarshi Ring Road, Latur -413521</p>
             </Link>
 
@@ -109,7 +109,7 @@ const Footer = () => {
               <Link href="https://maps.app.goo.gl/gBMkN1fby53vQSVE6" target="_blank" className="flex flex-col gap-2">
                 <h2 className="text-xl font-[700] text-white text-center">Head Office</h2>
                 <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Pune</h3>
-                <p className="text-white">1016, Nyati Empress,
+                <p className="text-white text-center">1016, Nyati Empress,
                   Viman Nagar, Pune- 411014</p>
               </Link>
 

@@ -1,3 +1,4 @@
+import Footer from '@/components/Footer'
 import Header from '@/components/Header'
 import LangaugeToggle from '@/components/LangaugeToggle'
 import Image from 'next/image'
@@ -30,6 +31,31 @@ const contact = () => {
 
 
                     </div>
+                    <div className="grid grid-cols-2 text-center mb-8">
+                        <div>
+                            <h2 className="text-xl font-bold">Download E-Brochure</h2>
+                            <p className="text-gray-500">Click the link below to download E-brochure</p>
+                        </div>
+                        <div>
+                            <h2 className="text-xl font-bold">Virtual Tour</h2>
+                            <p className="text-gray-500">Click the link below to download E-brochure</p>
+                        </div>
+                    </div>
+                    <div className="grid grid-cols-1 md:grid-cols-2 gap-6 pb-5">
+
+                        <div className="bg-white p-3 rounded-xl shadow flex ">
+                            <Image src="/contact-5.jpg" alt="Brochure" width={300} height={200} />
+                            <div className="flex flex-col gap-10 px-5">
+                                <h3 className="mt-4 font-semibold text-lg">Smart City Nilanga E-Brochure</h3>
+                                <button className="btn">Download</button>
+                            </div>
+                        </div>
+
+
+                        <div className="bg-white p-6 rounded-xl shadow flex items-center justify-center text-[#692c27] text-2xl font-bold">
+                            Coming Soon...
+                        </div>
+                    </div>
 
 
                 </div>
@@ -37,6 +63,7 @@ const contact = () => {
             <div>
 
             </div>
+            <Footer />
         </>
     )
 }
