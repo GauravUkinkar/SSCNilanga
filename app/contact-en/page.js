@@ -52,7 +52,7 @@ const contact = () => {
                         </div>
 
 
-                        <div className="bg-white p-6 rounded-xl shadow flex items-center justify-center text-[#692c27] text-2xl font-bold">
+                        <div className="bg-white p-6 rounded-xl shadow flex items-center justify-center text-[#bc060c] text-2xl font-bold">
                             Coming Soon...
                         </div>
                     </div>
