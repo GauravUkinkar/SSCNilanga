@@ -82,41 +82,55 @@ const Footer = () => {
                 info@smartcitynilanga.com
               </Link>
             </div>
-            <div className="flex flex-col footer-col gap-2   ">
+
+            <Link href="https://maps.app.goo.gl/8U4wMYC5hdDzdhTL9" target="_blank" className="flex flex-col footer-col gap-2   ">
               <h2 className="text-xl font-[700] text-white text-center">Site Office</h2>
               <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Nilanga</h3>
               <p className="text-white">Shree Swami Samarth Smart City Nilanga, Latur- 413521</p>
-            </div>
+            </Link>
 
-            <div className="flex flex-col footer-col gap-2">
+
+
+            <Link href="https://maps.app.goo.gl/QuQuMunxpbsLfWV47" target="_blank" className="flex flex-col footer-col gap-2">
               <h2 className="text-xl font-[700] text-white text-center">Branch Office</h2>
               <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Latur</h3>
               <p className="text-white">Office no. 9/10, Ishaan Square,
                 Baarshi Ring Road, Latur -413521</p>
-            </div>
+            </Link>
+
+
 
 
 
 
             <div className="flex  footer-col gap-2">
-              <div className="flex flex-col gap-2">
+
+
+              <Link href="https://maps.app.goo.gl/gBMkN1fby53vQSVE6" target="_blank" className="flex flex-col gap-2">
                 <h2 className="text-xl font-[700] text-white text-center">Head Office</h2>
                 <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Pune</h3>
                 <p className="text-white">1016, Nyati Empress,
                   Viman Nagar, Pune- 411014</p>
-              </div>
+              </Link>
 
 
 
-              <div className="flex items-center justify-center p-4 rounded-lg bg-white">
-                <Image src={'/nvm logo.png'} alt="NVM Infratech logo" width={186} height={147} /> </div>
+
+              <Link href="https://nvminfratech.com/" target="_blank" className="flex items-center justify-center p-4 rounded-lg bg-white">
+                <Image src={'/nvm logo.png'} alt="NVM Infratech logo" width={186} height={147} /> </Link>
             </div>
 
           </div>
 
           <div className="flex items-center justify-between py-4 mt-4 text-xs w-full text-white border-t-1 ">
             <p>©Copyrights reserved</p>
-            <p>Terms & Conditions</p>
+            <Link href="/termsandcondition">
+
+
+
+              <p>Terms & Conditions</p>
+            </Link>
+
           </div>
         </div>
       </div>

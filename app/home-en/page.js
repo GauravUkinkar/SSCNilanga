@@ -18,10 +18,11 @@ export default function Home() {
   return (
     <>
       <Header />
-      <HomeMarquee />
+
 
       <LangaugeToggle addr="/" />
       <div className="mt-[55px]"></div>
+      <HomeMarquee />
 
       <HomeSlider />
 

@@ -14,7 +14,7 @@ const Blogcard = (props) => {
             <p className='mb-4'>
                 {(props.des || "").slice(0, 100)}{(props.des || "").length > 100 && "..."}
             </p>
-            <Link href={props.link ? props.link : ""} className="btn w-fit">{props.linkText}</Link>
+            <Link href={props.link ? props.link : ""} className="btn w-fit">{props.linkText}ReadMore</Link>
 
         </div >
     )
