@@ -21,7 +21,7 @@ export default function Home() {
 
 
       <LangaugeToggle addr="/" />
-      <div className="mt-[55px]"></div>
+      <div className="mt-[80px]"></div>
       <HomeMarquee />
 
       <HomeSlider />

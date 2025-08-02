@@ -32,9 +32,10 @@ const Footer = () => {
   return (
     <>
       <div className="parent bg-[#692C27] ">
-        <div className="container">
+        <div className="container !max-w-[1400px]">
+          {/* first Row */}
           <div className="flex justify-between items-center py-8   ">
-            <div className="flex items-center ">
+            <div className="flex items-center mb-4 ">
               <Image
                 src={"/logo.png"}
                 width={80}
@@ -59,8 +60,11 @@ const Footer = () => {
               ))}
             </div>
           </div>
-          <div className="footer-middle ">
-            <div className="footer-col">
+
+          {/* second Row */}
+
+          <div className="w-full gap-1 flex justify-between ">
+            <div className="footer-col w-[23%]">
               <Link
                 href={"tel:+917050705078"}
                 target="_blank"
@@ -83,54 +87,74 @@ const Footer = () => {
               </Link>
             </div>
 
-            <Link href="https://maps.app.goo.gl/8U4wMYC5hdDzdhTL9" target="_blank" className="flex flex-col footer-col gap-2   ">
-              <h2 className="text-xl font-[700] text-white text-center">Site Office</h2>
-              <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Nilanga</h3>
-              <p className="text-white text-center">Shree Swami Samarth Smart City Nilanga, Latur- 413521</p>
+            <Link
+              href="https://maps.app.goo.gl/8U4wMYC5hdDzdhTL9"
+              target="_blank"
+              className="flex flex-col footer-col gap-2 w-[23%]   "
+            >
+              <h2 className="text-xl font-[700] text-white text-center">
+                Site Office
+              </h2>
+              <h3 className="text-lg font-[700] text-[#f79b1c] text-center">
+                Nilanga
+              </h3>
+              <p className="text-white text-center">
+                Shree Swami Samarth Smart City Nilanga, Latur- 413521
+              </p>
             </Link>
 
-
-
-            <Link href="https://maps.app.goo.gl/QuQuMunxpbsLfWV47" target="_blank" className="flex flex-col footer-col gap-2">
-              <h2 className="text-xl font-[700] text-white text-center">Branch Office</h2>
-              <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Latur</h3>
-              <p className="text-white text-center">Office no. 9/10, Ishaan Square,
-                Baarshi Ring Road, Latur -413521</p>
+            <Link
+              href="https://maps.app.goo.gl/QuQuMunxpbsLfWV47"
+              target="_blank"
+              className="flex flex-col footer-col gap-2 w-[23%]"
+            >
+              <h2 className="text-xl font-[700] text-white text-center">
+                Branch Office
+              </h2>
+              <h3 className="text-lg font-[700] text-[#f79b1c] text-center">
+                Latur
+              </h3>
+              <p className="text-white text-center">
+                Office no. 9/10, Ishaan Square, Baarshi Ring Road, Latur -413521
+              </p>
             </Link>
 
-
-
-
-
-
-            <div className="flex  footer-col gap-2">
-
-
-              <Link href="https://maps.app.goo.gl/gBMkN1fby53vQSVE6" target="_blank" className="flex flex-col gap-2">
-                <h2 className="text-xl font-[700] text-white text-center">Head Office</h2>
-                <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >Pune</h3>
-                <p className="text-white text-center">1016, Nyati Empress,
-                  Viman Nagar, Pune- 411014</p>
+            <div className="flex  footer-col gap-2 w-[31%]">
+              <Link
+                href="https://maps.app.goo.gl/gBMkN1fby53vQSVE6"
+                target="_blank"
+                className="flex flex-col gap-2"
+              >
+                <h2 className="text-xl font-[700] text-white text-center">
+                  Head Office
+                </h2>
+                <h3 className="text-lg font-[700] text-[#f79b1c] text-center">
+                  Pune
+                </h3>
+                <p className="text-white text-center">
+                  1016, Nyati Empress, Viman Nagar, Pune- 411014
+                </p>
               </Link>
 
+              <Link
+                href="https://nvminfratech.com/"
+                target="_blank"
+                className="flex aspect-square bg-white rounded-md !h-full items-center justify-center relative "
+              >
+                <Image src={"/nvm logo.png"} alt="NVM Infratech logo" fill />
+              </Link>
 
-
-
-              <Link href="https://nvminfratech.com/" target="_blank" className="flex items-center justify-center p-4 rounded-lg bg-white">
-                <Image src={'/nvm logo.png'} alt="NVM Infratech logo" width={186} height={147} /> </Link>
             </div>
-
+            
           </div>
+
+          {/* third row */}
 
           <div className="flex items-center justify-between py-4 mt-4 text-xs w-full text-white border-t-1 ">
             <p>©Copyrights reserved</p>
             <Link href="/termsandcondition">
-
-
-
               <p>Terms & Conditions</p>
             </Link>
-
           </div>
         </div>
       </div>

@@ -1,23 +1,26 @@
+
+
 import axios from "axios";
 
 const axiosInstance = axios.create({
-    baseURL: "https://tomcat.diwise.in/DiwiseInAdminPanel",
+    baseURL: "http://192.168.1.10:8080",
 });
 
-// Add response interceptor to handle auth errors
-// axiosInstance.interceptors.response.use(
-//     (response) => response,
-//     (error) => {
-//         if (error.response?.status === 401) {
-//             useAuthStore.getState().logout();
-//         }
-//         return Promise.reject(error);
-//     }
-// );
 
-export const fetchBlogs = async () => {
+export const getAllBlogs = async () => {
     try {
         const response = await axiosInstance.get("/blog/getallblogs");
+        return response.data;
+    } catch (error) {
+        throw error.response?.data || error;
+    }
+};
+
+
+
+export const getByTitle = async (title) => {
+    try {
+        const response = await axiosInstance.get("/blog/getByTitle?title=" + title);
         return response.data;
     } catch (error) {
         throw error.response?.data || error;

@@ -22,7 +22,7 @@ export default function Home() {
 
 
       <LangaugeToggle addr="/home-en" />
-      <div className="mt-[55px]"></div>
+      <div className="mt-[80px]"></div>
 
       <HomeMarquee />
       <HomeSliderMarathi />

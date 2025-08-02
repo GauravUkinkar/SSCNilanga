@@ -47,23 +47,28 @@ const HeaderMarthi = () => {
       <div className="parent h-[80px] bg-[var(--accent2)] fixed top-0 left-0 z-50">
         <div className="container flex items-center justify-between !max-w-[var(--width)]  ">
           <Link href="/">
-            <Image
-              src={"/logo.png"}
-              width={80}
-              height={50}
-              alt="Smart city logo"
-            />
+
+            <div className="w-[50px] sm:w-[60px] md:w-[80px] aspect-[8/5] relative">
+
+              <Image
+                src={"/logo.png"}
+                fill
+                alt="Smart city logo"
+              />
+            </div>
+
+
           </Link>
 
           <Link href={"/"} className="flex flex-col items-center">
-            <h2 className="text-2xl font-[700] text-[var(--accent)] ">
+            <h2 className="text-sm sm:text-lg md:text-4xl font-[700] text-[var(--accent)] ">
               श्री. स्वामी समर्थ स्मार्ट सिटी, निलंगा
             </h2>
             <p className="font-[600]">आपल्या मनातली स्वप्ननगरी!</p>
           </Link>
 
           <span
-            className="text-5xl text-[var(--accent)] cursor-pointer "
+            className="  text-3xl md:text-5xl text-[var(--accent)] cursor-pointer "
             onClick={() => setNav(!nav)}
           >
             {!nav ? <IoMenu /> : <IoMdClose />}

@@ -37,7 +37,7 @@ const Features = () => {
       </div>
 
       <div className="parent py-4 ">
-        <div className="container !max-w-[1000px] flex flex-col lg:flex-row ">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row  gap-8">
           <div className="w-full flex flex-col justify-center items-center">
             <Image src="/feature2.jpg" alt="About" width={500} height={400} />
           </div>
@@ -77,7 +77,7 @@ const Features = () => {
       </div>
 
       <div className="parent py-4 ">
-        <div className="container !max-w-[1000px] flex flex-col lg:flex-row ">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row gap-8 ">
           <div className="w-full flex flex-col justify-center items-center">
             <Image src="/feature4.jpg" alt="About" width={500} height={400} />
           </div>
@@ -121,7 +121,7 @@ const Features = () => {
       </div>
 
       <div className="parent py-4 ">
-        <div className="container !max-w-[1000px] flex flex-col lg:flex-row ">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row  gap-8">
           <div className="w-full flex flex-col justify-center items-center">
             <Image src="/feature6.jpg" alt="About" width={500} height={400} />
           </div>

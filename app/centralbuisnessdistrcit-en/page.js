@@ -38,7 +38,7 @@ const centralbuisnessdistrcit = () => {
       </div>
 
       <div className="parent py-4 ">
-        <div className="container !max-w-[1000px] flex flex-col lg:flex-row  ">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row gap-8 ">
           <div className="w-full flex flex-col justify-center items-center">
             <Image src="/cbd2.jpg" alt="CBD" width={500} height={400} />
           </div>
@@ -86,7 +86,7 @@ const centralbuisnessdistrcit = () => {
       </div>
 
       <div className="parent py-4">
-        <div className="container !max-w-[1000px] flex flex-col lg:flex-row ">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row gap-8 ">
           <div className="w-full flex flex-col justify-center items-center">
             <Image src="/cbd4.jpg" alt="CBD" width={500} height={400} />
           </div>
@@ -131,7 +131,7 @@ const centralbuisnessdistrcit = () => {
       </div>
 
       <div className="parent py-4">
-        <div className="container !max-w-[1000px] flex flex-col lg:flex-row gap-6">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row gap-8">
           <div className="w-full flex flex-col justify-center items-center">
             <Image src="/cbd6.jpg" alt="CBD" width={500} height={400} />
           </div>
