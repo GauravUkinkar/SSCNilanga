@@ -32,16 +32,16 @@ const FooterMarathi = () => {
   return (
     <>
       <div className="parent bg-[#692C27] ">
-        <div className="container">
-          <div className="flex justify-between items-center py-8   ">
-            <div className="flex items-center ">
+        <div className="container !max-w-[1400px]  ">
+          <div className="flex-col flex justify-center items-center py-8 lg:flex lg:justify-between    ">
+            <div className="flex items-center mb-4 justify-center gap-4 lg:items-start">
               <Image
                 src={"/logo.png"}
                 width={80}
                 height={80}
                 alt="Smart city logo"
               />
-              <h2 className="text-3xl font-bold text-[var(--accent2)]">
+              <h2 className="text-2xl font-bold text-[var(--accent2)] lg:text-3xl">
 
                 श्री स्वामी समर्थ स्मार्ट सिटी, निलंगा
               </h2>
@@ -60,14 +60,15 @@ const FooterMarathi = () => {
               ))}
             </div>
           </div>
-          <div className="footer-middle ">
-            <div className="footer-col">
+          <div className="w-full grid grid-cols-1 lg:grid-cols-4 gap-6 py-8 px-4 bg-[#6b2c24] text-white ">
+            <div className="footer-col flex flex-col gap-4 w-full lg:items-start items-center border-r-0 lg:border-r-1 border-gray-300">
               <Link
                 href={"tel:+917050705078"}
-                target="_blank"
+                // target="_blank"
                 className="flex items-center text-white gap-2 "
+                style={{fontSize: '14px'}}
               >
-                <div className="icon border text-lg aspect-square rounded-full h-[30px] flex items-center justify-center ">
+                <div className="icon border text-lg aspect-square rounded-full h-[30px] flex items-center justify-center">
                   <IoCall />
                 </div>
                 7050705078
@@ -76,6 +77,7 @@ const FooterMarathi = () => {
                 href={"mailto:info@smartcitynilanga.com"}
                 target="_blank"
                 className="flex items-center text-white gap-2"
+                style={{fontSize: '14px'}}
               >
                 <div className="icon border text-lg aspect-square rounded-full h-[30px] flex items-center justify-center ">
                   <IoMailOpenOutline />
@@ -83,7 +85,7 @@ const FooterMarathi = () => {
                 info@smartcitynilanga.com
               </Link>
             </div>
-            <Link href="https://maps.app.goo.gl/8U4wMYC5hdDzdhTL9" target="_blank" className="flex flex-col footer-col gap-2   ">
+            <Link href="https://maps.app.goo.gl/8U4wMYC5hdDzdhTL9" target="_blank" className="flex flex-col footer-col gap-2 border-r-0 lg:border-r-1 border-gray-300   ">
               <h2 className="text-xl font-[700] text-white text-center">साईट ऑफिस</h2>
               <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >निलंगा</h3>
               <p className="text-white text-center">श्री स्वामी समर्थ स्मार्ट सिटी निलंगा, लातूर- ४१३५२१</p>
@@ -92,7 +94,7 @@ const FooterMarathi = () => {
 
 
 
-            <Link href="https://maps.app.goo.gl/QuQuMunxpbsLfWV47" target="_blank" className="flex flex-col footer-col gap-2">
+            <Link href="https://maps.app.goo.gl/QuQuMunxpbsLfWV47" target="_blank" className="flex flex-col footer-col gap-2 border-r-0 lg:border-r-1 border-gray-300">
               <h2 className="text-xl font-[700] text-white text-center">शाखा कार्यालय</h2>
               <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >लातूर</h3>
               <p className="text-white text-center">ऑफिस नं. ९/१०, ईशान स्क्वेअर,
@@ -102,8 +104,8 @@ const FooterMarathi = () => {
 
 
 
-            <div className="flex  footer-col gap-2">
-              <Link href="https://maps.app.goo.gl/gBMkN1fby53vQSVE6" target="_blank" className="flex flex-col gap-2">
+            <div className="flex  footer-col gap-2 w-full lg:flex-row flex-col items-center lg:items-start justify-between">
+              <Link href="https://maps.app.goo.gl/gBMkN1fby53vQSVE6" target="_blank" className="flex flex-col gap-2 ">
                 <h2 className="text-xl font-[700] text-white text-center">मुख्य कार्यालय</h2>
                 <h3 className="text-lg font-[700] text-[#f79b1c] text-center" >पुणे</h3>
                 <p className="text-white text-center">१०१६, न्याती इम्प्रेस,
@@ -120,7 +122,9 @@ const FooterMarathi = () => {
 
           <div className="flex items-center justify-between py-4 mt-4 text-xs w-full text-white border-t-1 ">
             <p>©Copyrights reserved</p>
-            <p>Terms & Conditions</p>
+              <Link href="/termsandcondition">
+              <p>Terms & Conditions</p>
+            </Link>
           </div>
         </div>
       </div>

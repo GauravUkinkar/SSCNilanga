@@ -32,21 +32,21 @@ const Footer = () => {
   return (
     <>
       <div className="parent bg-[#692C27] ">
-        <div className="container !max-w-[1400px]">
+        <div className="container !max-w-[1400px]  ">
           {/* first Row */}
-          <div className="flex justify-between items-center py-8   ">
-            <div className="flex items-center mb-4 ">
+          <div className="flex-col flex justify-center items-center py-8 lg:flex lg:justify-between   ">
+            <div className="flex items-center mb-4 justify-center gap-4 lg:items-start">
               <Image
                 src={"/logo.png"}
                 width={80}
                 height={80}
                 alt="Smart city logo"
               />
-              <h2 className="text-3xl font-bold text-[var(--accent2)]">
+              <h2 className="text-2xl font-bold text-[var(--accent2)]  lg:text-3xl">
                 Shri Swami Samarth Smart City,Nilanga
               </h2>
             </div>
-            <div className="flex gap-4">
+            <div className="flex gap-4 ">
               {Links.map((item, index) => (
                 <Link
                   target="_blank"
@@ -63,12 +63,13 @@ const Footer = () => {
 
           {/* second Row */}
 
-          <div className="w-full gap-1 flex justify-between ">
-            <div className="footer-col w-[23%]">
+          <div className="w-full grid grid-cols-1 lg:grid-cols-4 gap-6 py-8 px-4 bg-[#6b2c24] text-white ">
+            <div className="footer-col flex flex-col gap-4 w-full lg:items-start items-center border-r-0 lg:border-r-1 border-gray-300">
               <Link
                 href={"tel:+917050705078"}
-                target="_blank"
-                className="flex items-center text-white gap-2 "
+                // target="_blank"
+                className="flex items-center text-white gap-2  "
+                style={{fontSize: '14px'}}
               >
                 <div className="icon border text-lg aspect-square rounded-full h-[30px] flex items-center justify-center ">
                   <IoCall />
@@ -78,7 +79,8 @@ const Footer = () => {
               <Link
                 href={"mailto:info@smartcitynilanga.com"}
                 target="_blank"
-                className="flex items-center text-white gap-2"
+                className="flex items-center text-white gap-2 "
+                style={{fontSize: '14px'}}
               >
                 <div className="icon border text-lg aspect-square rounded-full h-[30px] flex items-center justify-center ">
                   <IoMailOpenOutline />
@@ -90,7 +92,7 @@ const Footer = () => {
             <Link
               href="https://maps.app.goo.gl/8U4wMYC5hdDzdhTL9"
               target="_blank"
-              className="flex flex-col footer-col gap-2 w-[23%]   "
+              className="flex flex-col footer-col gap-2  w-full border-r-0 lg:border-r-1 border-gray-300"
             >
               <h2 className="text-xl font-[700] text-white text-center">
                 Site Office
@@ -106,7 +108,7 @@ const Footer = () => {
             <Link
               href="https://maps.app.goo.gl/QuQuMunxpbsLfWV47"
               target="_blank"
-              className="flex flex-col footer-col gap-2 w-[23%]"
+              className="flex flex-col footer-col gap-2 w-full border-r-0 lg:border-r-1 border-gray-300"
             >
               <h2 className="text-xl font-[700] text-white text-center">
                 Branch Office
@@ -119,7 +121,7 @@ const Footer = () => {
               </p>
             </Link>
 
-            <div className="flex  footer-col gap-2 w-[31%]">
+            <div className="flex  footer-col gap-2 w-full lg:flex-row flex-col items-center lg:items-start justify-between">
               <Link
                 href="https://maps.app.goo.gl/gBMkN1fby53vQSVE6"
                 target="_blank"
@@ -139,9 +141,9 @@ const Footer = () => {
               <Link
                 href="https://nvminfratech.com/"
                 target="_blank"
-                className="flex aspect-square bg-white rounded-md !h-full items-center justify-center relative "
+                className="flex w-[100px] aspect-square bg-white rounded-md !h-full items-center justify-center relative "
               >
-                <Image src={"/nvm logo.png"} alt="NVM Infratech logo" fill />
+                <Image src={"/nvm logo.png"} alt="NVM Infratech logo" fill  className="w-full h-full  object-contain" />
               </Link>
 
             </div>

@@ -13,7 +13,7 @@ const page = () => {
 
     const [data, setData] = React.useState({});
     const [loading, setLoading] = React.useState(false);
-    const params = useParams(); // ✅ This is how to get route params in client components
+    const params = useParams(); 
     const id = params?.id;
 
 
