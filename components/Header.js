@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { IoMenu } from "react-icons/io5";
 import { IoMdClose } from "react-icons/io";
-import Popup from "./popup";
+
 
 
 
@@ -38,10 +38,7 @@ const Header = () => {
   ];
 
   const [nav, setNav] = useState(false);
-  const [isPopupOpen, setIsPopupOpen] = useState(false); // Add popup state
-
-  const handleEnquireClick = () => setIsPopupOpen(true);
-  const handlePopupClose = () => setIsPopupOpen(false);
+  const handleEnquireClick = () => window.dispatchEvent(new CustomEvent('openEnquirePopup'));
 
   return (
     <>
@@ -107,9 +104,7 @@ const Header = () => {
       </div>
 
     
-      {isPopupOpen && (
-        <Popup isOpen={isPopupOpen} onClose={handlePopupClose} />
-      )}
+
     </>
   );
 };

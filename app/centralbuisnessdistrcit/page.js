@@ -1,3 +1,4 @@
+"use client";
 import React from "react";
 import LangaugeToggle from "@/components/LangaugeToggle";
 import Image from "next/image";
@@ -31,7 +32,7 @@ const centralbuisnessdistrcit = () => {
                 <li> एमएसएमई (लघुउद्योग) क्लस्टर</li>
               </ul>
 
-              <button className="btn">आमचे सहकारी</button>
+              <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
             </div>
           </div>
         </div>
@@ -59,7 +60,7 @@ const centralbuisnessdistrcit = () => {
                 <li> पशुसंवर्धन व दुग्ध व्यवसाय केंद्र</li>
               </ul>
 
-              <button className="btn">आमचे सहकारी</button>
+              <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
             </div>
           </div>
         </div>
@@ -80,7 +81,7 @@ const centralbuisnessdistrcit = () => {
               <li>MSEB कार्यालय</li>
             </ul>
 
-            <button className="btn">आमचे सहकारी</button>
+            <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
           </div>
         </div>
       </div>
@@ -101,7 +102,7 @@ const centralbuisnessdistrcit = () => {
                 <li> मनोरंजन</li>
               </ul>
 
-              <button className="btn">आमचे सहकारी</button>
+              <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
             </div>
           </div>
         </div>
@@ -126,7 +127,7 @@ const centralbuisnessdistrcit = () => {
               </li>
             </ul>
 
-            <button className="btn">आमचे सहकारी</button>
+            <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
           </div>
         </div>
       </div>
@@ -152,7 +153,7 @@ const centralbuisnessdistrcit = () => {
               </li>
             </ul>
 
-            <button className="btn">आमचे सहकारी</button>
+            <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
           </div>
         </div>
       </div>

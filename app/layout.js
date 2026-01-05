@@ -1,6 +1,7 @@
 
 
 import "./globals.css";
+import Popup from "@/components/popup";
 
 
 export const metadata = {
@@ -24,8 +25,7 @@ export default function RootLayout({ children }) {
         />
       </head>
       <body>
-
-
+        <Popup />
 
         {children}
 

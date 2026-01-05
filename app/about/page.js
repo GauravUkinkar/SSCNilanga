@@ -1,3 +1,4 @@
+"use client";
 import FooterMarathi from "@/components/FooterMarathi";
 import HeaderMarthi from "@/components/HeaderMarathi";
 import LangaugeToggle from "@/components/LangaugeToggle";

@@ -3,9 +3,14 @@ import { Swiper, SwiperSlide } from "swiper/react";
 
 import "swiper/css";
 import "swiper/css/pagination";
+import Slider1 from "../public/sliderf1.jpg";
+import Slider2 from "../public/sliderf2.jpg";
+import Slider3 from "../public/sliderf3.jpg";
+import Slider4 from "../public/sliderf4.jpg";
 
 // import required modules
 import { Autoplay, Pagination } from "swiper/modules";
+import Image from "next/image";
 
 const HomeSlider2 = () => {
   return (
@@ -24,8 +29,8 @@ const HomeSlider2 = () => {
         className="mySwiper"
       >
         <SwiperSlide >
-          <img
-            src="/sliderf1.Jpg"
+          <Image
+          source={Slider1.src}
             alt="Slider 1"
             className="w-full h-full object-Cover  "
           />
@@ -33,24 +38,24 @@ const HomeSlider2 = () => {
 
         </SwiperSlide>
         <SwiperSlide>
-          <img
-            src="/sliderf2.Jpg"
+          <Image
+            source={Slider2}
             alt="Slider 2"
             className="w-full h-full object-cover"
           />
           <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">A wise investment that will yield returns in the future.</div>
         </SwiperSlide>
         <SwiperSlide>
-          <img
-            src="/sliderf3.jpg"
+          <Image
+            source={Slider3}
             alt="Slider 3"
             className="w-full h-full object-cover"
           />
           <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">A city crafted with your child`s future at its heart.</div>
         </SwiperSlide>
         <SwiperSlide>
-          <img
-            src="/sliderf4.jpg"
+          <Image
+            source={Slider4}
             alt="Slider 4"
             className="w-full h-full object-cover"
           />

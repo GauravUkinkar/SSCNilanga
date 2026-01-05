@@ -12,7 +12,7 @@ const News = () => {
 
 
   const [data , setData] = React.useState([]);
-  const [loading , setLoading] = React.useState([]);
+  const [loading , setLoading] = React.useState(false);
 
 
 

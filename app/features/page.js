@@ -1,3 +1,4 @@
+"use client";
 import FooterMarathi from "@/components/FooterMarathi";
 import HeaderMarathi from "@/components/HeaderMarathi";
 import HomeSlider from "@/components/HomeSlider";
