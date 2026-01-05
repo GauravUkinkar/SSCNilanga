@@ -5,6 +5,9 @@ import Link from "next/link";
 import { useState } from "react";
 import { IoMenu } from "react-icons/io5";
 import { IoMdClose } from "react-icons/io";
+import Popup from "./popup";
+
+
 
 const Header = () => {
   const data = [
@@ -35,6 +38,10 @@ const Header = () => {
   ];
 
   const [nav, setNav] = useState(false);
+  const [isPopupOpen, setIsPopupOpen] = useState(false); // Add popup state
+
+  const handleEnquireClick = () => setIsPopupOpen(true);
+  const handlePopupClose = () => setIsPopupOpen(false);
 
   return (
     <>
@@ -90,12 +97,19 @@ const Header = () => {
         </div>
       </div>
 
-      <div className="flex fixed right-0 top-[160px] items-center bg-[var(--accent)] px-4 py-2 gap-2 !pl-0 anim rounded-l-lg">
+      <div className="flex fixed right-0 top-[160px] items-center bg-[var(--accent)] px-4 py-2 gap-2 !pl-0 anim rounded-l-lg cursor-pointer"
+        onClick={handleEnquireClick}
+      >
         <Image src={"/logo.png"} width={50} height={80} alt="Smart city logo" />
         <p className="text-base/4 text-white ">
           Enquire <br /> Now
         </p>
       </div>
+
+    
+      {isPopupOpen && (
+        <Popup isOpen={isPopupOpen} onClose={handlePopupClose} />
+      )}
     </>
   );
 };

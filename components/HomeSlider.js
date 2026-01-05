@@ -23,7 +23,7 @@ const HomeSlider = () => {
         modules={[Autoplay, Pagination]}
         className="mySwiper"
       >
-        <SwiperSlide >
+        <SwiperSlide>
           <img
             src="/SliderH1.Jpg"
             alt="Slider 1"

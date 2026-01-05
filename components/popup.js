@@ -2,7 +2,7 @@
 import React, { useState } from 'react'
 
 
-const popupmarathi = () => {
+const Popup = () => {
     const [isOpen, setIsOpen] = useState(false);
     const togglePopup = () => setIsOpen(!isOpen);
     return (
@@ -94,4 +94,4 @@ const popupmarathi = () => {
     )
 }
 
-export default popupmarathi
+export default Popup
