@@ -86,7 +86,7 @@ const contact = () => {
                                     <div className="flex flex-col gap-4 px-2 md:px-5 items-center">
                                         <h3 className="font-semibold text-lg">Smart City Nilanga E-Brochure</h3>
                                         <Link
-                                            href="https://drive.google.com/file/d/1AtJbf7xXjKXuH09gItgXDwcZT5Nr3aIn/view"
+                                            href="https://drive.google.com/file/d/1hReg_DFOCihNhE3dC8AHJJdQH7BTCe-S/view"
                                             target='_blank'
                                             className="btn w-fit mx-auto md:mx-0"
                                         >

@@ -89,7 +89,7 @@ const contact = () => {
                     <h3 className="font-semibold text-lg">स्मार्ट सिटी निलंगा
                       ई-ब्रोशर</h3>
                     <Link
-                      href="https://drive.google.com/file/d/1AtJbf7xXjKXuH09gItgXDwcZT5Nr3aIn/view"
+                      href="https://drive.google.com/file/d/1hReg_DFOCihNhE3dC8AHJJdQH7BTCe-S/view"
                       target='_blank'
                       className="btn w-fit mx-auto md:mx-0"
                     >

@@ -2,7 +2,6 @@ import FooterMarathi from "@/components/FooterMarathi";
 import HeaderMarthi from "@/components/HeaderMarathi";
 import HomeMarquee from "@/components/HomeMarquee";
 import HomeSliderMarathi from "@/components/HomeSliderMarathi";
-import LangaugeToggle from "@/components/LangaugeToggle";
 import Image from "next/image";
 
 
@@ -22,7 +21,6 @@ export default function Home() {
 
 
 
-      <LangaugeToggle addr="/home-en" />
       <div className="mt-[80px]"></div>
 
       <HomeMarquee />

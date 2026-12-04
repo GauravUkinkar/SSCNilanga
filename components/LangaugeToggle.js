@@ -1,18 +1,45 @@
+
 "use client";
-import Image from 'next/image'
-import Link from 'next/link'
-import React from 'react'
 
-const LangaugeToggle = ({addr}) => {
+import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+const LangaugeToggle = () => {
+  const pathname = usePathname();
+
+  const getLanguageUrl = () => {
+    if (pathname === "/") {
+      return "/home-en";
+    }
+
+    if (pathname === "/home-en") {
+      return "/";
+    }
+
+    // English to Marathi
+    if (pathname.endsWith("-en")) {
+      return pathname.replace(/-en$/, "");
+    }
+
+    // Marathi to English
+    return `${pathname}-en`;
+  };
+
   return (
-    <div>
-        <Link href={addr? addr : "/"} className="flex z-[1000] fixed right-[20px] bottom-[50px] cursor-pointer items-center bg-[var(--accent)] p-1 rounded-lg"   >
-        <Image src={'/language.png'} width={40} height={80} alt="Smart city logo" />
-      
-      </Link>
+    <Link
+      href={getLanguageUrl()}
+      className="flex items-center justify-center bg-[var(--accent)] p-1 rounded-lg cursor-pointer"
+      aria-label="Change language"
+    >
+      <Image
+        src="/language.png"
+        width={40}
+        height={40}
+        alt="Change language"
+      />
+    </Link>
+  );
+};
 
-    </div>
-  )
-}
-
-export default LangaugeToggle
+export default LangaugeToggle;

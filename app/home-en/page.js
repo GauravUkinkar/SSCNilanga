@@ -3,7 +3,6 @@ import Footer from "@/components/Footer";
 import Header from "@/components/Header";
 import HomeMarquee from "@/components/HomeMarquee";
 import HomeSlider from "@/components/HomeSlider";
-import LangaugeToggle from "@/components/LangaugeToggle";
 import Image from "next/image";
 
 export default function Home() {
@@ -21,7 +20,6 @@ export default function Home() {
       <Header />
 
 
-      <LangaugeToggle addr="/" />
       <div className="mt-[80px]"></div>
       <HomeMarquee />
 

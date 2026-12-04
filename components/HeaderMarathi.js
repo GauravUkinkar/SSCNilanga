@@ -96,10 +96,10 @@ const HeaderMarthi = () => {
         </div>
       </div>
 
-      <div className="flex fixed right-0 top-[160px] items-center bg-[var(--accent)] px-4 py-2 gap-2 !pl-0 anim rounded-l-lg cursor-pointer" onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))}>
+      <div className="flex fixed right-0 top-[160px] items-center bg-[var(--accent)] px-4 py-2 gap-2 !pl-0 anim rounded-l-lg cursor-pointer" onClick={() => window.dispatchEvent(new CustomEvent("openMarathiPopup"))}>
         <Image src={"/logo.png"} width={50} height={80} alt="Smart city logo" />
         <p className="text-base/4 text-white ">
-          Enquire <br /> Now
+          चौकशी <br /> करा
         </p>
       </div>
     </>

@@ -1,9 +1,9 @@
 "use client"
 import React, { useState, useEffect } from 'react'
-import LangaugeToggle from './LangaugeToggle';
 
 
-const popup_en = ({ isOpen: isOpenProp, onClose }) => {
+
+const PopupEn = ({ isOpen: isOpenProp, onClose, onLanguageChange }) => {
   const [isOpen, setIsOpen] = useState(false);
 
   useEffect(() => {
@@ -12,11 +12,15 @@ const popup_en = ({ isOpen: isOpenProp, onClose }) => {
     }
   }, [isOpenProp]);
 
-  useEffect(() => {
-    const openHandler = () => setIsOpen(true);
-    window.addEventListener("openEnquirePopup", openHandler);
-    return () => window.removeEventListener("openEnquirePopup", openHandler);
-  }, []);
+useEffect(() => {
+  const openHandler = () => setIsOpen(true);
+
+  window.addEventListener("openEnglishPopup", openHandler);
+
+  return () => {
+    window.removeEventListener("openEnglishPopup", openHandler);
+  };
+}, []);
 
   const closePopup = () => {
     setIsOpen(false);
@@ -28,8 +32,9 @@ const popup_en = ({ isOpen: isOpenProp, onClose }) => {
 
     return (
       <>
-      <LangaugeToggle addr="/popup"/>
-      <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex justify-center items-start pt-[110px] z-40" onClick={closePopup}>
+      
+
+      <div className="fixed inset-0 bg-black/60 backdrop-blur-sm flex justify-center items-start pt-[110px] z-[1100]" onClick={closePopup}>
         <div className="bg-[#fbe3d3] rounded-lg w-full max-w-[480px] max-h-[calc(100vh-160px)] overflow-y-auto relative shadow-xl py-6 px-6 sm:px-8 mx-4 mt-6" onClick={(e) => e.stopPropagation()}>
 
           <button
@@ -103,4 +108,4 @@ const popup_en = ({ isOpen: isOpenProp, onClose }) => {
 
 }
 
-export default popup_en
+export default PopupEn;

@@ -38,7 +38,8 @@ const Header = () => {
   ];
 
   const [nav, setNav] = useState(false);
-  const handleEnquireClick = () => window.dispatchEvent(new CustomEvent('openEnquirePopup'));
+  const handleEnquireClick = () =>
+    window.dispatchEvent(new CustomEvent("openEnglishPopup"));
 
   return (
     <>
@@ -102,9 +103,6 @@ const Header = () => {
           Enquire <br /> Now
         </p>
       </div>
-
-    
-
     </>
   );
 };

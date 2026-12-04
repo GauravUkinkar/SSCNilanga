@@ -32,7 +32,13 @@ const Features = () => {
               <li> सीसीटीव्ही निगराणीखाली, सुरक्षित व नियंत्रित सिंगल गेट एंट्रएंन्स </li>
               <li> केंद्रित नियंत्रण कक्ष </li>
             </ul>
-            <button className="btn">आमचे सहकारी</button>
+<button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
           </div>
         </div>
       </div>
@@ -53,7 +59,13 @@ const Features = () => {
                 <li> Fनॅच्युरल व्हेंटिलेशन असलेले उत्तम व आरोग्यदायी वातावरण</li>
                 <li> भव्य आणि निसर्गरम्य वॉकिंग ट्रॅक</li>
               </ul>
-              <button className="btn">आमचे सहकारी</button>
+              <button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
             </div>
           </div>
         </div>
@@ -72,7 +84,13 @@ const Features = () => {
               <li> रेनवॉटर हार्वेस्टिंग </li>
               <li> आपत्ती व्यवस्थापन आणि भूकंपरोधक व्यवस्थेने सुसज्ज </li>
             </ul>
-            <button className="btn">आमचे सहकारी</button>
+            <button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
           </div>
         </div>
       </div>
@@ -94,7 +112,13 @@ const Features = () => {
               <li> वॉली बॉल</li>
               <li> क्रिकेट</li>
             </ul>
-            <button className="btn">आमचे सहकारी</button>
+            <button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
           </div>
         </div>
       </div>
@@ -116,7 +140,13 @@ const Features = () => {
               <li>योगा </li>
               <li>स्विमिंग पूल </li>
             </ul>
-            <button className="btn">आमचे सहकारी</button>
+            <button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
           </div>
         </div>
       </div>
@@ -134,7 +164,13 @@ const Features = () => {
               <li> इलेक्ट्रिक वाहतूक व चार्जिंग स्टेशन </li>
               <li> सेंट्रल बिसनेस डिस्ट्रिक्ट डेव्हलपमेंट निलंगा शहरातील पहिले असे नियोजित सर्वसमावेशक बिसनेस सेन्टर </li>
             </ul>
-            <button className="btn">आमचे सहकारी</button>
+            <button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
           </div>
         </div>
       </div>
@@ -152,7 +188,13 @@ const Features = () => {
               <li> राष्ट्रीय महामार्गाला लागून असे बिसनेस डिस्ट्रिक्ट </li>
               <li> हेलिपॅड </li>
             </ul>
-            <button className="btn">आमचे सहकारी</button>
+            <button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
           </div>
         </div>
       </div>
