@@ -1,3 +1,4 @@
+
 "use client";
 import { Swiper, SwiperSlide } from "swiper/react";
 
@@ -28,38 +29,48 @@ const HomeSlider2 = () => {
         modules={[Autoplay, Pagination]}
         className="mySwiper"
       >
-        <SwiperSlide >
-          <Image
-          source={Slider1.src}
-            alt="Slider 1"
-            className="w-full h-full object-Cover  "
-          />
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">Yes, here peace and prosperity coexist!</div>
-
-        </SwiperSlide>
         <SwiperSlide>
           <Image
-            source={Slider2}
+            src={Slider1}
+            alt="Slider 1"
+            className="w-full h-full object-cover"
+          />
+          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10">
+            Yes, here peace and prosperity coexist!
+          </div>
+        </SwiperSlide>
+
+        <SwiperSlide>
+          <Image
+            src={Slider2}
             alt="Slider 2"
             className="w-full h-full object-cover"
           />
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">A wise investment that will yield returns in the future.</div>
+          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10">
+            A wise investment that will yield returns in the future.
+          </div>
         </SwiperSlide>
+
         <SwiperSlide>
           <Image
-            source={Slider3}
+            src={Slider3}
             alt="Slider 3"
             className="w-full h-full object-cover"
           />
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">A city crafted with your child`s future at its heart.</div>
+          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10">
+            A city crafted with your child`s future at its heart.
+          </div>
         </SwiperSlide>
+
         <SwiperSlide>
           <Image
-            source={Slider4}
+            src={Slider4}
             alt="Slider 4"
             className="w-full h-full object-cover"
           />
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">Advanced healthcare facility at your doorstep.</div>
+          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10">
+            Advanced healthcare facility at your doorstep.
+          </div>
         </SwiperSlide>
       </Swiper>
     </div>
