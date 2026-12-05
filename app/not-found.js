@@ -34,7 +34,7 @@ export default function NotFound() {
     <>
       <Header />
 
-      <main className="min-h-[65vh] flex items-center justify-center bg-[#F4E9C9] px-5 py-16">
+      <main className="min-h-[65vh] flex items-center justify-center bg-white px-5 py-16">
         <div className="max-w-2xl w-full text-center">
 
           {/* Error Code */}
@@ -72,7 +72,7 @@ export default function NotFound() {
 
       {/* Language Toggle */}
       <div className="fixed bottom-5 right-5 z-[999]">
-        <LangaugeToggle />
+      
       </div>
     </>
   );
