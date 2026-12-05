@@ -32,7 +32,15 @@ const centralbuisnessdistrcit = () => {
                 <li> MSME Cluster </li>
               </ul>
 
-              <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">Partner with us</button>
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
+            >
+              Partner with us
+            </button>
             </div>
           </div>
         </div>
@@ -60,11 +68,19 @@ const centralbuisnessdistrcit = () => {
                 <li> Center for Animal Husbandry and Dairying.</li>
               </ul>
 
-              <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">Partner with us</button>
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
+            >
+              Partner with us
+            </button>
             </div>
           </div>
         </div>
-      </div >
+      </div>
 
       <div className="parent py-4 bg-[var(--accentLight)]">
         <div className="container !max-w-[1000px] flex flex-col lg:flex-row-reverse ">
@@ -81,7 +97,15 @@ const centralbuisnessdistrcit = () => {
               <li>MSEB Office</li>
             </ul>
 
-            <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">Partner with us</button>
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
+            >
+              Partner with us
+            </button>
           </div>
         </div>
       </div>
@@ -102,7 +126,15 @@ const centralbuisnessdistrcit = () => {
                 <li> Amusement parks </li>
               </ul>
 
-              <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">Partner with us</button>
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
+            >
+              Partner with us
+            </button>
             </div>
           </div>
         </div>
@@ -126,7 +158,15 @@ const centralbuisnessdistrcit = () => {
               <li> CSR Enablement Center </li>
             </ul>
 
-            <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">Partner with us</button>
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
+            >
+              Partner with us
+            </button>
           </div>
         </div>
       </div>
@@ -147,7 +187,15 @@ const centralbuisnessdistrcit = () => {
               <li> Employment and Skill Development – Finishing Schools </li>
             </ul>
 
-            <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">Partner with us</button>
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
+            >
+              Partner with us
+            </button>
           </div>
         </div>
       </div>

@@ -32,7 +32,13 @@ const centralbuisnessdistrcit = () => {
                 <li> एमएसएमई (लघुउद्योग) क्लस्टर</li>
               </ul>
 
-              <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
+<button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
             </div>
           </div>
         </div>
@@ -60,7 +66,13 @@ const centralbuisnessdistrcit = () => {
                 <li> पशुसंवर्धन व दुग्ध व्यवसाय केंद्र</li>
               </ul>
 
-              <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
+<button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
             </div>
           </div>
         </div>
@@ -81,7 +93,13 @@ const centralbuisnessdistrcit = () => {
               <li>MSEB कार्यालय</li>
             </ul>
 
-            <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
+<button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
           </div>
         </div>
       </div>
@@ -102,7 +120,13 @@ const centralbuisnessdistrcit = () => {
                 <li> मनोरंजन</li>
               </ul>
 
-              <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
+<button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
             </div>
           </div>
         </div>
@@ -117,17 +141,19 @@ const centralbuisnessdistrcit = () => {
             <h2 className="text-2xl font-bold">सहयोगी विकाससाठी इको-सिस्टम</h2>
 
             <ul>
-              <li> चेंबर ऑफ कॉमर्स
-              </li>
-              <li>बँका आणि वित्तीय संस्था
-              </li>
-              <li> प्रदर्शन आणि अधिवेशन केंद्र
-              </li>
-              <li> सीएसआर सक्षमीकरणासाठी केंद्र
-              </li>
+              <li> चेंबर ऑफ कॉमर्स</li>
+              <li>बँका आणि वित्तीय संस्था</li>
+              <li> प्रदर्शन आणि अधिवेशन केंद्र</li>
+              <li> सीएसआर सक्षमीकरणासाठी केंद्र</li>
             </ul>
 
-            <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
+<button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
           </div>
         </div>
       </div>
@@ -141,19 +167,20 @@ const centralbuisnessdistrcit = () => {
             <h2 className="text-2xl font-bold"> व्यावसायिक शिक्षण </h2>
 
             <ul>
-              <li> कौशल्य विकास आणि रोजगारक्षम शिक्षण
-              </li>
-              <li> संस्कृती आणि ललित कला अकादमी
-              </li>
-              <li> नाट्यप्रशिक्षण केंद्र व स्कूल ऑफ ड्रामा
-              </li>
-              <li> स्पर्धा प्रवेश परीक्षा मार्गदर्शन केंद्रे
-              </li>
-              <li> उद्योजकता विकास केंद्र
-              </li>
+              <li> कौशल्य विकास आणि रोजगारक्षम शिक्षण</li>
+              <li> संस्कृती आणि ललित कला अकादमी</li>
+              <li> नाट्यप्रशिक्षण केंद्र व स्कूल ऑफ ड्रामा</li>
+              <li> स्पर्धा प्रवेश परीक्षा मार्गदर्शन केंद्रे</li>
+              <li> उद्योजकता विकास केंद्र</li>
             </ul>
 
-            <button onClick={() => window.dispatchEvent(new CustomEvent('openEnquirePopup'))} className="btn">आमचे सहकारी</button>
+<button
+  type="button"
+  className="btn"
+  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+>
+  आमचे सहकारी
+</button>
           </div>
         </div>
       </div>
