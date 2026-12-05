@@ -63,16 +63,16 @@ const FooterMarathi = () => {
                   rel="noopener noreferrer"
                   aria-label={`Social media ${index + 1}`}
                   className="
-                    group relative
                     flex items-center justify-center
-                    h-[40px] w-[40px]
-                    rounded-full border-2
+                    border-2 text-xl
                     bg-white
-                    text-xl
+                    aspect-square rounded-full
+                    h-[40px] w-[40px]
                     transition-all duration-300 ease-in-out
                     hover:-translate-y-2
                     hover:scale-110
-                    hover:shadow-xl
+                    hover:text-white
+                    hover:shadow-lg
                     active:scale-95
                   "
                   style={{
