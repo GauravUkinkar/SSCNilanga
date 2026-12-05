@@ -21,14 +21,12 @@ export default function NotFound() {
         description:
           "The page you are looking for might have been removed, had its name changed, or is temporarily unavailable.",
         button: "Back to Home",
-        footer: "Smart City Nilanga",
       }
     : {
         title: "अरेरे! पेज सापडले नाही",
         description:
           "तुम्ही शोधत असलेले पेज काढून टाकले असावे, त्याचे नाव बदलले असावे किंवा ते सध्या उपलब्ध नसावे.",
         button: "मुख्यपृष्ठावर जा",
-        footer: "स्मार्ट सिटी निलंगा",
       };
 
   return (
@@ -36,7 +34,7 @@ export default function NotFound() {
       {/* Language-based Header */}
       {isEnglish ? <Header /> : <HeaderMarathi />}
 
-      <main className="min-h-[65vh] flex items-center justify-center bg-white px-5 py-16">
+      <main className="min-h-[65vh] flex items-center justify-center bg-white px-5 py-24">
         <div className="max-w-2xl w-full text-center">
 
           <h1 className="text-[120px] md:text-[200px] leading-none font-extrabold text-[#BC060C]">
