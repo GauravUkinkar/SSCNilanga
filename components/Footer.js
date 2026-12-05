@@ -1,4 +1,6 @@
+
 "use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import React from "react";
@@ -32,10 +34,12 @@ const Footer = () => {
 
   return (
     <>
-      <div className="parent bg-[#692C27] ">
-        <div className="container !max-w-[1400px]  ">
-          {/* first Row */}
-          <div className="flex-col flex justify-center items-center py-8 lg:flex lg:justify-between   ">
+      <div className="parent bg-[#692C27]">
+        <div className="container !max-w-[1400px]">
+
+          {/* First Row */}
+          <div className="flex-col flex justify-center items-center py-8 lg:flex lg:justify-between">
+
             <div className="flex items-center mb-4 justify-center gap-4 lg:items-start">
               <Image
                 src={"/logo.png"}
@@ -43,18 +47,46 @@ const Footer = () => {
                 height={80}
                 alt="Smart city logo"
               />
-              <h2 className="text-2xl font-bold text-[var(--accent2)]  lg:text-3xl">
+
+              <h2 className="text-2xl font-bold text-[var(--accent2)] lg:text-3xl">
                 Shri Swami Samarth Smart City,Nilanga
               </h2>
             </div>
-            <div className="flex gap-4 ">
+
+            {/* Social Media Icons */}
+            <div className="flex gap-4">
               {Links.map((item, index) => (
                 <Link
                   target="_blank"
+                  rel="noopener noreferrer"
                   key={index}
                   href={item.Link}
-                  className="flex items-center justify-center border-2 text-xl bg-white aspect-square rounded-full h-[40px]"
-                  style={{ borderColor: item.color, color: item.color }}
+                  className="
+                    flex items-center justify-center
+                    border-2 text-xl
+                    bg-white
+                    aspect-square rounded-full
+                    h-[40px] w-[40px]
+                    transition-all duration-300 ease-in-out
+                    hover:-translate-y-2
+                    hover:scale-110
+                    hover:text-white
+                    hover:shadow-lg
+                    active:scale-95
+                  "
+                  style={{
+                    borderColor: item.color,
+                    color: item.color,
+                    "--social-color": item.color,
+                  }}
+                  onMouseEnter={(e) => {
+                    e.currentTarget.style.backgroundColor = item.color;
+                    e.currentTarget.style.color = "#ffffff";
+                  }}
+                  onMouseLeave={(e) => {
+                    e.currentTarget.style.backgroundColor = "#ffffff";
+                    e.currentTarget.style.color = item.color;
+                  }}
                 >
                   {item.icon}
                 </Link>
@@ -62,78 +94,92 @@ const Footer = () => {
             </div>
           </div>
 
-          {/* second Row */}
+          {/* Second Row */}
+          <div className="w-full grid grid-cols-1 lg:grid-cols-4 gap-6 py-8 px-4 bg-[#6b2c24] text-white">
 
-          <div className="w-full grid grid-cols-1 lg:grid-cols-4 gap-6 py-8 px-4 bg-[#6b2c24] text-white ">
+            {/* Contact */}
             <div className="footer-col flex flex-col gap-4 w-full lg:items-start items-center border-r-0 lg:border-r-1 border-gray-300">
+
               <Link
                 href={"tel:+917050705078"}
-                // target="_blank"
-                className="flex items-center text-white gap-2  "
-                style={{fontSize: '14px'}}
+                className="flex items-center text-white gap-2"
+                style={{ fontSize: "14px" }}
               >
-                <div className="icon border text-lg aspect-square rounded-full h-[30px] flex items-center justify-center ">
+                <div className="icon border text-lg aspect-square rounded-full h-[30px] flex items-center justify-center">
                   <IoCall />
                 </div>
                 7050705078
               </Link>
+
               <Link
                 href={"mailto:info@smartcitynilanga.com"}
-                target="_blank"
-                className="flex items-center text-white gap-2 "
-                style={{fontSize: '14px'}}
+                className="flex items-center text-white gap-2"
+                style={{ fontSize: "14px" }}
               >
-                <div className="icon border text-lg aspect-square rounded-full h-[30px] flex items-center justify-center ">
+                <div className="icon border text-lg aspect-square rounded-full h-[30px] flex items-center justify-center">
                   <IoMailOpenOutline />
                 </div>
                 info@smartcitynilanga.com
               </Link>
             </div>
 
+            {/* Site Office */}
             <Link
               href="https://maps.app.goo.gl/8U4wMYC5hdDzdhTL9"
               target="_blank"
-              className="flex flex-col footer-col gap-2  w-full border-r-0 lg:border-r-1 border-gray-300"
+              rel="noopener noreferrer"
+              className="flex flex-col footer-col gap-2 w-full border-r-0 lg:border-r-1 border-gray-300"
             >
               <h2 className="text-xl font-[700] text-white text-center">
                 Site Office
               </h2>
+
               <h3 className="text-lg font-[700] text-[#f79b1c] text-center">
                 Nilanga
               </h3>
+
               <p className="text-white text-center">
                 Shree Swami Samarth Smart City Nilanga, Latur- 413521
               </p>
             </Link>
 
+            {/* Branch Office */}
             <Link
               href="https://maps.app.goo.gl/QuQuMunxpbsLfWV47"
               target="_blank"
+              rel="noopener noreferrer"
               className="flex flex-col footer-col gap-2 w-full border-r-0 lg:border-r-1 border-gray-300"
             >
               <h2 className="text-xl font-[700] text-white text-center">
                 Branch Office
               </h2>
+
               <h3 className="text-lg font-[700] text-[#f79b1c] text-center">
                 Latur
               </h3>
+
               <p className="text-white text-center">
                 Office no. 9/10, Ishaan Square, Baarshi Ring Road, Latur -413521
               </p>
             </Link>
 
-            <div className="flex  footer-col gap-2 w-full lg:flex-row flex-col items-center lg:items-start justify-between">
+            {/* Head Office */}
+            <div className="flex footer-col gap-2 w-full lg:flex-row flex-col items-center lg:items-start justify-between">
+
               <Link
                 href="https://maps.app.goo.gl/gBMkN1fby53vQSVE6"
                 target="_blank"
+                rel="noopener noreferrer"
                 className="flex flex-col gap-2"
               >
                 <h2 className="text-xl font-[700] text-white text-center">
                   Head Office
                 </h2>
+
                 <h3 className="text-lg font-[700] text-[#f79b1c] text-center">
                   Pune
                 </h3>
+
                 <p className="text-white text-center">
                   1016, Nyati Empress, Viman Nagar, Pune- 411014
                 </p>
@@ -142,23 +188,28 @@ const Footer = () => {
               <Link
                 href="https://nvminfratech.com/"
                 target="_blank"
-                className="flex w-[100px] aspect-square bg-white rounded-md !h-full items-center justify-center relative "
+                rel="noopener noreferrer"
+                className="flex w-[100px] aspect-square bg-white rounded-md !h-full items-center justify-center relative"
               >
-                <Image src={"/nvm logo.png"} alt="NVM Infratech logo" fill  className="w-full h-full  object-contain" />
+                <Image
+                  src={"/nvm logo.png"}
+                  alt="NVM Infratech logo"
+                  fill
+                  className="w-full h-full object-contain"
+                />
               </Link>
-
             </div>
-            
           </div>
 
-          {/* third row */}
-
-          <div className="flex items-center justify-between py-4 mt-4 text-xs w-full text-white border-t-1 ">
+          {/* Third Row */}
+          <div className="flex items-center justify-between py-4 mt-4 text-xs w-full text-white border-t-1">
             <p>©Copyrights reserved</p>
+
             <Link href="/termsandcondition">
               <p>Terms & Conditions</p>
             </Link>
           </div>
+
         </div>
       </div>
     </>
