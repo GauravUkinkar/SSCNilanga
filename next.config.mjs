@@ -1,9 +1,12 @@
+
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-    images: {
-      domains: ['diwise.cloud'],
-    },
-  };
-  
-  export default nextConfig;
-  
+  output: "export",
+
+  images: {
+    unoptimized: true,
+    domains: ["diwise.cloud"],
+  },
+};
+
+export default nextConfig;

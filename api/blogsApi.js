@@ -1,28 +1,26 @@
 
-
 import axios from "axios";
 
 const axiosInstance = axios.create({
-    baseURL: "https://tomcat.diwise.in/SmartCityAdminPanel",
+  baseURL: "https://tomcat.diwise.in/SmartCityAdminPanel",
 });
 
-
 export const getAllBlogs = async () => {
-    try {
-        const response = await axiosInstance.get("/blog/getallblogs");
-        return response.data;
-    } catch (error) {
-        throw error.response?.data || error;
-    }
+  try {
+    const response = await axiosInstance.get("/blog/getallblogs");
+    return response.data;
+  } catch (error) {
+    throw error.response?.data || error;
+  }
 };
 
-
-
 export const getByTitle = async (title) => {
-    try {
-        const response = await axiosInstance.get("/blog/getByTitle?title=" + title);
-        return response.data;
-    } catch (error) {
-        throw error.response?.data || error;
-    }
+  try {
+    const response = await axiosInstance.get("/blog/getByTitle", {
+      params: { title },
+    });
+    return response.data;
+  } catch (error) {
+    throw error.response?.data || error;
+  }
 };
