@@ -1,16 +1,32 @@
+
 import { getAllBlogs } from "@/api/blogsApi";
 import BlogPage from "./BlogPage";
 
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
-  const blogs = await getAllBlogs();
+  try {
+    const blogs = await getAllBlogs();
 
-  return blogs
-    .filter((item) => item?.data?.title)
-    .map((item) => ({
-      id: String(item.data.title),
+    if (!Array.isArray(blogs)) {
+      throw new Error("Blog API response is not an array");
+    }
+
+    const validBlogs = blogs.filter(
+      (item) => item?.data?.title
+    );
+
+    const params = validBlogs.map((item, index) => ({
+      id: String(index),
     }));
+
+    console.log("STATIC ROUTES GENERATED:", params);
+
+    return params;
+  } catch (error) {
+    console.error("STATIC PARAMS ERROR:", error);
+    throw error;
+  }
 }
 
 export default function Page() {

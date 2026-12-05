@@ -13,19 +13,27 @@ const News = () => {
   const [data, setData] = useState([]);
   const [loading, setLoading] = useState(false);
 
-  const fetchBlogs = async () => {
-    try {
-      setLoading(true);
-      const response = await getAllBlogs();
-      setData(response);
-    } catch (error) {
-      console.log(error);
-    } finally {
-      setLoading(false);
-    }
-  };
-
   useEffect(() => {
+    const fetchBlogs = async () => {
+      try {
+        setLoading(true);
+
+        const response = await getAllBlogs();
+
+        if (Array.isArray(response)) {
+          setData(response);
+        } else {
+          console.error("Invalid blog API response:", response);
+          setData([]);
+        }
+      } catch (error) {
+        console.error("BLOG LIST ERROR:", error);
+        setData([]);
+      } finally {
+        setLoading(false);
+      }
+    };
+
     fetchBlogs();
   }, []);
 
@@ -34,7 +42,7 @@ const News = () => {
       {loading && <Loader />}
 
       <Header />
-      <LangaugeToggle addr="/news" />
+      <LangaugeToggle addr="/news-en" />
 
       <div className="parent h-[1000px] bg-[var(--accentLight)]">
         <div className="container !py-[200px]">
@@ -43,16 +51,20 @@ const News = () => {
           </h1>
 
           <div className="flex w-full flex-wrap justify-center gap-4 mt-[50px]">
-            {data.map((item, index) => (
-              <Blogcard
-                key={index}
-                item={item}
-                title={item.data.title}
-                des={item.data.description}
-                img={item.data.featuredImage}
-                link={`/news-en/${encodeURIComponent(item.data.title)}`}
-              />
-            ))}
+            {data.map((item, index) => {
+              if (!item?.data?.title) return null;
+
+              return (
+                <Blogcard
+                  key={index}
+                  item={item}
+                  title={item.data.title}
+                  des={item.data.description}
+                  img={item.data.featuredImage}
+                  link={`/news-en/${index}`}
+                />
+              );
+            })}
           </div>
         </div>
       </div>

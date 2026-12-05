@@ -1,3 +1,4 @@
+
 "use client";
 
 import Image from "next/image";
@@ -13,12 +14,23 @@ const LangaugeToggle = () => {
   }
 
   const getLanguageUrl = () => {
+    // Home page
     if (pathname === "/") {
       return "/home-en";
     }
 
     if (pathname === "/home-en") {
       return "/";
+    }
+
+    // Marathi News to English News
+    if (pathname.startsWith("/news/")) {
+      return pathname.replace("/news/", "/news-en/");
+    }
+
+    // English News to Marathi News
+    if (pathname.startsWith("/news-en/")) {
+      return pathname.replace("/news-en/", "/news/");
     }
 
     // English to Marathi

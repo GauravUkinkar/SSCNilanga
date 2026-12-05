@@ -1,3 +1,4 @@
+
 "use client";
 
 import { getAllBlogs } from "@/api/blogsApi";
@@ -12,30 +13,50 @@ const HomeMarquee = () => {
     const fetchBlogs = async () => {
       try {
         const response = await getAllBlogs();
-        setData(response);
+
+        if (Array.isArray(response)) {
+          setData(response);
+        } else {
+          console.error("Invalid blog API response:", response);
+          setData([]);
+        }
       } catch (error) {
-        console.log(error);
+        console.error("MARQUEE BLOG ERROR:", error);
+        setData([]);
       }
     };
+
     fetchBlogs();
   }, []);
+
+  const validBlogs = data.filter((item) => item?.data?.title);
 
   return (
     <>
       <div className="w-full z-40">
-        <Marquee className="bg-[#1a1a1a] text-white px-3 py-2 w-full" pauseOnHover>
-          {data?.length > 0 ? (
-            data.slice(-2).map((item, index) => (
-              <Link key={index} href={`/news/${encodeURIComponent(item?.data?.title || "")}`} className="px-5 inline-block">
-                {item?.data?.title || "Untitled"}
-              </Link>
-            ))
+        <Marquee
+          className="bg-[#1a1a1a] text-white px-3 py-2 w-full"
+          pauseOnHover
+        >
+          {validBlogs.length > 0 ? (
+            validBlogs.slice(-2).map((item) => {
+              const blogIndex = data.indexOf(item);
+
+              return (
+                <Link
+                  key={blogIndex}
+                  href={`/news/${blogIndex}`}
+                  className="px-5 inline-block"
+                >
+                  {item.data.title}
+                </Link>
+              );
+            })
           ) : (
             <span className="px-5 inline-block">No news yet</span>
           )}
         </Marquee>
       </div>
-
     </>
   );
 };

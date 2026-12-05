@@ -13,19 +13,26 @@ const News = () => {
   const [data, setData] = useState([]);
   const [loading, setLoading] = useState(false);
 
-  const fetchBlogs = async () => {
-    try {
-      setLoading(true);
-      const response = await getAllBlogs();
-      setData(response);
-    } catch (error) {
-      console.log(error);
-    } finally {
-      setLoading(false);
-    }
-  };
-
   useEffect(() => {
+    const fetchBlogs = async () => {
+      try {
+        setLoading(true);
+
+        const response = await getAllBlogs();
+
+        if (Array.isArray(response)) {
+          setData(response);
+        } else {
+          console.error("Invalid blog response:", response);
+          setData([]);
+        }
+      } catch (error) {
+        console.error("BLOG LIST ERROR:", error);
+      } finally {
+        setLoading(false);
+      }
+    };
+
     fetchBlogs();
   }, []);
 
@@ -34,6 +41,7 @@ const News = () => {
       {loading && <Loader />}
 
       <HeaderMarthi />
+
       <LangaugeToggle addr="/news-en" />
 
       <div className="parent h-[1000px] bg-[var(--accentLight)]">
@@ -43,16 +51,22 @@ const News = () => {
           </h1>
 
           <div className="flex w-full flex-wrap justify-center gap-4 mt-[50px]">
-            {data.map((item, index) => (
-              <Blogcard
-                key={index}
-                item={item}
-                title={item.data.title}
-                des={item.data.description}
-                img={item.data.featuredImage}
-                link={`/news/${encodeURIComponent(item.data.title)}`}
-              />
-            ))}
+            {data.map((item, index) => {
+              const title = item?.data?.title;
+
+              if (!title) return null;
+
+              return (
+                <Blogcard
+                  key={index}
+                  item={item}
+                  title={title}
+                  des={item?.data?.description}
+                  img={item?.data?.featuredImage}
+                  link={`/news/${index}`}
+                />
+              );
+            })}
           </div>
         </div>
       </div>
