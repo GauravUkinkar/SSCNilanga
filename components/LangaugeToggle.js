@@ -1,4 +1,3 @@
-
 "use client";
 
 import Image from "next/image";
@@ -7,6 +6,11 @@ import { usePathname } from "next/navigation";
 
 const LangaugeToggle = () => {
   const pathname = usePathname();
+
+  // Disable language toggle only on Terms & Conditions page
+  if (pathname === "/termsandcondition") {
+    return null;
+  }
 
   const getLanguageUrl = () => {
     if (pathname === "/") {
