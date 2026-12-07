@@ -13,14 +13,11 @@ const PopupEn = ({ isOpen: isOpenProp, onClose, onLanguageChange }) => {
     contact: "",
     email: "",
     intrestedInBuying: "",
+    message:"",
   });
 
-  // Google Apps Script Web App URL
-  const GOOGLE_SCRIPT_URL =
-    "https://script.google.com/macros/s/AKfycbxayry5r_0k7O4uimSad0X36JTMpUm8rjEvsve4zdOre2oeRU96685hwkJhHjydWynh/exec";
-
-  // API Secret configured in Google Apps Script
-  const API_SECRET = "SmartCity@2026#EnquirySecure1234";
+ const API_URL =
+    "https://internaltomcat.diwise.in/SmartCityAdminPanel/contact/addcontact";
 
   useEffect(() => {
     if (typeof isOpenProp === "boolean") {
@@ -66,31 +63,29 @@ const PopupEn = ({ isOpen: isOpenProp, onClose, onLanguageChange }) => {
       const nameParts = formData.name.trim().split(/\s+/);
 
       const payload = {
-        firstName: nameParts[0] || "",
-        lastName: nameParts.slice(1).join(" "),
+        name: formData.name.trim(),
         email: formData.email.trim(),
-        contact: formData.contact,
-        creationDate: new Date().toISOString(),
+        contact: formData.contact.trim(),
         intrestedInBuying: formData.intrestedInBuying,
         address: formData.address.trim(),
-        token: API_SECRET,
+        message: formData.message.trim(),
       };
 
-      const response = await fetch(GOOGLE_SCRIPT_URL, {
+      const response = await fetch(API_URL, {
         method: "POST",
         headers: {
-          "Content-Type": "text/plain;charset=utf-8",
+          "Content-Type": "application/json",
         },
         body: JSON.stringify(payload),
       });
 
-      const result = await response.json();
-
-      if (!result.success) {
+      if (!response.ok) {
         throw new Error(
           result.message || "Failed to submit enquiry"
         );
       }
+      const result = await response.json();
+      console.log("Contact API response:", result);
 
       alert("Your enquiry has been submitted successfully!");
 
@@ -100,12 +95,13 @@ const PopupEn = ({ isOpen: isOpenProp, onClose, onLanguageChange }) => {
         contact: "",
         email: "",
         intrestedInBuying: "",
+        message:"",
       });
 
       closePopup();
 
     } catch (error) {
-      console.error("Google Sheet Error:", error);
+      console.error("Contact API Error:", error);
 
       alert(
         error.message || "Something went wrong. Please try again."
@@ -226,6 +222,19 @@ const PopupEn = ({ isOpen: isOpenProp, onClose, onLanguageChange }) => {
                 <option value="Yes">Yes</option>
                 <option value="No">No</option>
               </select>
+            </div>
+            <div>
+              <label className="block mb-2 text-sm text-gray-700">
+                Message
+              </label>
+              <textarea
+              name="message"
+              value={formData.message}
+              onChange={handleChange}
+              requiredrows={4}
+              className="w-full bg-white border border-gray-200 rounded-m px-4 py-3 shadow-sm focus:outline-none focus:ring-2 focus:ring-red-100 resize-none"
+              placeholder="Write your Message..."
+              ></textarea>
             </div>
 
             <button

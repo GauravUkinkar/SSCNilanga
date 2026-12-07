@@ -32,13 +32,15 @@ const centralbuisnessdistrcit = () => {
                 <li> एमएसएमई (लघुउद्योग) क्लस्टर</li>
               </ul>
 
-<button
-  type="button"
-  className="btn"
-  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
->
-  आमचे सहकारी
-</button>
+              <button
+                type="button"
+                className="btn"
+                onClick={() =>
+                  window.dispatchEvent(new Event("openMarathiPopup"))
+                }
+              >
+                आमचे सहकारी
+              </button>
             </div>
           </div>
         </div>
@@ -66,13 +68,15 @@ const centralbuisnessdistrcit = () => {
                 <li> पशुसंवर्धन व दुग्ध व्यवसाय केंद्र</li>
               </ul>
 
-<button
-  type="button"
-  className="btn"
-  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
->
-  आमचे सहकारी
-</button>
+              <button
+                type="button"
+                className="btn"
+                onClick={() =>
+                  window.dispatchEvent(new Event("openMarathiPopup"))
+                }
+              >
+                आमचे सहकारी
+              </button>
             </div>
           </div>
         </div>
@@ -93,13 +97,15 @@ const centralbuisnessdistrcit = () => {
               <li>MSEB कार्यालय</li>
             </ul>
 
-<button
-  type="button"
-  className="btn"
-  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
->
-  आमचे सहकारी
-</button>
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openMarathiPopup"))
+              }
+            >
+              आमचे सहकारी
+            </button>
           </div>
         </div>
       </div>
@@ -120,13 +126,15 @@ const centralbuisnessdistrcit = () => {
                 <li> मनोरंजन</li>
               </ul>
 
-<button
-  type="button"
-  className="btn"
-  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
->
-  आमचे सहकारी
-</button>
+              <button
+                type="button"
+                className="btn"
+                onClick={() =>
+                  window.dispatchEvent(new Event("openMarathiPopup"))
+                }
+              >
+                आमचे सहकारी
+              </button>
             </div>
           </div>
         </div>
@@ -147,13 +155,15 @@ const centralbuisnessdistrcit = () => {
               <li> सीएसआर सक्षमीकरणासाठी केंद्र</li>
             </ul>
 
-<button
-  type="button"
-  className="btn"
-  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
->
-  आमचे सहकारी
-</button>
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openMarathiPopup"))
+              }
+            >
+              आमचे सहकारी
+            </button>
           </div>
         </div>
       </div>
@@ -174,13 +184,15 @@ const centralbuisnessdistrcit = () => {
               <li> उद्योजकता विकास केंद्र</li>
             </ul>
 
-<button
-  type="button"
-  className="btn"
-  onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
->
-  आमचे सहकारी
-</button>
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openMarathiPopup"))
+              }
+            >
+              आमचे सहकारी
+            </button>
           </div>
         </div>
       </div>

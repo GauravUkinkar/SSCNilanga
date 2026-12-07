@@ -32,15 +32,15 @@ const centralbuisnessdistrcit = () => {
                 <li> MSME Cluster </li>
               </ul>
 
-            <button
-              type="button"
-              className="btn"
-              onClick={() =>
-                window.dispatchEvent(new Event("openEnglishPopup"))
-              }
-            >
-              Partner with us
-            </button>
+              <button
+                type="button"
+                className="btn"
+                onClick={() =>
+                  window.dispatchEvent(new Event("openEnglishPopup"))
+                }
+              >
+                Partner with us
+              </button>
             </div>
           </div>
         </div>
@@ -68,15 +68,15 @@ const centralbuisnessdistrcit = () => {
                 <li> Center for Animal Husbandry and Dairying.</li>
               </ul>
 
-            <button
-              type="button"
-              className="btn"
-              onClick={() =>
-                window.dispatchEvent(new Event("openEnglishPopup"))
-              }
-            >
-              Partner with us
-            </button>
+              <button
+                type="button"
+                className="btn"
+                onClick={() =>
+                  window.dispatchEvent(new Event("openEnglishPopup"))
+                }
+              >
+                Partner with us
+              </button>
             </div>
           </div>
         </div>
@@ -126,15 +126,15 @@ const centralbuisnessdistrcit = () => {
                 <li> Amusement parks </li>
               </ul>
 
-            <button
-              type="button"
-              className="btn"
-              onClick={() =>
-                window.dispatchEvent(new Event("openEnglishPopup"))
-              }
-            >
-              Partner with us
-            </button>
+              <button
+                type="button"
+                className="btn"
+                onClick={() =>
+                  window.dispatchEvent(new Event("openEnglishPopup"))
+                }
+              >
+                Partner with us
+              </button>
             </div>
           </div>
         </div>
