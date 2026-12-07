@@ -40,12 +40,13 @@ const Footer = () => {
           {/* First Row */}
           <div className="flex-col flex justify-center items-center py-8 lg:flex lg:justify-between">
 
-            <div className="flex items-center mb-4 justify-center gap-4 lg:items-start">
+            <div className="flex items-center mb-4 justify-center gap-4 lg:items-start -center">
               <Image
                 src={"/logo.png"}
                 width={80}
                 height={80}
                 alt="Smart city logo"
+                
               />
 
               <h2 className="text-2xl font-bold text-[var(--accent2)] lg:text-3xl">

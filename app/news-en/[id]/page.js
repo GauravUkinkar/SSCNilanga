@@ -1,5 +1,5 @@
 
-import { getAllBlogs } from "@/api/blogsApi";
+import { getAllBlogs } from "@/app/api/blogsApi";
 import BlogPage from "./BlogPage";
 
 export const dynamicParams = false;

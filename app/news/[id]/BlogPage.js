@@ -1,7 +1,7 @@
 
 "use client";
 
-import { getAllBlogs } from "@/api/blogsApi";
+import { getAllBlogs } from "@/app/api/blogsApi";
 import FooterMarathi from "@/components/FooterMarathi";
 import HeaderMarthi from "@/components/HeaderMarathi";
 import Loader from "@/components/Loader";

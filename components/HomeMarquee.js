@@ -1,7 +1,7 @@
 
 "use client";
 
-import { getAllBlogs } from "@/api/blogsApi";
+import { getAllBlogs } from "@/app/api/blogsApi";
 import React, { useEffect } from "react";
 import Marquee from "react-fast-marquee";
 import Link from "next/link";
