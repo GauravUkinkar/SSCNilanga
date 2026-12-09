@@ -144,7 +144,7 @@ const FaqEnglish = () => {
       <Header />
 
       {/* FAQ PAGE TITLE */}
-      <section className="mt-[120px] grid min-h-[220px] w-full place-items-center bg-[#F8F8F8] px-4 py-12">
+      <section className="mt-[80px] grid min-h-[220px] w-full place-items-center bg-[#F8F8F8] px-4 py-12">
         <div className="flex flex-col items-center">
           <div className="mb-5 h-1.5 w-16 rounded-full bg-[#BC060C]"></div>
 
