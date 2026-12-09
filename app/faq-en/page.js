@@ -8,7 +8,9 @@ import React, { useState } from "react";
 
 const FaqEnglish = () => {
   const [activeFaq, setActiveFaq] = useState(0);
+  const [selectedCategory, setSelectedCategory] = useState("general");
 
+  // FAQ Categories
   const categories = [
     { id: "general", title: "General Information", icon: "ⓘ" },
     { id: "projects", title: "Projects & Development", icon: "▦" },
@@ -16,34 +18,123 @@ const FaqEnglish = () => {
     { id: "investment", title: "Investment & Enquiries", icon: "▤" },
   ];
 
-  const faqs = [
-    {
-      question: "Where is Shri Swami Samarth Smart City, Nilanga located?",
-      answer:
-        "For accurate project location, available facilities and current development status, please contact our team for official information.",
-    },
-    {
-      question: "What facilities are available in the project?",
-      answer:
-        "You can get detailed information about the available facilities, infrastructure and other amenities by contacting our office.",
-    },
-    {
-      question:
-        "Where can I get information about residential and commercial spaces?",
-      answer:
-        "For information about the availability and details of residential and commercial spaces, please contact our team.",
-    },
-    {
-      question: "How can I get updates about the project's development?",
-      answer:
-        "The latest updates and important announcements regarding project development will be available on our website.",
-    },
-    {
-      question: "Whom should I contact for more information?",
-      answer:
-        "For further information and enquiries, please call us on our official contact number.",
-    },
-  ];
+  // Category-wise FAQ Data
+  const faqData = {
+    general: [
+      {
+        question: "Where is Shri Swami Samarth Smart City, Nilanga located?",
+        answer:
+          "For accurate project location, available facilities and current development status, please contact our team for official information.",
+      },
+      {
+        question: "What is the vision of Shri Swami Samarth Smart City?",
+        answer:
+          "The project aims to support planned urban development and provide modern infrastructure and facilities.",
+      },
+      {
+        question: "Where can I get official project information?",
+        answer:
+          "Official project information is available through our website and authorized project representatives.",
+      },
+      {
+        question: "How can I contact the project team?",
+        answer:
+          "You can contact our team through the enquiry form available on our website.",
+      },
+      {
+        question: "How can I get the latest project updates?",
+        answer:
+          "You can check our website for the latest announcements and project updates.",
+      },
+    ],
+
+    projects: [
+      {
+        question: "What type of development is planned in the project?",
+        answer:
+          "For detailed information about the planned development activities, please contact our project team.",
+      },
+      {
+        question: "What is the current development status of the project?",
+        answer:
+          "For the latest information about project progress, please contact our authorized representatives.",
+      },
+      {
+        question: "Where can I view the project layout?",
+        answer:
+          "Please contact our team to get information about the project layout and planning.",
+      },
+      {
+        question: "How can I get development updates?",
+        answer:
+          "Project development updates and announcements will be shared through our official website.",
+      },
+      {
+        question: "What future developments are planned?",
+        answer:
+          "For information about future development plans, please contact our project team.",
+      },
+    ],
+
+    facilities: [
+      {
+        question: "What facilities are available in the project?",
+        answer:
+          "Please contact our team for detailed information about the available facilities and amenities.",
+      },
+      {
+        question: "Are road facilities available in the project?",
+        answer:
+          "For information about roads and internal infrastructure, please contact our team.",
+      },
+      {
+        question: "Is water and electricity supply available?",
+        answer:
+          "For details about water and electricity infrastructure, please contact our authorized representatives.",
+      },
+      {
+        question: "What other infrastructure facilities are available?",
+        answer:
+          "Our project team can provide detailed information about the available infrastructure facilities.",
+      },
+      {
+        question: "Where can I get information about project amenities?",
+        answer:
+          "You can contact our office to learn more about the available project amenities.",
+      },
+    ],
+
+    investment: [
+      {
+        question: "How can I invest in Shri Swami Samarth Smart City?",
+        answer:
+          "For investment-related information and procedures, please contact our authorized project team.",
+      },
+      {
+        question: "Are residential spaces available in the project?",
+        answer:
+          "For information about residential space availability, please submit an enquiry to our team.",
+      },
+      {
+        question: "Where can I get details about commercial spaces?",
+        answer:
+          "Please contact our team for information about commercial spaces and their availability.",
+      },
+      {
+        question: "What are the property prices and payment options?",
+        answer:
+          "For updated pricing and payment-related information, please contact our authorized office.",
+      },
+      {
+        question: "What documents are required for investment?",
+        answer:
+          "Please contact our representatives to get the list of required documents and further details.",
+      },
+    ],
+  };
+
+  // Get questions for selected category
+  const currentFaqs = faqData[selectedCategory];
 
   return (
     <>
@@ -53,12 +144,12 @@ const FaqEnglish = () => {
       <section className="relative h-[550px] w-full overflow-hidden">
         <Image
           src="/faq-banner-en.png"
-    alt="FAQ Banner"
-    width={2048}
-    height={700}
-    priority
-    sizes="100vw"
-    className="h-full w-full object-cover object-center"
+          alt="Frequently Asked Questions"
+          width={2048}
+          height={700}
+          priority
+          sizes="100vw"
+          className="h-full w-full object-cover object-center"
         />
       </section>
 
@@ -69,7 +160,16 @@ const FaqEnglish = () => {
             <button
               key={item.id}
               type="button"
-              className="flex min-h-[68px] items-center justify-center gap-3 rounded-xl border border-[#eee2d6] bg-white px-3 py-3 text-sm font-bold text-[#392522] shadow-sm transition-all duration-300 hover:-translate-y-1 hover:border-[#e99b50] hover:bg-[#fff8ef] sm:text-base"
+              onClick={() => {
+                setSelectedCategory(item.id);
+                setActiveFaq(0);
+              }}
+              className={`flex min-h-[68px] items-center justify-center gap-3 rounded-xl border px-3 py-3 text-sm font-bold shadow-sm transition-all duration-300 sm:text-base
+                ${
+                  selectedCategory === item.id
+                    ? "border-[#e99b50] bg-[#fff0df] text-[#8b2920]"
+                    : "border-[#eee2d6] bg-white text-[#392522] hover:-translate-y-1 hover:border-[#e99b50] hover:bg-[#fff8ef]"
+                }`}
             >
               <span className="text-3xl font-normal text-[#d77c30]">
                 {item.icon}
@@ -92,9 +192,9 @@ const FaqEnglish = () => {
             </h2>
 
             <div className="space-y-2">
-              {faqs.map((faq, index) => (
+              {currentFaqs.map((faq, index) => (
                 <div
-                  key={index}
+                  key={`${selectedCategory}-${index}`}
                   className="overflow-hidden rounded-xl border border-[#e5ded8] bg-white shadow-sm"
                 >
                   <button
@@ -197,7 +297,6 @@ const FaqEnglish = () => {
               </a>
             </div>
           </div>
-
         </div>
       </section>
 
