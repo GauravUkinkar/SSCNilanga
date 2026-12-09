@@ -3,7 +3,6 @@
 
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
-import Image from "next/image";
 import React, { useState } from "react";
 
 const FaqEnglish = () => {
@@ -133,47 +132,56 @@ const FaqEnglish = () => {
     ],
   };
 
-  // Get questions for selected category
+  const handleCategoryChange = (categoryId) => {
+    setSelectedCategory(categoryId);
+    setActiveFaq(0);
+  };
+
   const currentFaqs = faqData[selectedCategory];
 
   return (
     <>
       <Header />
 
-      {/* FAQ BANNER */}
-      <section className="relative h-[550px] w-full overflow-hidden">
-        <Image
-          src="/faq-banner-en.png"
-          alt="Frequently Asked Questions"
-          width={2048}
-          height={700}
-          priority
-          sizes="100vw"
-          className="h-full w-full object-cover object-center"
-        />
+      {/* FAQ PAGE TITLE */}
+      <section className="mt-[120px] grid min-h-[220px] w-full place-items-center bg-[#F8F8F8] px-4 py-12">
+        <div className="flex flex-col items-center">
+          <div className="mb-5 h-1.5 w-16 rounded-full bg-[#BC060C]"></div>
+
+          <h1 className="m-0 text-center text-3xl font-bold tracking-wide text-[#142342] sm:text-4xl lg:text-5xl">
+            Frequently Asked Questions
+          </h1>
+
+          <p className="mt-4 text-center text-sm text-[#979694] sm:text-base">
+            Find answers to your questions about our project.
+          </p>
+        </div>
       </section>
 
       {/* FAQ CATEGORY SECTION */}
-      <section className="bg-[#fcfaf7] px-5 py-7 md:px-10 lg:px-14">
-        <div className="mx-auto grid max-w-[1300px] grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <section className="bg-white px-5 py-10 md:px-10 lg:px-14">
+        <div className="mx-auto grid max-w-[1300px] grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {categories.map((item) => (
             <button
               key={item.id}
               type="button"
-              onClick={() => {
-                setSelectedCategory(item.id);
-                setActiveFaq(0);
-              }}
-              className={`flex min-h-[68px] items-center justify-center gap-3 rounded-xl border px-3 py-3 text-sm font-bold shadow-sm transition-all duration-300 sm:text-base
-                ${
-                  selectedCategory === item.id
-                    ? "border-[#e99b50] bg-[#fff0df] text-[#8b2920]"
-                    : "border-[#eee2d6] bg-white text-[#392522] hover:-translate-y-1 hover:border-[#e99b50] hover:bg-[#fff8ef]"
-                }`}
+              onClick={() => handleCategoryChange(item.id)}
+              className={`group flex min-h-[85px] items-center justify-center gap-3 rounded-xl border px-3 py-4 text-sm font-bold transition-all duration-300 hover:-translate-y-1 sm:text-base ${
+                selectedCategory === item.id
+                  ? "border-[#BC060C] bg-[#BC060C] text-white shadow-lg shadow-red-900/15"
+                  : "border-[#142342]/10 bg-white text-[#142342] shadow-sm hover:border-[#BC060C] hover:bg-[#FCEEEF]"
+              }`}
             >
-              <span className="text-3xl font-normal text-[#d77c30]">
+              <span
+                className={`text-3xl transition-colors ${
+                  selectedCategory === item.id
+                    ? "text-white"
+                    : "text-[#BC060C]"
+                }`}
+              >
                 {item.icon}
               </span>
+
               {item.title}
             </button>
           ))}
@@ -181,21 +189,21 @@ const FaqEnglish = () => {
       </section>
 
       {/* FAQ QUESTIONS SECTION */}
-      <section className="bg-[#fcfaf7] px-5 py-8 md:px-10 lg:px-14">
-        <div className="mx-auto grid max-w-[1300px] grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,1fr)_320px]">
+      <section className="bg-[#F8F8F8] px-5 py-12 md:px-10 lg:px-14">
+        <div className="mx-auto grid max-w-[1300px] grid-cols-1 items-start gap-8 lg:grid-cols-[minmax(0,1fr)_340px]">
 
           {/* LEFT FAQ */}
           <div>
-            <h2 className="mb-5 flex items-center gap-2 text-xl font-extrabold text-[#57231f] sm:text-2xl">
-              <span className="h-6 w-1.5 rounded-full bg-[#e98a32]"></span>
+            <h2 className="mb-7 flex items-center gap-3 text-xl font-extrabold text-[#142342] sm:text-2xl">
+              <span className="h-7 w-1.5 rounded-full bg-[#BC060C]"></span>
               Frequently Asked Questions
             </h2>
 
-            <div className="space-y-2">
+            <div className="space-y-3">
               {currentFaqs.map((faq, index) => (
                 <div
                   key={`${selectedCategory}-${index}`}
-                  className="overflow-hidden rounded-xl border border-[#e5ded8] bg-white shadow-sm"
+                  className="overflow-hidden rounded-xl border border-[#142342]/10 bg-white shadow-sm transition-shadow hover:shadow-md"
                 >
                   <button
                     type="button"
@@ -203,36 +211,42 @@ const FaqEnglish = () => {
                       setActiveFaq(activeFaq === index ? null : index)
                     }
                     aria-expanded={activeFaq === index}
-                    className={`flex w-full items-center justify-between gap-3 px-5 py-3 text-left transition ${
+                    className={`flex w-full items-center justify-between gap-4 px-5 py-4 text-left transition-all duration-300 ${
                       activeFaq === index
-                        ? "bg-[#fff0df]"
-                        : "bg-white hover:bg-[#fffaf4]"
+                        ? "bg-[#FCEEEF]"
+                        : "bg-white hover:bg-[#FCEEEF]/50"
                     }`}
                   >
-                    <span className="text-sm font-bold leading-6 text-[#39211e] sm:text-base">
+                    <span className="text-sm font-bold leading-7 text-[#142342] sm:text-base">
                       {faq.question}
                     </span>
 
-                    <svg
-                      className={`h-5 w-5 shrink-0 text-[#bd2028] transition-transform duration-300 ${
-                        activeFaq === index ? "rotate-180" : ""
+                    <span
+                      className={`flex h-8 w-8 shrink-0 items-center justify-center rounded-full transition-all duration-300 ${
+                        activeFaq === index
+                          ? "rotate-180 bg-[#BC060C] text-white"
+                          : "bg-[#FCEEEF] text-[#BC060C]"
                       }`}
-                      fill="none"
-                      viewBox="0 0 24 24"
-                      stroke="currentColor"
-                      strokeWidth="2.5"
                     >
-                      <path
-                        strokeLinecap="round"
-                        strokeLinejoin="round"
-                        d="m6 9 6 6 6-6"
-                      />
-                    </svg>
+                      <svg
+                        className="h-4 w-4"
+                        fill="none"
+                        viewBox="0 0 24 24"
+                        stroke="currentColor"
+                        strokeWidth="2.5"
+                      >
+                        <path
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          d="m6 9 6 6 6-6"
+                        />
+                      </svg>
+                    </span>
                   </button>
 
                   {activeFaq === index && (
-                    <div className="border-t border-[#f1e8df] px-5 py-4">
-                      <p className="text-sm leading-7 text-[#51433d] sm:text-[15px]">
+                    <div className="border-t border-[#BC060C]/10 bg-white px-5 py-5">
+                      <p className="text-sm leading-8 text-[#979694] sm:text-[15px]">
                         {faq.answer}
                       </p>
                     </div>
@@ -243,17 +257,19 @@ const FaqEnglish = () => {
           </div>
 
           {/* RIGHT CONTACT CARD */}
-          <div className="relative flex min-h-[290px] flex-col items-center justify-center overflow-hidden rounded-2xl border border-[#eddfcf] bg-gradient-to-b from-[#fff5e8] to-[#fffaf5] px-5 py-7 text-center shadow-sm">
+          <div className="relative flex min-h-[330px] flex-col items-center justify-center overflow-hidden rounded-2xl border border-[#142342]/10 bg-white px-6 py-8 text-center shadow-md">
 
-            <div className="absolute bottom-0 left-0 h-20 w-full bg-gradient-to-t from-[#e7e9c8]/50 to-transparent"></div>
+            {/* Decorative Background */}
+            <div className="absolute -right-12 -top-12 h-40 w-40 rounded-full bg-[#FCEEEF]"></div>
+            <div className="absolute -bottom-16 -left-10 h-40 w-40 rounded-full bg-[#142342]/5"></div>
 
             <div className="relative z-10">
 
               {/* SUPPORT ICON */}
-              <div className="mb-3 flex justify-center text-[#d8792d]">
+              <div className="mx-auto mb-5 flex h-20 w-20 items-center justify-center rounded-full bg-[#FCEEEF] text-[#BC060C]">
                 <svg
-                  width="55"
-                  height="55"
+                  width="48"
+                  height="48"
                   viewBox="0 0 24 24"
                   fill="none"
                   stroke="currentColor"
@@ -269,30 +285,32 @@ const FaqEnglish = () => {
                 </svg>
               </div>
 
-              <h3 className="text-2xl font-extrabold text-[#56221f]">
+              <h3 className="text-2xl font-extrabold text-[#142342]">
                 Still Have Questions?
               </h3>
 
-              <p className="mt-2 text-sm text-[#584a42]">
+              <p className="mt-3 text-sm leading-7 text-[#979694]">
                 Our team is here to help you.
               </p>
 
+              {/* CONTACT POPUP BUTTON */}
               <button
                 type="button"
                 onClick={() =>
                   window.dispatchEvent(new Event("openMarathiPopup"))
                 }
-                className="mt-5 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#e77a28] to-[#c92125] px-8 py-3 text-sm font-bold text-white shadow-md transition hover:-translate-y-1 hover:shadow-lg"
+                className="mt-6 inline-flex items-center gap-2 rounded-full bg-[#BC060C] px-8 py-3.5 text-sm font-bold text-white shadow-lg shadow-red-900/20 transition-all duration-300 hover:-translate-y-1 hover:bg-[#142342] hover:shadow-xl"
               >
                 Contact Us
-                <span>›</span>
+                <span className="text-lg">›</span>
               </button>
 
+              {/* PHONE NUMBER */}
               <a
                 href="tel:7050705078"
-                className="mt-3 flex items-center justify-center gap-2 rounded-full border border-[#efdfc9] bg-white px-5 py-3 font-bold text-[#642c22]"
+                className="mt-4 flex items-center justify-center gap-3 rounded-full border border-[#142342]/10 bg-[#F8F8F8] px-5 py-3 font-bold text-[#142342] transition hover:border-[#BC060C] hover:text-[#BC060C]"
               >
-                <span className="text-xl text-[#e88a29]">☎</span>
+                <span className="text-xl text-[#BC060C]">☎</span>
                 7050705078
               </a>
             </div>
