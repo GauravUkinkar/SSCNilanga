@@ -172,7 +172,8 @@ const Faq = () => {
                 className="mt-5 inline-flex items-center gap-2 rounded-full bg-gradient-to-r from-[#e77a28] to-[#c92125] px-8 py-3 text-sm font-bold text-white shadow-md transition hover:-translate-y-1 hover:shadow-lg"
               >
                 संपर्क साधा
-                <span>›</span>
+                <span className="text-lg">›</span>
+                
               </button>
 
               <a

@@ -314,6 +314,7 @@ const FaqEnglish = () => {
                 7050705078
               </a>
             </div>
+            
           </div>
         </div>
       </section>
