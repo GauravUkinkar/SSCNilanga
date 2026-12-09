@@ -47,7 +47,7 @@ const Header = () => {
         <div className="container flex items-center justify-between !max-w-[var(--width)]  ">
           <Link href="/">
 
-            <div className="w-[50px] sm:w-[60px] md:w-[80px] aspect-[8/5] relative">
+            <div className="w-[80px] sm:w-[80px] md:w-[80px] aspect-[8/7] relative">
 
               <Image
                 src={"/logo.png"}
@@ -59,15 +59,17 @@ const Header = () => {
 
           </Link>
 
+          
+
           <Link href={"/"} className="flex flex-col items-center">
-            <h2 className="text-sm sm:text-lg md:text-4xl font-[700] text-[var(--accent)] ">
+            <h2 className="text-sm sm:text-lg md:text-4xl font-[600] text-[var(--white)] ">
               Shri. Swami Samarth Smart City, Nilanga
             </h2>
-            <p className="font-[600] text-xs md:text-[20px]">The city of your dreams!</p>
+            <p className="font-[600] text-xs md:text-[20px] text-[var(--text)]">The city of your dreams!</p>
           </Link>
 
           <span
-            className="text-3xl md:text-5xl  text-[var(--accent)] cursor-pointer "
+            className="text-3xl md:text-5xl  text-[var(--white)] cursor-pointer "
             onClick={() => setNav(!nav)}
           >
             {!nav ? <IoMenu /> : <IoMdClose />}
@@ -95,7 +97,7 @@ const Header = () => {
         </div>
       </div>
 
-      <div className="flex fixed right-0 top-[160px] items-center bg-[var(--accent)] px-4 py-2 gap-2 !pl-0 anim rounded-l-lg cursor-pointer"
+      <div className="flex fixed right-0 top-[160px] items-center bg-[var(--accent2)] px-4 py-2 gap-2 !pl-0 anim rounded-l-lg cursor-pointer"
         onClick={handleEnquireClick}
       >
         <Image src={"/logo.png"} width={50} height={80} alt="Smart city logo" />

@@ -35,7 +35,7 @@ const HomeMarquee = () => {
     <>
       <div className="w-full z-40">
         <Marquee
-          className="bg-[#1a1a1a] text-white px-3 py-2 w-full"
+          className="bg-[var(--white)] text-[var(--accent)] px-3 py-2 w-full"
           pauseOnHover
         >
           {validBlogs.length > 0 ? (

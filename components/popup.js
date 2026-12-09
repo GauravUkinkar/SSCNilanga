@@ -117,7 +117,7 @@ const Popup = ({ isOpen: isOpenProp, onClose, onLanguageChange }) => {
         onClick={closePopup}
       >
         <div
-          className="bg-[#fbe3d3] rounded-lg w-full max-w-[480px] max-h-[calc(100vh-160px)] overflow-y-auto relative shadow-xl py-6 px-6 sm:px-8 mx-4 mt-6"
+          className="bg-[var(--white)] rounded-lg w-full max-w-[480px] max-h-[calc(100vh-160px)] overflow-y-auto relative shadow-xl py-6 px-6 sm:px-8 mx-4 mt-6"
           onClick={(e) => e.stopPropagation()}
         >
           <button

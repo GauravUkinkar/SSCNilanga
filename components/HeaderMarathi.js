@@ -44,11 +44,11 @@ const HeaderMarthi = () => {
 
   return (
     <>
-      <div className="parent h-[80px] bg-[var(--accent2)] fixed top-0 left-0 z-50">
+     <div className="parent h-[80px]  bg-[var(--accent2)] fixed top-0 left-0 z-50">
         <div className="container flex items-center justify-between !max-w-[var(--width)]  ">
           <Link href="/">
 
-            <div className="w-[50px] sm:w-[60px] md:w-[80px] aspect-[8/5] relative">
+              <div className="w-[80px] sm:w-[80px] md:w-[80px] aspect-[8/7] relative">
 
               <Image
                 src={"/logo.png"}
@@ -61,14 +61,14 @@ const HeaderMarthi = () => {
           </Link>
 
           <Link href={"/"} className="flex flex-col items-center">
-            <h2 className="text-sm sm:text-lg md:text-4xl font-[700] text-[var(--accent)] ">
+           <h2 className="text-sm sm:text-lg md:text-4xl font-[600] text-[var(--white)] ">
               श्री. स्वामी समर्थ स्मार्ट सिटी, निलंगा
             </h2>
-            <p className="font-[600]">आपल्या मनातली स्वप्ननगरी!</p>
+             <p className="font-[600] text-xs md:text-[20px] text-[var(--text)]">आपल्या मनातली स्वप्ननगरी!</p>
           </Link>
 
           <span
-            className="  text-3xl md:text-5xl text-[var(--accent)] cursor-pointer "
+            className="  text-3xl md:text-5xl text-[var(--white)] cursor-pointer "
             onClick={() => setNav(!nav)}
           >
             {!nav ? <IoMenu /> : <IoMdClose />}
@@ -96,7 +96,7 @@ const HeaderMarthi = () => {
         </div>
       </div>
 
-      <div className="flex fixed right-0 top-[160px] items-center bg-[var(--accent)] px-4 py-2 gap-2 !pl-0 anim rounded-l-lg cursor-pointer" onClick={() => window.dispatchEvent(new CustomEvent("openMarathiPopup"))}>
+      <div className="flex fixed right-0 top-[160px] items-center bg-[var(--accent2)] px-4 py-2 gap-2 !pl-0 anim rounded-l-lg cursor-pointer" onClick={() => window.dispatchEvent(new CustomEvent("openMarathiPopup"))}>
         <Image src={"/logo.png"} width={50} height={80} alt="Smart city logo" />
         <p className="text-base/4 text-white ">
           चौकशी <br /> करा
