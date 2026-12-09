@@ -305,7 +305,6 @@ const FaqEnglish = () => {
                 <span className="text-lg">›</span>
               </button>
 
-
               {/* PHONE NUMBER */}
               <a
                 href="tel:7050705078"
@@ -315,7 +314,7 @@ const FaqEnglish = () => {
                 7050705078
               </a>
             </div>
-
+            
           </div>
         </div>
       </section>

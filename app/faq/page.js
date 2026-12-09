@@ -293,7 +293,6 @@ const Faq = () => {
                 आमची टीम मदतीसाठी उपलब्ध आहे.
               </p>
 
-
               {/* CONTACT POPUP BUTTON */}
               <button
                 type="button"
@@ -304,7 +303,7 @@ const Faq = () => {
               >
                 संपर्क साधा
                 <span className="text-lg">›</span>
-
+                
               </button>
 
               {/* PHONE NUMBER */}
