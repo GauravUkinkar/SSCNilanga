@@ -32,6 +32,10 @@ const HeaderMarthi = () => {
       title: "संपर्क",
       link: "/contact",
     },
+    {
+      title:"प्रश्नोत्तरे",
+      link:"/faq"
+    }
   ];
 
 
