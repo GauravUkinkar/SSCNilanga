@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
 
-:root {
+/* :root {
   --width: 1550px;
   --content-width: 1300px;
 
@@ -11,6 +11,19 @@
   --accent: rgb(188, 6, 12);
   --accent2: rgb(244, 233, 201);
   --accentLight: #ffefe6;
+
+  --transition: all 0.5s ease-in-out;
+} */
+:root {
+  --width: 1550px;
+  --content-width: 1300px;
+
+  --white: #ffffff;
+  --black: #000000;
+  --text: #979694;
+  --accent: rgb(188, 6, 12);
+  --accent2: #142342;
+  --accentLight: #0d034109;
 
   --transition: all 0.5s ease-in-out;
 }
@@ -50,6 +63,7 @@
     margin: 0 auto;
     height: 100%;
     padding: 0px 10px;
+    gap:20px;
   }
 }
 

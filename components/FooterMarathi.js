@@ -34,7 +34,7 @@ const FooterMarathi = () => {
 
   return (
     <>
-      <div className="parent bg-[#692C27]">
+       <div className="parent bg-[var(--accent2)]">
         <div className="container !max-w-[1400px]">
 
           {/* First Row */}
@@ -48,7 +48,7 @@ const FooterMarathi = () => {
                 alt="Smart city logo"
               />
 
-              <h2 className="text-2xl font-bold text-[var(--accent2)] lg:text-3xl">
+              <h2 className="text-2xl font-bold text-[var(--white)] lg:text-3xl">
                 श्री स्वामी समर्थ स्मार्ट सिटी, निलंगा
               </h2>
             </div>
@@ -103,7 +103,7 @@ const FooterMarathi = () => {
           </div>
 
           {/* Second Row */}
-          <div className="w-full grid grid-cols-1 lg:grid-cols-4 gap-6 py-8 px-4 bg-[#6b2c24] text-white">
+           <div className="w-full grid grid-cols-1 lg:grid-cols-4 gap-6 py-8 px-4 bg-[var(--accent2)] text-white">
 
             {/* Contact Details */}
             <div className="footer-col flex flex-col gap-4 w-full lg:items-start items-center border-r-0 lg:border-r-1 border-gray-300">
