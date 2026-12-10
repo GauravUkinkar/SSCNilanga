@@ -1,6 +1,6 @@
 import FooterMarathi from "@/components/FooterMarathi";
 import HeaderMarthi from "@/components/HeaderMarathi";
-import HomeMarquee from "@/components/HomeMarquee";
+import HomeMarqueeMarathi from "@/components/HomeMarqueeMarathi";
 import HomeSliderMarathi from "@/components/HomeSliderMarathi";
 import Image from "next/image";
 
@@ -23,7 +23,7 @@ export default function Home() {
 
       <div className="mt-[80px]"></div>
 
-      <HomeMarquee />
+      <HomeMarqueeMarathi />
       <HomeSliderMarathi />
 
 

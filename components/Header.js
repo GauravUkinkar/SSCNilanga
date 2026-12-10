@@ -11,7 +11,7 @@ import { IoMdClose } from "react-icons/io";
 
 const Header = () => {
   const data = [
-    {
+    {                         
       title: "Home",
       link: "/home-en",
     },
@@ -35,8 +35,9 @@ const Header = () => {
       title: "Contact Us",
       link: "/contact-en",
     },
-    {title:"Faq",
-      link:"/faq-en"
+    {
+      title: "Faq",
+      link: "/faq-en"
     },
     {title:"Testimonial",
       link:"/testimonial-en"
@@ -65,7 +66,7 @@ const Header = () => {
 
           </Link>
 
-          
+
 
           <Link href={"/"} className="flex flex-col items-center">
             <h2 className="text-sm sm:text-lg md:text-4xl font-[600] text-[var(--white)] ">
