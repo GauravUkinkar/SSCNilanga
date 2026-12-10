@@ -1,6 +1,8 @@
 "use client";
 import FooterMarathi from "@/components/FooterMarathi";
 import HeaderMarathi from "@/components/HeaderMarathi";
+import HomeMarquee from "@/components/HomeMarquee";
+import HomeMarqueeMarathi from "@/components/HomeMarqueeMarathi";
 import HomeSlider from "@/components/HomeSlider";
 import HomeSlider2 from "@/components/HomeSlider2";
 import HomeSliderMarathi from "@/components/HomeSliderMarathi";
@@ -13,8 +15,11 @@ const Features = () => {
   return (
     <>
       <HeaderMarathi />
-      <LangaugeToggle addr="/features-en" />
-      <div className="mt-[60px]"></div>
+       
+      {/* <LangaugeToggle addr="/features-en" /> */}
+      <div className="mt-[80px]"></div>
+      <HomeMarqueeMarathi />
+     
 
       <HomeSliderMarathi2 />
 

@@ -1,6 +1,7 @@
 "use client";
 import Footer from "@/components/Footer";
 import Header from "@/components/Header";
+import HomeMarquee from "@/components/HomeMarquee";
 import HomeSlider from "@/components/HomeSlider";
 import HomeSlider2 from "@/components/HomeSlider2";
 import LangaugeToggle from "@/components/LangaugeToggle";
@@ -11,8 +12,10 @@ const Features = () => {
   return (
     <>
       <Header />
-      <LangaugeToggle addr="/features" />
-      <div className="mt-[60px]"></div>
+      {/* <LangaugeToggle addr="/features" />
+      <div className="mt-[60px]"></div> */}
+      <div className="mt-[80px]"></div>
+      <HomeMarquee />
 
       <HomeSlider2 />
 
