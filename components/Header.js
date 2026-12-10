@@ -6,12 +6,9 @@ import { useState } from "react";
 import { IoMenu } from "react-icons/io5";
 import { IoMdClose } from "react-icons/io";
 
-
-
-
 const Header = () => {
   const data = [
-    {                         
+    {
       title: "Home",
       link: "/home-en",
     },
@@ -37,11 +34,9 @@ const Header = () => {
     },
     {
       title: "Faq",
-      link: "/faq-en"
+      link: "/faq-en",
     },
-    {title:"Testimonial",
-      link:"/testimonial-en"
-    },
+    { title: "Testimonial", link: "/testimonial-en" },
   ];
 
   const [nav, setNav] = useState(false);
@@ -53,26 +48,18 @@ const Header = () => {
       <div className="parent h-[80px]  bg-[var(--accent2)] fixed top-0 left-0 z-50">
         <div className="container flex items-center justify-between !max-w-[var(--width)]  ">
           <Link href="/">
-
             <div className="w-[80px] sm:w-[80px] md:w-[80px] aspect-[8/7] relative">
-
-              <Image
-                src={"/logo.png"}
-                fill
-                alt="Smart city logo"
-              />
+              <Image src={"/logo.png"} fill alt="Smart city logo" />
             </div>
-
-
           </Link>
-
-
 
           <Link href={"/"} className="flex flex-col items-center">
             <h2 className="text-sm sm:text-lg md:text-4xl font-[600] text-[var(--white)] ">
               Shri. Swami Samarth Smart City, Nilanga
             </h2>
-            <p className="font-[600] text-xs md:text-[20px] text-[var(--text)]">The city of your dreams!</p>
+            <p className="font-[600] text-xs md:text-[20px] text-[var(--text)]">
+              The city of your dreams!
+            </p>
           </Link>
 
           <span
@@ -85,8 +72,9 @@ const Header = () => {
       </div>
 
       <div
-        className={`w-full h-[calc(100vh-80px)] transition fixed top-[80px] ${nav ? "right-0" : "-right-full"
-          } z-50 bg-white flex items-center justify-center `}
+        className={`w-full h-[calc(100vh-80px)] transition fixed top-[80px] ${
+          nav ? "right-0" : "-right-full"
+        } z-50 bg-white flex items-center justify-center `}
       >
         <div className="flex flex-col justify-center items-center">
           {data.map((item, index) => {
@@ -104,7 +92,8 @@ const Header = () => {
         </div>
       </div>
 
-      <div className="flex fixed right-0 top-[160px] items-center bg-[var(--accent2)] px-4 py-2 gap-2 !pl-0 anim rounded-l-lg cursor-pointer"
+      <div
+        className="flex fixed right-0 top-[160px] items-center bg-[var(--accent2)] px-4 py-2 gap-2 !pl-0 anim rounded-l-lg cursor-pointer"
         onClick={handleEnquireClick}
       >
         <Image src={"/logo.png"} width={50} height={80} alt="Smart city logo" />
