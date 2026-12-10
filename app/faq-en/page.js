@@ -21,29 +21,34 @@ const FaqEnglish = () => {
   const faqData = {
     general: [
       {
-        question: "Where is Shri Swami Samarth Smart City, Nilanga located?",
+        question: "Where is Shri Swami Samarth Smart City located?",
         answer:
-          "For accurate project location, available facilities and current development status, please contact our team for official information.",
+          " Shri Swami Samarth Smart City is a planned city on 50+ acres, 5 km from Nilanga bus station, near NH 752K. Find us on Google Maps: [Google Maps link]",
       },
       {
-        question: "What is the vision of Shri Swami Samarth Smart City?",
+        question: " What types of plots are available?",
         answer:
-          "The project aims to support planned urban development and provide modern infrastructure and facilities.",
+          "We offer both residential and commercial plots. For plot sizes, availability and prices, call or WhatsApp us on 7050705078, or fill in the enquiry form.",
       },
       {
-        question: "Where can I get official project information?",
+        question: "What facilities will the city have?",
         answer:
-          "Official project information is available through our website and authorized project representatives.",
+          " A secured single gate with CCTV, underground power and water, a water supply tank, gardens, a temple, playgrounds and sports courts, a walking track, a clubhouse with swimming pool and a community centre. A CBSE school, hospital or clinic and bank are also planned.",
       },
       {
-        question: "How can I contact the project team?",
+        question: "Can I see the documents before deciding?",
         answer:
-          "You can contact our team through the enquiry form available on our website.",
+          " Yes. The official documents are available to view. Visit the site office, or message us on WhatsApp and we will arrange it. [Add approval / RERA number here, only if it applies.]",
       },
       {
-        question: "How can I get the latest project updates?",
+        question: "Is loan assistance available?",
         answer:
-          "You can check our website for the latest announcements and project updates.",
+          "Yes. Our loan desk guides you free of charge on documents, eligibility and an EMI estimate. Loan approval is subject to the bank's terms.",
+      },
+            {
+        question: "I live in Pune, Mumbai or Hyderabad. How can I buy from there?",
+        answer:
+          " Download the e-brochure, take the virtual tour, and message us on WhatsApp for a live video tour. When you can travel, book a site visit through the form or WhatsApp, and our team will take you through the layout, documents and booking steps.",
       },
     ],
 

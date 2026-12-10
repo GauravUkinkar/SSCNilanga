@@ -1,4 +1,3 @@
-
 "use client";
 
 import React, { useRef, useState } from "react";
@@ -9,27 +8,27 @@ import FooterMarathi from "@/components/FooterMarathi";
 const testimonials = [
   {
     id: 1,
-    name: "श्री. भीमराव पाटील",
-    role: "स्थानिक रहिवासी, निलंगा",
-    initials: "भा",
+    name: "श्री. सचिन देशमुख",
+    role: "पुणे (मूळ निलंगा) ",
+    initials: "स",
     review:
-      "निलंग्यामध्ये असा नियोजित आणि दूरदृष्टी असलेला स्मार्ट सिटी प्रकल्प पाहून खूप आनंद झाला. गुंतवणुकीसाठी हा उत्तम पर्याय आहे.",
+      "निर्णय घेण्याआधी आम्ही अनेक ठिकाणी पाहिलं. स्मार्ट सिटीमध्ये सगळं सुनियोजित आणि पारदर्शक वाटलं. कागदपत्रे दाखवली, प्रश्नांची उत्तरं शांतपणे दिली. आमच्या निलंगामध्ये असं शहर उभं राहतंय याचा अभिमान वाटतो.",
   },
   {
     id: 2,
-    name: "सौ. वैशाली देशमुख",
-    role: "गुंतवणूकदार",
-    initials: "वै",
+    name: "सौ. स्मिता पाटील",
+    role: "लातूर ",
+    initials: "स",
     review:
-      "येथे मिळणाऱ्या आधुनिक सुविधा, मोकळी जागा आणि सुव्यवस्थित नियोजन खरोखरच प्रभावी आहे. आमच्या कुटुंबासाठी योग्य प्रकल्प वाटला.",
+      "साईट व्हिजिटला कुटुंबासोबत गेलो होतो. रुंद रस्ते, सुरक्षित गेट आणि स्वच्छ लेआउट पाहून समाधान वाटलं. टीमने कुठलीही घाई न करता सगळं नीट समजावलं.",
   },
   {
     id: 3,
-    name: "श्री. सागर कदम",
-    role: "व्यावसायिक, निलंगा",
-    initials: "सा",
+    name: "श्री. अमित कुलकर्णी",
+    role: "हैदराबाद (मूळ निलंगा) ",
+    initials: "अ",
     review:
-      "स्मार्ट सिटी निलंगा हा फक्त प्रकल्प नाही, तर निलंग्याच्या विकासासाठी मोठी आणि सकारात्मक पायरी आहे. गुणवत्ता आणि पारदर्शकता आवडली.",
+      "आमच्या मुलांसाठी खेळाची मैदानं आणि चांगली शाळा जवळ असणं आमच्यासाठी सर्वात महत्त्वाचं होतं. बाग, मंदिर आणि कम्युनिटी सेंटरमुळे हे फक्त प्लॉट नाही, तर पूर्ण जीवनशैली वाटते.",
   },
 ];
 
@@ -108,9 +107,7 @@ const Page = () => {
 
       {/* TESTIMONIAL SECTION */}
       <section className="overflow-hidden bg-[#F8F8F8] px-4 py-16 sm:px-8 lg:px-14">
-
         <div className="mx-auto max-w-[1400px]">
-
           {/* SECTION HEADING */}
           <div className="mb-12 text-center mt-15">
             <div className="mb-4 flex items-center justify-center gap-4">
@@ -122,13 +119,13 @@ const Page = () => {
             </h1>
 
             <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-[#979694] sm:text-base">
-              आमच्या प्रकल्पाबद्दल ग्राहकांचे अनुभव आणि त्यांचे मनोगत जाणून घ्या.
+              आमच्या प्रकल्पाबद्दल ग्राहकांचे अनुभव आणि त्यांचे मनोगत जाणून
+              घ्या.
             </p>
           </div>
 
           {/* SLIDER */}
           <div className="relative">
-
             {/* PREVIOUS BUTTON */}
             <button
               type="button"
@@ -151,9 +148,8 @@ const Page = () => {
                   className="w-full min-w-full snap-start sm:w-[calc(50%-12px)] sm:min-w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] lg:min-w-[calc(33.333%-16px)]"
                 >
                   <div className="group relative flex h-full min-h-[310px] flex-col overflow-hidden rounded-2xl border border-[#142342]/10 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#BC060C]/30 hover:shadow-xl sm:p-7">
-
                     {/* TOP DECORATION */}
-                    <div className="absolute right-0 top-0 h-24 w-24 rounded-bl-full bg-[#FCEEEF] transition-all duration-300 group-hover:bg-[#BC060C]/10"></div>
+                    <div className="absolute right-0 top-0 h-24 w-24 rounded-bl-full bg-[var(--accentLight)] transition-all duration-300 group-hover:bg-[#BC060C]/10"></div>
 
                     {/* QUOTE ICON */}
                     <div className="relative z-10 mb-4 text-5xl font-extrabold leading-none text-[#BC060C]">
@@ -174,14 +170,13 @@ const Page = () => {
 
                     {/* CUSTOMER DETAILS */}
                     <div className="flex items-center gap-4 border-t border-[#142342]/10 pt-5">
-
                       {/* INITIAL AVATAR */}
-                      <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border-2 border-[#BC060C]/20 bg-[#FCEEEF] text-2xl font-bold text-[#BC060C]">
+                      <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border-2 border-[#BC060C]/20 bg-[#FCEEEF] text-2xl font-bold text-[var(--accent2)]">
                         {item.initials}
                       </div>
 
                       <div>
-                        <h3 className="text-base font-extrabold text-[#BC060C] sm:text-lg">
+                        <h3 className="text-base font-extrabold text-[var(--accent2)] sm:text-lg">
                           {item.name}
                         </h3>
 
@@ -190,7 +185,6 @@ const Page = () => {
                         </p>
                       </div>
                     </div>
-
                   </div>
                 </div>
               ))}
@@ -205,7 +199,6 @@ const Page = () => {
             >
               &#8250;
             </button>
-
           </div>
 
           {/* PAGINATION DOTS */}
@@ -224,7 +217,6 @@ const Page = () => {
               />
             ))}
           </div>
-
         </div>
       </section>
 

@@ -8,27 +8,27 @@ import Header from "@/components/Header";
 const testimonials = [
   {
     id: 1,
-    name: "Mr. Bhimrao Patil",
-    role: "Local Resident, Nilanga",
-    initials: "BP",
+    name: "Mr. Sachin Deshmukh",
+    role: "Pune(Local Nilanga)",
+    initials: "SD",
     review:
-      "It is wonderful to see such a well-planned and visionary Smart City project in Nilanga. I believe this is an excellent option for investment and future growth.",
+      "We looked at several places before deciding. Everything at Smart City felt well planned and transparent. They showed us the documents and answered our questions patiently. We are proud that a city like this is coming up in our own Nilanga.",
   },
   {
     id: 2,
-    name: "Mrs. Vaishali Deshmukh",
-    role: "Investor",
-    initials: "VD",
+    name: "Mrs. Smita Patil",
+    role: "Latur",
+    initials: "SP",
     review:
-      "The modern facilities, open spaces, and well-organized planning here are truly impressive. I feel this is an ideal project for our family.",
+      "We visited the site with our family. The wide roads, secured gate and clean layout gave us confidence. The team explained everything without any rush.",
   },
   {
     id: 3,
-    name: "Mr. Sagar Kadam",
-    role: "Business Professional, Nilanga",
-    initials: "SK",
+    name: "Mr. Amit Kulkarni",
+    role: "Hyderabad(Local Nilanga)",
+    initials: "AK",
     review:
-      "Smart City Nilanga is not just a project; it is a major and positive step towards the development of Nilanga. I appreciate its quality and transparency.",
+   "Playgrounds and a good school nearby mattered most for our children. With the garden, temple and community centre, this feels like a whole lifestyle, not just a plot.",
   },
 ];
 
@@ -152,7 +152,7 @@ const Page = () => {
                   <div className="group relative flex h-full min-h-[310px] flex-col overflow-hidden rounded-2xl border border-[#142342]/10 bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-2 hover:border-[#BC060C]/30 hover:shadow-xl sm:p-7">
 
                     {/* TOP DECORATION */}
-                    <div className="absolute right-0 top-0 h-24 w-24 rounded-bl-full bg-[#FCEEEF] transition-all duration-300 group-hover:bg-[#BC060C]/10"></div>
+                    <div className="absolute right-0 top-0 h-24 w-24 rounded-bl-full bg-[var(--accentLight)] transition-all duration-300 group-hover:bg-[#BC060C]/10"></div>
 
                     {/* QUOTE ICON */}
                     <div className="relative z-10 mb-4 text-5xl font-extrabold leading-none text-[#BC060C]">
@@ -175,12 +175,12 @@ const Page = () => {
                     <div className="flex items-center gap-4 border-t border-[#142342]/10 pt-5">
 
                       {/* INITIAL AVATAR */}
-                      <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border-2 border-[#BC060C]/20 bg-[#FCEEEF] text-xl font-bold text-[#BC060C]">
+                      <div className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border-2 border-[#BC060C]/20 bg-[#FCEEEF] text-xl font-bold text-[var(--accent2)]">
                         {item.initials}
                       </div>
 
                       <div>
-                        <h3 className="text-base font-extrabold text-[#BC060C] sm:text-lg">
+                        <h3 className="text-base font-extrabold text-[var(--accent2)] sm:text-lg">
                           {item.name}
                         </h3>
 
