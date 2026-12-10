@@ -39,6 +39,9 @@ const Header = () => {
       title: "Faq",
       link: "/faq-en"
     },
+    {title:"Testimonial",
+      link:"/testimonial-en"
+    },
   ];
 
   const [nav, setNav] = useState(false);
