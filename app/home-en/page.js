@@ -20,7 +20,7 @@ export default function Home() {
       <Header />
 
 
-      <div className="mt-[80px]"></div>
+      <div className="mt-[90px]"></div>
       <HomeMarquee />
 
       <HomeSlider />

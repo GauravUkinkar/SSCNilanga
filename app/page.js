@@ -21,7 +21,7 @@ export default function Home() {
 
 
 
-      <div className="mt-[80px]"></div>
+      <div className="mt-[90px]"></div>
 
       <HomeMarqueeMarathi />
       <HomeSliderMarathi />

@@ -52,7 +52,7 @@ const HeaderMarthi = () => {
 
   return (
     <>
-      <div className="parent h-[80px]  bg-[var(--accent2)] fixed top-0 left-0 z-50">
+      <div className="parent h-[90px]  bg-[var(--accent2)] fixed top-0 left-0 z-50">
         <div className="container flex items-center justify-between !max-w-[var(--width)]  ">
           <Link href="/">
 
@@ -68,7 +68,7 @@ const HeaderMarthi = () => {
 
           </Link>
 
-          <Link href={"/"} className="flex flex-col items-center">
+          <Link href={"/"} className="flex flex-col items-center py-2.5">
             <h2 className="text-center font-[600] text-[clamp(14px,3.5vw,36px)] text-[var(--white)]">
               श्री. स्वामी समर्थ स्मार्ट सिटी, निलंगा
             </h2>

@@ -45,7 +45,7 @@ const Header = () => {
 
   return (
     <>
-      <div className="parent h-[80px]  bg-[var(--accent2)] fixed top-0 left-0 z-50">
+      <div className="parent h-[90px]  bg-[var(--accent2)] fixed top-0 left-0 z-50">
         <div className="container flex items-center justify-between !max-w-[var(--width)]  ">
           <Link href="/">
             <div className="w-[80px] sm:w-[80px] md:w-[80px] aspect-[8/7] relative">
@@ -53,14 +53,14 @@ const Header = () => {
             </div>
           </Link>
 
-          <Link href={"/"} className="flex flex-col items-center">
-            <h2 className="text-center font-[600] text-[clamp(14px,3.5vw,36px)] text-[var(--white)]">
-              Shri. Swami Samarth Smart City, Nilanga
-            </h2>
-            <p className="font-[600] text-xs md:text-[20px] text-[var(--text)]">
-              The city of your dreams!
-            </p>
-          </Link>
+        <Link href={"/"} className="flex flex-col items-center py-2.5">
+  <h2 className="text-center font-[600] text-[clamp(14px,3.5vw,36px)] text-[var(--white)]">
+    Shri. Swami Samarth Smart City, Nilanga
+  </h2>
+  <p className="font-[600] text-xs md:text-[20px] text-[var(--text)]">
+    The city of your dreams!
+  </p>
+</Link>
 
           <span
             className="text-3xl md:text-5xl  text-[var(--white)] cursor-pointer "
