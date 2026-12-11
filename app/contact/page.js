@@ -17,14 +17,16 @@ const contact = () => {
     <>
       <HeaderMarthi />
       <LangaugeToggle addr="/contact-en" />
-      <div className="parent bg-[#ffefe6]">
-        <div className="container ">
+      <div className="parent bg-[#F8F8F8]">
+        
+        <div className="container  ">
+      <div className="mt-[80px] bg-[#F8F8F8]"></div>
           <Swiper
             slidesPerView={3}
             spaceBetween={30}
             pagination={{ clickable: true }}
             modules={[Pagination]}
-            className="mySwiper  "
+            className="mySwiper"
             breakpoints={{
               300: {
                 slidesPerView: 1,
@@ -130,7 +132,7 @@ const contact = () => {
           </div>
 
           {/* Google Map Section */}
-          <section className="bg-[#ffefe6] py-10">
+          <section className="bg-[#F8F8F8] py-10">
             <div className="container mx-auto px-4">
               <div className="text-center mb-6">
                 <h2 className="text-3xl font-bold text-[#bc060c]">
