@@ -114,7 +114,7 @@ const Page = () => {
               <span className="h-[2px] w-12 rounded-full bg-[#BC060C]"></span>
             </div>
 
-            <h1 className="text-3xl font-extrabold text-[#142342] sm:text-4xl lg:text-5xl">
+            <h1 className="text-2xl font-extrabold text-[#142342] sm:text-3xl lg:text-4xl">
               ग्राहकांची मनोगते
             </h1>
 

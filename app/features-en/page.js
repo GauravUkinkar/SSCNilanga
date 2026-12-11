@@ -14,7 +14,7 @@ const Features = () => {
       <Header />
       {/* <LangaugeToggle addr="/features" />
       <div className="mt-[60px]"></div> */}
-      <div className="mt-[80px]"></div>
+      <div className="mt-[90px]"></div>
       <HomeMarquee />
 
       <HomeSlider2 />

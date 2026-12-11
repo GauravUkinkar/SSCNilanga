@@ -17,7 +17,7 @@ const contact = () => {
       <LangaugeToggle addr="/contact" />
       <div className="parent bg-[#0d034109] ">
         <div className="container ">
-      <div className="mt-[80px] bg-[#F8F8F8]"></div>
+      <div className="mt-[75px] bg-[#F8F8F8]"></div>
 
           <Swiper
             slidesPerView={3}
