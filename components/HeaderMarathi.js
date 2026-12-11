@@ -33,12 +33,12 @@ const HeaderMarthi = () => {
       link: "/contact",
     },
     {
-      title:"प्रश्नोत्तरे",
-      link:"/faq"
+      title: "प्रश्नोत्तरे",
+      link: "/faq"
     },
     {
-      title:"ग्राहकांची मनोगते",
-      link:"/testimonial"
+      title: "ग्राहकांची मनोगते",
+      link: "/testimonial"
     }
   ];
 
@@ -52,11 +52,11 @@ const HeaderMarthi = () => {
 
   return (
     <>
-     <div className="parent h-[80px]  bg-[var(--accent2)] fixed top-0 left-0 z-50">
+      <div className="parent h-[80px]  bg-[var(--accent2)] fixed top-0 left-0 z-50">
         <div className="container flex items-center justify-between !max-w-[var(--width)]  ">
           <Link href="/">
 
-              <div className="w-[80px] sm:w-[80px] md:w-[80px] aspect-[8/7] relative">
+            <div className="w-[80px] sm:w-[80px] md:w-[80px] aspect-[8/7] relative">
 
               <Image
                 src={"/logo.png"}
@@ -69,12 +69,14 @@ const HeaderMarthi = () => {
           </Link>
 
           <Link href={"/"} className="flex flex-col items-center">
-           <h2 className="text-sm sm:text-lg md:text-4xl font-[600] text-[var(--white)] ">
+            <h2 className="text-center font-[600] text-[clamp(14px,3.5vw,36px)] text-[var(--white)]">
               श्री. स्वामी समर्थ स्मार्ट सिटी, निलंगा
             </h2>
-             <p className="font-[600] text-xs md:text-[20px] text-[var(--text)]">आपल्या मनातली स्वप्ननगरी!</p>
-          </Link>
 
+            <p className="text-center font-[600] text-[clamp(11px,1.5vw,20px)] text-[var(--text)]">
+              आपल्या मनातली स्वप्ननगरी!
+            </p>
+          </Link>
           <span
             className="  text-3xl md:text-5xl text-[var(--white)] cursor-pointer "
             onClick={() => setNav(!nav)}
@@ -88,7 +90,7 @@ const HeaderMarthi = () => {
         className={`w-full h-[calc(100vh-80px)] transition fixed top-[80px] ${nav ? "right-0" : "-right-full"
           } z-50 bg-white flex items-center justify-center `}
       >
-        <div className="flex flex-col justify-center items-center">
+        <div className="flex flex-col justify-center items-center text-center text-[clamp(1.5rem,4vw,3rem)]">
           {data.map((item, index) => {
             return (
               <Link

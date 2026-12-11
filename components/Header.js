@@ -11,7 +11,7 @@ import { IoMdClose } from "react-icons/io";
 
 const Header = () => {
   const data = [
-    {                         
+    {
       title: "Home",
       link: "/home-en",
     },
@@ -39,8 +39,9 @@ const Header = () => {
       title: "Faq",
       link: "/faq-en"
     },
-    {title:"Testimonial",
-      link:"/testimonial-en"
+    {
+      title: "Testimonial",
+      link: "/testimonial-en"
     },
   ];
 
@@ -69,10 +70,13 @@ const Header = () => {
 
 
           <Link href={"/"} className="flex flex-col items-center">
-            <h2 className="text-sm sm:text-lg md:text-4xl font-[600] text-[var(--white)] ">
+            <h2 className="text-center font-[600] text-[clamp(14px,3.5vw,36px)] text-[var(--white)]">
               Shri. Swami Samarth Smart City, Nilanga
             </h2>
-            <p className="font-[600] text-xs md:text-[20px] text-[var(--text)]">The city of your dreams!</p>
+
+            <p className="text-center font-[600] text-[clamp(11px,1.5vw,20px)] text-[var(--text)]">
+              The city of your dreams!
+            </p>
           </Link>
 
           <span
@@ -88,7 +92,7 @@ const Header = () => {
         className={`w-full h-[calc(100vh-80px)] transition fixed top-[80px] ${nav ? "right-0" : "-right-full"
           } z-50 bg-white flex items-center justify-center `}
       >
-        <div className="flex flex-col justify-center items-center">
+        <div className="flex flex-col justify-center items-center text-center text-[clamp(1.5rem,4vw,3rem)]">
           {data.map((item, index) => {
             return (
               <Link
