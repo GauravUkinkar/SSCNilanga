@@ -153,7 +153,7 @@ const Faq = () => {
         <div className="flex flex-col items-center">
           <div className="mb-5 h-1.5 w-16 rounded-full bg-[#BC060C]"></div>
 
-          <h1 className="m-0 text-center text-3xl font-bold tracking-wide text-[#142342] sm:text-4xl lg:text-5xl">
+          <h1 className="m-0 text-center text-2xl font-bold tracking-wide text-[#142342] sm:text-3xl lg:text-4xl">
             प्रश्नोत्तरे
           </h1>
 
@@ -171,7 +171,7 @@ const Faq = () => {
               key={item.id}
               type="button"
               onClick={() => handleCategoryChange(item.id)}
-              className={`group flex min-h-[85px] items-center justify-center gap-3 rounded-xl border px-3 py-4 text-sm font-bold transition-all duration-300 hover:-translate-y-1 sm:text-base ${
+              className={`group flex min-h-[65px] items-center justify-center gap-3 rounded-xl border px-2 py-3 text-sm font-bold transition-all duration-300 hover:-translate-y-1 sm:text-base ${
                 activeCategory === item.id
                   ? "border-[#BC060C] bg-[#BC060C] text-white shadow-lg shadow-red-900/15"
                   : "border-[#142342]/10 bg-white text-[#142342] shadow-sm hover:border-[#BC060C] hover:bg-[#FCEEEF]"
@@ -218,7 +218,7 @@ const Faq = () => {
                     aria-expanded={activeFaq === index}
                     className={`flex w-full items-center justify-between gap-4 px-5 py-4 text-left transition-all duration-300 ${
                       activeFaq === index
-                        ? "bg-[#FCEEEF]"
+                        ? "bg-[var(--accentLight)]"
                         : "bg-white hover:bg-[#FCEEEF]/50"
                     }`}
                   >
