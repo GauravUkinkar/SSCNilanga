@@ -38,11 +38,11 @@ export default function Home() {
               <Image
                 src={item.img}
                 alt={item.title}
-                width={300}
-                height={250}
+                width={400}
+                height={350}
               />
 
-              <h3 className="mb-4  mt-1 font-[600] capitalize text-[var(--accent)]">{item.title}</h3>
+              <h3 className="text-2xl mb-4  mt-1 font-[600] capitalize text-[var(--accent)]">{item.title}</h3>
 
 
 

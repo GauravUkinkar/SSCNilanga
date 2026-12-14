@@ -39,7 +39,7 @@ const HomeSliderMarathi = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">हो, इथे शांती आणि समृद्धी दोन्ही एकत्र नांदतात!</div>
+          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">हो, इथे शांती आणि समृद्धी दोन्ही एकत्र नांदतात!</div>
 
         </SwiperSlide>
         <SwiperSlide>
@@ -51,7 +51,7 @@ const HomeSliderMarathi = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">योग्य गुंतवणूक तीच जी भविष्यात परतावा देईल</div>
+          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">योग्य गुंतवणूक तीच जी भविष्यात परतावा देईल</div>
         </SwiperSlide>
         <SwiperSlide>
           <div className="w-full h-full relative">
@@ -62,7 +62,7 @@ const HomeSliderMarathi = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">शहर असे जे तुमच्या मुलांचे भविष्य घडवेल</div>
+          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">शहर असे जे तुमच्या मुलांचे भविष्य घडवेल</div>
         </SwiperSlide>
         <SwiperSlide>
           <div className="w-full h-full relative">
@@ -73,7 +73,7 @@ const HomeSliderMarathi = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">उच्च दर्जाची आरोग्य सुविधा तुमच्या हाकेच्या अंतरावर </div>
+          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">उच्च दर्जाची आरोग्य सुविधा तुमच्या हाकेच्या अंतरावर </div>
         </SwiperSlide>
         <SwiperSlide>
           <div className="w-full h-full relative">
@@ -84,7 +84,7 @@ const HomeSliderMarathi = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">हिरवळीने नटलेले पर्यावरणपूरक शहर!</div>
+          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">हिरवळीने नटलेले पर्यावरणपूरक शहर!</div>
         </SwiperSlide>
         <SwiperSlide>
           <div className="w-full h-full relative">
@@ -95,7 +95,7 @@ const HomeSliderMarathi = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full pb-10 items-end justify-center ">तुमच्या आर्थिक विकासासाठी, ‘आमची गॅरंटी’</div>
+          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full pb-10 items-end justify-center ">तुमच्या आर्थिक विकासासाठी, ‘आमची गॅरंटी’</div>
         </SwiperSlide>
       </Swiper>
     </div>

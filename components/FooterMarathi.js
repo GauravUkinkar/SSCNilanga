@@ -41,12 +41,7 @@ const FooterMarathi = () => {
           <div className="flex-col flex justify-center items-center py-8 lg:flex lg:justify-between">
 
             <div className="flex items-center mb-4 justify-center gap-4 lg:items-start">
-              <Image
-                src="/logo.png"
-                width={80}
-                height={80}
-                alt="Smart city logo"
-              />
+
 
               <h2 className="text-2xl font-bold text-[var(--white)] lg:text-3xl">
                 श्री स्वामी समर्थ स्मार्ट सिटी, निलंगा

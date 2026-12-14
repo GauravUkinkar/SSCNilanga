@@ -162,7 +162,7 @@ const contact = () => {
                   target="_blank"
                   className="btn inline-block"
                 >
-                  दिशानिर्देश मिळवा
+                  डायरेक्शन मिळवा
                 </Link>
               </div>
             </div>

@@ -32,9 +32,9 @@ export default function Home() {
               key={index}
               className=" flex flex-col items-center justify-center  "
             >
-              <Image src={item.img} alt={item.title} width={300} height={250} />
+              <Image src={item.img} alt={item.title} width={400} height={350} />
 
-              <h3 className="mb-4  mt-1 font-[600] capitalize text-[var(--accent)]">
+              <h3 className="text-2xl mb-4  mt-1 font-[600] capitalize text-[var(--accent)]">
                 {item.title}
               </h3>
             </div>

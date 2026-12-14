@@ -32,10 +32,10 @@ const HeaderMarthi = () => {
       title: "संपर्क",
       link: "/contact",
     },
-    {
-      title: "प्रश्नोत्तरे",
-      link: "/faq"
-    },
+    // {
+    //   title: "प्रश्नोत्तरे",
+    //   link: "/faq"
+    // },
     {
       title: "ग्राहकांची मनोगते",
       link: "/testimonial"
@@ -70,7 +70,7 @@ const HeaderMarthi = () => {
 
           <Link href={"/"} className="flex flex-col items-center py-2.5">
             <h2 className="text-center font-[600] text-[clamp(14px,3.5vw,36px)] text-[var(--white)]">
-              श्री. स्वामी समर्थ स्मार्ट सिटी, निलंगा
+              श्री स्वामी समर्थ स्मार्ट सिटी, निलंगा
             </h2>
 
             <p className="text-center font-[600] text-[clamp(11px,1.5vw,20px)] text-[var(--text)]">

@@ -32,10 +32,10 @@ const Header = () => {
       title: "Contact Us",
       link: "/contact-en",
     },
-    {
-      title: "Faq",
-      link: "/faq-en",
-    },
+    // {
+    //   title: "Faq",
+    //   link: "/faq-en",
+    // },
     { title: "Testimonial", link: "/testimonial-en" },
   ];
 
@@ -55,7 +55,7 @@ const Header = () => {
 
         <Link href={"/"} className="flex flex-col items-center py-2.5">
   <h2 className="text-center font-[600] text-[clamp(14px,3.5vw,36px)] text-[var(--white)]">
-    Shri. Swami Samarth Smart City, Nilanga
+    Shri Swami Samarth Smart City, Nilanga
   </h2>
   <p className="font-[600] text-xs md:text-[20px] text-[var(--text)]">
     The city of your dreams!

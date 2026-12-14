@@ -39,7 +39,7 @@ const HomeSlider = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">Yes, here peace and prosperity coexist!</div>
+          <div className="flex bg-black/10  absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">Yes, here peace and prosperity coexist!</div>
 
         </SwiperSlide>
         <SwiperSlide>
@@ -51,7 +51,7 @@ const HomeSlider = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">A wise investment that will yield returns in the future.</div>
+          <div className="flex bg-black/10  absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">A wise investment that will yield returns in the future.</div>
         </SwiperSlide>
         <SwiperSlide>
           <div className="w-full h-full relative">
@@ -62,7 +62,7 @@ const HomeSlider = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">A city crafted with your child`s future at its heart.</div>
+          <div className="flex bg-black/10  absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">A city crafted with your child`s future at its heart.</div>
         </SwiperSlide>
         <SwiperSlide>
           <div className="w-full h-full relative">
@@ -73,7 +73,7 @@ const HomeSlider = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">Advanced healthcare facility at your doorstep.</div>
+          <div className="flex bg-black/10  absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">Advanced healthcare facility at your doorstep.</div>
         </SwiperSlide>
         <SwiperSlide>
           <div className="w-full h-full relative">
@@ -84,7 +84,7 @@ const HomeSlider = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">A city embraced by nature`s green symphony!</div>
+          <div className="flex bg-black/10  absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">A city embraced by nature`s green symphony!</div>
         </SwiperSlide>
         <SwiperSlide>
           <div className="w-full h-full relative">
@@ -95,7 +95,7 @@ const HomeSlider = () => {
               className="object-cover"
             />
           </div>
-          <div className="flex bg-black/50 absolute top-0 left-0 w-full h-full pb-10 items-end justify-center ">Your financial development is `Our Guarantee`</div>
+          <div className="flex bg-black/10  absolute top-0 left-0 w-full h-full pb-10 items-end justify-center ">Your financial development is `Our Guarantee`</div>
         </SwiperSlide>
       </Swiper>
     </div>
