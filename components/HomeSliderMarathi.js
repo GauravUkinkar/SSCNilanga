@@ -1,20 +1,42 @@
+
 "use client";
+
 import { Swiper, SwiperSlide } from "swiper/react";
 
 import "swiper/css";
 import "swiper/css/pagination";
 
-// import required modules
 import { Autoplay, Pagination } from "swiper/modules";
 import Image from "next/image";
-import Slider1 from "../public/SliderH1.jpg";
-import Slider2 from "../public/SliderH2.jpg";
-import Slider3 from "../public/SliderH3.jpg";
-import Slider4 from "../public/SliderH4.png";
-import Slider5 from "../public/SliderH5.jpg";
-import Slider6 from "../public/SliderH6.jpg";
 
 const HomeSliderMarathi = () => {
+  const slides = [
+    {
+      image: "/SliderH1.jpeg",
+      text: "हो, इथे शांती आणि समृद्धी दोन्ही एकत्र नांदतात!",
+    },
+    {
+      image: "/SliderH2.jpg",
+      text: "योग्य गुंतवणूक तीच जी भविष्यात परतावा देईल",
+    },
+    {
+      image: "/SliderH3.jpg",
+      text: "शहर असे जे तुमच्या मुलांचे भविष्य घडवेल",
+    },
+    {
+      image: "/SliderH4.jpg",
+      text: "उच्च दर्जाची आरोग्य सुविधा तुमच्या हाकेच्या अंतरावर",
+    },
+    {
+      image: "/SliderH5.jpg",
+      text: "हिरवळीने नटलेले पर्यावरणपूरक शहर!",
+    },
+    {
+      image: "/SliderH6.jpg",
+      text: "तुमच्या आर्थिक विकासासाठी, ‘आमची गॅरंटी’",
+    },
+  ];
+
   return (
     <div className="home-slider h-[600px]">
       <Swiper
@@ -30,73 +52,27 @@ const HomeSliderMarathi = () => {
         modules={[Autoplay, Pagination]}
         className="mySwiper"
       >
-        <SwiperSlide >
-          <div className="w-full h-full relative">
-            <Image
-              src={Slider1}
-              alt="Slider 1"
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">हो, इथे शांती आणि समृद्धी दोन्ही एकत्र नांदतात!</div>
+        {slides.map((slide, index) => (
+          <SwiperSlide key={index}>
+            <div className="relative w-full h-[600px]">
+              <Image
+                src={slide.image}
+                alt={`स्लाइडर ${index + 1}`}
+                fill
+                priority={index === 0}
+                sizes="100vw"
+                className="object-cover"
+              />
 
-        </SwiperSlide>
-        <SwiperSlide>
-          <div className="w-full h-full relative">
-            <Image
-              src={Slider2}
-              alt="Slider 2"
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">योग्य गुंतवणूक तीच जी भविष्यात परतावा देईल</div>
-        </SwiperSlide>
-        <SwiperSlide>
-          <div className="w-full h-full relative">
-            <Image
-              src={Slider3}
-              alt="Slider 3"
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">शहर असे जे तुमच्या मुलांचे भविष्य घडवेल</div>
-        </SwiperSlide>
-        <SwiperSlide>
-          <div className="w-full h-full relative">
-            <Image
-              src={Slider4}
-              alt="Slider 4"
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">उच्च दर्जाची आरोग्य सुविधा तुमच्या हाकेच्या अंतरावर </div>
-        </SwiperSlide>
-        <SwiperSlide>
-          <div className="w-full h-full relative">
-            <Image
-              src={Slider5}
-              alt="Slider 5"
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full items-end justify-center pb-10 ">हिरवळीने नटलेले पर्यावरणपूरक शहर!</div>
-        </SwiperSlide>
-        <SwiperSlide>
-          <div className="w-full h-full relative">
-            <Image
-              src={Slider6}
-              alt="Slider 6"
-              fill
-              className="object-cover"
-            />
-          </div>
-          <div className="flex bg-black/10 absolute top-0 left-0 w-full h-full pb-10 items-end justify-center ">तुमच्या आर्थिक विकासासाठी, ‘आमची गॅरंटी’</div>
-        </SwiperSlide>
+              {/* Marathi Text Overlay */}
+              <div className="absolute top-0 left-0 w-full h-full bg-black/20 flex items-end justify-center pb-10 px-4">
+                <p className="text-white text-xl md:text-3xl font-semibold text-center drop-shadow-lg">
+                  {slide.text}
+                </p>
+              </div>
+            </div>
+          </SwiperSlide>
+        ))}
       </Swiper>
     </div>
   );

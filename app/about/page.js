@@ -17,8 +17,8 @@ const About = () => {
 
       <div className="parent py-4">
         <div className="container !max-w-[1000px] flex flex-col lg:flex-row ">
-          <div className="w-full flex flex-col justify-center items-center">
-            <Image src="/about1.jpg" alt="About" width={500} height={400} />
+          <div className="w-full flex flex-col justify-center items-center  ">
+            <Image src="/about1.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover" />
           </div>
           <div className="w-full flex flex-col justify-center items-center">
             <p className="content-p">
@@ -33,7 +33,7 @@ const About = () => {
       <div className="parent py-4   bg-[var(--accentLight)]">
         <div className="container !max-w-[1000px] flex lg:flex-row-reverse flex-col ">
           <div className="w-full flex flex-col justify-center items-center">
-            <Image src="/about2.jpg" alt="About" width={500} height={400} />
+            <Image src="/about2.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover"/>
           </div>
           <div className="w-full flex flex-col justify-center items-center">
             <p className="content-p">
@@ -50,7 +50,7 @@ const About = () => {
       <div className="parent py-4 ">
         <div className="container !max-w-[1000px] flex flex-col lg:flex-row ">
           <div className="w-full flex flex-col justify-center items-center">
-            <Image src="/about3.jpg" alt="About" width={500} height={400} />
+            <Image src="/about3.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover"/>
           </div>
           <div className="w-full flex flex-col justify-center items-center">
             <p className="content-p">

@@ -87,7 +87,7 @@ const HeaderMarthi = () => {
       </div>
 
       <div
-        className={`w-full h-[calc(100vh-80px)] transition fixed top-[80px] ${nav ? "right-0" : "-right-full"
+        className={`w-full h-[calc(100vh-80px)] transition fixed top-[90px] ${nav ? "right-0" : "-right-full"
           } z-50 bg-white flex items-center justify-center `}
       >
         <div className="flex flex-col justify-center items-center text-center text-[clamp(1.5rem,4vw,3rem)]">

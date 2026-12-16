@@ -1,6 +1,5 @@
 "use client";
-import Footer from "@/components/Footer";
-import Header from "@/components/Header";
+
 import LangaugeToggle from "@/components/LangaugeToggle";
 import Image from "next/image";
 import Link from "next/link";
@@ -18,9 +17,8 @@ const contact = () => {
       <HeaderMarthi />
       <LangaugeToggle addr="/contact-en" />
       <div className="parent bg-[#F8F8F8]">
-        
         <div className="container  ">
-      <div className="mt-[80px] bg-[#F8F8F8]"></div>
+          <div className="mt-[80px] bg-[#F8F8F8]"></div>
           <Swiper
             slidesPerView={3}
             spaceBetween={30}
@@ -92,9 +90,7 @@ const contact = () => {
           <div className="flex flex-col lg:grid lg:grid-cols-2 gap-6 py-8">
             <div className="text-center">
               <h2 className="text-xl font-bold py-3">डाऊनलोड इ-ब्रोशर</h2>
-              <p className="text-gray-500 pb-3">
-                ई-ब्रोशर डाऊनलोड करण्यासाठी खालील लिंकवर क्लिक करा
-              </p>
+
               <div className="bg-white rounded-3xl p-4 shadow-lg">
                 <div className="flex flex-col md:flex-row items-center gap-4">
                   <Image
@@ -122,9 +118,6 @@ const contact = () => {
 
             <div className="text-center">
               <h2 className="text-xl font-bold py-3">व्हर्चुअल टूर</h2>
-              <p className="text-gray-500 pb-3">
-                व्हर्चुअल टूरसाठी क्युआर कोड स्कॅन करा
-              </p>
               <div className="bg-white rounded-2xl shadow-lg flex items-center justify-center text-[#bc060c] text-2xl font-bold min-h-[245px]">
                 लवकरच येत आहे...
               </div>
@@ -143,26 +136,44 @@ const contact = () => {
                 </p>
               </div>
 
-              <div className="w-full h-[350px] md:h-[450px] rounded-2xl overflow-hidden shadow-lg border-4 border-white">
-                <iframe
-                  src="https://www.google.com/maps?q=18.1258753,76.750966&z=14&output=embed"
-                  width="100%"
-                  height="100%"
-                  style={{ border: 0 }}
-                  allowFullScreen
-                  loading="lazy"
-                  referrerPolicy="no-referrer-when-downgrade"
-                  title="स्मार्ट सिटी निलंगा नकाशा"
-                />
+              {/* 30-70 Layout */}
+              <div className="grid grid-cols-1 md:grid-cols-[30%_70%] gap-5">
+                {/* Left Side - Google Map */}
+                <div className="w-full h-[350px] md:h-[450px] rounded-2xl overflow-hidden shadow-lg border-4 border-white">
+                  <iframe
+                    src="https://www.google.com/maps?cid=10744514676911632236&output=embed"
+                    width="100%"
+                    height="100%"
+                    style={{ border: 0 }}
+                    allowFullScreen
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                    title="श्री स्वामी समर्थ स्मार्ट सिटी निलंगा"
+                  />
+                </div>
+
+                {/* Right Side - Image */}
+                <div className="w-full h-[350px] md:h-[450px] rounded-2xl overflow-hidden shadow-lg">
+                  <Image
+                    src="/Ma.jpeg"
+                    alt="स्मार्ट सिटी निलंगा"
+                    width={2800}
+                    height={900}
+                    className="w-full h-full object-cover object-[center_top]"
+                    sizes="100vw"
+                  />
+                </div>
               </div>
 
-              <div className="text-center mt-5">
+              {/* Get Directions */}
+              <div className="text-center mt-6">
                 <Link
-                  href="https://www.google.com/maps/place/Nilanga,+Maharashtra+413521/@18.1127722,76.7561697,14z"
+                  href="https://maps.app.goo.gl/qnWYgxwf2sYhBaNJ6"
                   target="_blank"
+                  rel="noopener noreferrer"
                   className="btn inline-block"
                 >
-                  डायरेक्शन मिळवा
+                  नकाशावर पहा
                 </Link>
               </div>
             </div>

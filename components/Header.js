@@ -72,7 +72,7 @@ const Header = () => {
       </div>
 
       <div
-        className={`w-full h-[calc(100vh-80px)] transition fixed top-[80px] ${
+        className={`w-full h-[calc(100vh-80px)] transition fixed top-[90px] ${
           nav ? "right-0" : "-right-full"
         } z-50 bg-white flex items-center justify-center `}
       >
