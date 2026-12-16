@@ -11,11 +11,11 @@ import Image from "next/image";
 const HomeSlider = () => {
   const slides = [
     {
-      image: "/SliderH1.jpeg",
+      image: "/SliderH2.jpg",
       text: "Yes, here peace and prosperity coexist!",
     },
     {
-      image: "/SliderH2.jpg",
+      image: "/SliderH1.jpeg",
       text: "A wise investment that will yield returns in the future.",
     },
     {

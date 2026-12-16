@@ -46,7 +46,7 @@ const HomeSlider2 = () => {
             alt="Slider 2"
             className="w-full h-full object-cover"
           />
-          <div className="flex bg-black/5 absolute top-0 left-0 w-full h-full items-end justify-center pb-10">
+          <div className="flex  absolute top-0 left-0 w-full h-full items-end justify-center pb-10">
             A wise investment that will yield returns in the future.
           </div>
         </SwiperSlide>
@@ -57,7 +57,7 @@ const HomeSlider2 = () => {
             alt="Slider 3"
             className="w-full h-full object-cover"
           />
-          <div className="flex bg-black/5 absolute top-0 left-0 w-full h-full items-end justify-center pb-10">
+          <div className="flex  absolute top-0 left-0 w-full h-full items-end justify-center pb-10">
             A city crafted with your child`s future at its heart.
           </div>
         </SwiperSlide>
@@ -68,7 +68,7 @@ const HomeSlider2 = () => {
             alt="Slider 4"
             className="w-full h-full object-cover"
           />
-          <div className="flex bg-black/5 absolute top-0 left-0 w-full h-full items-end justify-center pb-10">
+          <div className="flex  absolute top-0 left-0 w-full h-full items-end justify-center pb-10">
             Advanced healthcare facility at your doorstep.
           </div>
         </SwiperSlide>
