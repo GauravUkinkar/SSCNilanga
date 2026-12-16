@@ -26,7 +26,7 @@ const Features = () => {
       <div className="parent py-4 bg-[var(--accentLight)]">
         <div className="container !max-w-[1000px] flex flex-col lg:flex-row-reverse ">
           <div className="w-full flex flex-col justify-center items-center">
-            <Image src="/feature1.png" alt="About" width={500} height={400} />
+            <Image src="/feature1.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover"/>
           </div>
           <div className="w-full flex flex-col justify-center items-start gap-2">
             <h2 className="text-2xl font-bold">प्रशस्त आणि सुरक्षित</h2>
@@ -60,7 +60,7 @@ const Features = () => {
       <div className="parent py-4 ">
         <div className="container !max-w-[1000px] flex flex-col lg:flex-row  gap-8">
           <div className="w-full flex flex-col justify-center items-center">
-            <Image src="/feature2.jpg" alt="About" width={500} height={400} />
+            <Image src="/feature2.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover"/>
           </div>
           <div className="w-full flex flex-col justify-center items-center">
             <div className="flex flex-col justify-center items-start gap-2">
@@ -97,43 +97,49 @@ const Features = () => {
         </div>
       </div>
 
-      <div className="parent py-4 bg-[var(--accentLight)]">
-        <div className="container !max-w-[1000px] flex flex-col lg:flex-row-reverse ">
-          <div className="w-full flex flex-col justify-center items-center">
-            <Image src="/feature3.jpg" alt="About" width={500} height={400} />
-          </div>
-          <div className="w-full flex flex-col justify-center items-start gap-2">
-            <h2 className="text-2xl font-bold">
-              {" "}
-              गृहस्थांसाठी अत्याधुनिक व आरामदायी सुविधा{" "}
-            </h2>
-            <ul>
-              <li>
-                {" "}
-                भूमिगत पद्धतीने नियमित व अखंडितपणे वीज, सांडपाणी विल्हेवाट, पाणी
-                व एलपीजी पुरवठा{" "}
-              </li>
-              <li> हायस्पीड WIFI आणि ब्रॉडबँड सुविधा</li>
-              <li> रेनवॉटर हार्वेस्टिंग </li>
-              <li> आपत्ती व्यवस्थापन आणि भूकंपरोधक व्यवस्थेने सुसज्ज </li>
-            </ul>
-            <button
-              type="button"
-              className="btn"
-              onClick={() =>
-                window.dispatchEvent(new Event("openMarathiPopup"))
-              }
-            >
-              आमचे सहकारी
-            </button>
-          </div>
-        </div>
-      </div>
+<div className="parent py-6 bg-[var(--accentLight)]">
+  <div className="mx-auto max-w-[1000px] px-4 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+
+    {/* Content - Left side */}
+    <div className="min-w-0 flex flex-col justify-center items-start gap-3 order-2 lg:order-1">
+      <h2 className="text-2xl font-bold">
+        गृहस्थांसाठी अत्याधुनिक व आरामदायी सुविधा
+      </h2>
+
+      <ul className="space-y-3">
+        <li>भूमिगत पद्धतीने नियमित व अखंडितपणे वीज, सांडपाणी विल्हेवाट, पाणी व एलपीजी पुरवठा</li>
+        <li>हायस्पीड WIFI आणि ब्रॉडबँड सुविधा</li>
+        <li>रेनवॉटर हार्वेस्टिंग</li>
+        <li>आपत्ती व्यवस्थापन आणि भूकंपरोधक व्यवस्थेने सुसज्ज</li>
+      </ul>
+
+      <button
+        type="button"
+        className="btn"
+        onClick={() => window.dispatchEvent(new Event("openMarathiPopup"))}
+      >
+        आमचे सहकारी
+      </button>
+    </div>
+
+    {/* Image - Right side */}
+    <div className="min-w-0 order-1 lg:order-2">
+      <Image
+        src="/feature3.jpg"
+        alt="About"
+        width={500}
+        height={400}
+        className="block w-full h-auto rounded-2xl object-cover"
+      />
+    </div>
+
+  </div>
+</div>
 
       <div className="parent py-4 ">
         <div className="container !max-w-[1000px] flex flex-col lg:flex-row gap-8 ">
           <div className="w-full flex flex-col justify-center items-center">
-            <Image src="/feature4.jpg" alt="About" width={500} height={400} />
+            <Image src="/feature4.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover"/>
           </div>
           <div className="w-full flex flex-col justify-center items-start gap-2">
             <h2 className="text-2xl font-bold"> आऊटडोअर क्रीडा मैदान</h2>
@@ -163,7 +169,7 @@ const Features = () => {
       <div className="parent py-4 bg-[var(--accentLight)]">
         <div className="container !max-w-[1000px] flex flex-col lg:flex-row-reverse ">
           <div className="w-full flex flex-col justify-center items-center">
-            <Image src="/feature5.jpg" alt="About" width={500} height={400} />
+            <Image src="/feature5.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover"/>
           </div>
           <div className="w-full flex flex-col justify-center items-start gap-2">
             <h2 className="text-2xl font-bold"> इनडोअर क्रीडा मैदान </h2>
@@ -193,7 +199,7 @@ const Features = () => {
       <div className="parent py-4 ">
         <div className="container !max-w-[1000px] flex flex-col lg:flex-row  gap-8">
           <div className="w-full flex flex-col justify-center items-center">
-            <Image src="/feature6.jpg" alt="About" width={500} height={400} />
+            <Image src="/feature6.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover"/>
           </div>
           <div className="w-full flex flex-col justify-center items-start gap-2">
             <h2 className="text-2xl font-bold">ब्राईट फ्युचर ग्यारंटीड </h2>
@@ -231,7 +237,7 @@ const Features = () => {
       <div className="parent py-4 bg-[var(--accentLight)]">
         <div className="container !max-w-[1000px] flex flex-col lg:flex-row-reverse ">
           <div className="w-full flex flex-col justify-center items-center">
-            <Image src="/feature7.jpg" alt="About" width={500} height={400} />
+            <Image src="/feature7.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover"/>
           </div>
           <div className="w-full flex flex-col justify-center items-start gap-2">
             <h2 className="text-2xl font-bold">
