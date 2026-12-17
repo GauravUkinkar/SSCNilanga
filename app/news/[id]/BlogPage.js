@@ -63,10 +63,10 @@ const BlogPage = () => {
       <HeaderMarthi />
 
       {!loading && data?.data && (
-        <div className="min-h-[1000px] parent py-[90px]">
+        <div className="min-h-[1000px] pt-40 parent py-[90px]">
           <div className="container">
             {data.data.featuredImage && (
-              <div className="w-full rounded-2xl overflow-hidden bg-red-600 aspect-[1600/691] relative">
+              <div className="w-full rounded-2xl overflow-hidden  aspect-[1600/691] relative">
                 <Image
                   src={data.data.featuredImage}
                   alt={data.data.title || "Smart City Nilanga Blog Image"}

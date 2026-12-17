@@ -21,7 +21,7 @@ const About = () => {
             <Image src="/about1.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover"/>
           </div>
           <div className="w-full flex flex-col justify-center items-center">
-            <p className="content-p">
+            <p className="content-p !text-center">
               Shri. Swami Samarth Smart City – Nilanga” is India’s first planned Smart City in rural area. It is an Integrated Township being developed by M/s NVM Infratech Pvt. Ltd., a pioneer in developing sustainable, secure and smart cities to transform the lives of the people residing in developing cities and rural towns across India.
             </p>
           </div>
@@ -35,7 +35,7 @@ const About = () => {
             <Image src="/about2.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover"/>
           </div>
           <div className="w-full flex flex-col justify-center items-center">
-            <p className="content-p">
+            <p className="content-p !text-center">
               Built across more than 50 acres of land, “Shri. Swami Samarth Smart City – Nilanga” is being developed in the city of Nilanga in Latur district of Maharashtra. The city is coming up in the high growth corridor of the area and is having direct access to National Highway NH 752K. The Smart City is approximately 5 kms from the Nilanga Bus station.
               <br />
 
@@ -53,7 +53,7 @@ const About = () => {
             <Image src="/about3.jpg" alt="About" width={500} height={400} className="rounded-2xl object-cover"/>
           </div>
           <div className="w-full flex flex-col justify-center items-center">
-            <p className="content-p">
+            <p className="content-p !text-center">
 
               This city will enable residents to enjoy a high standard of living for themselves and their families in an eco-friendly environment with lots of greenery and open spaces to live as close as possible to mother nature.
               <br />

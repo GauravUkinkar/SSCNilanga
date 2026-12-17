@@ -13,8 +13,8 @@ const TermsAndCondition = () => {
             <LangaugeToggle />
             <div>
                 <div className="parent">
-                    <div className="container">
-                        <h1 className="pt-20 text-[#BC060C] font-[900] text-[38px] py-1">
+                    <div className="container flex-coloumn py-10">
+                        <h1 className="pt-30 text-[#BC060C] font-[900] text-[38px] py-1">
                             Terms and Conditions
                         </h1>
 
@@ -247,7 +247,7 @@ const TermsAndCondition = () => {
                             <li>exclude any of our or your liabilities that may not be excluded under applicable law.</li>
                         </ul>
 
-                        <p className="text-[#949494]">
+                        <p className="text-[#949494] pb-10">
                             The limitations and prohibitions of liability set in this Section
                             and elsewhere in this disclaimer: (a) are subject to the preceding
                             paragraph; and (b) govern all liabilities arising under the

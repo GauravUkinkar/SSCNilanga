@@ -33,180 +33,231 @@ const Footer = () => {
   ];
 
   return (
-    <>
-      <div className="parent bg-[var(--accent2)]">
-        <div className="container !max-w-[1400px]">
+    <footer className="parent bg-[var(--accent2)] text-white">
+      <div className="container !max-w-[1400px]">
 
-          {/* First Row */}
-          <div className="flex-col flex justify-center items-center py-8 lg:flex lg:justify-between">
+        {/* First Row - Company Name and Social Icons */}
+        <div className="flex flex-col items-center justify-center pt-7 pb-12 text-center">
 
-            <div className="flex items-center mb-4 justify-center gap-4 lg:items-start -center">
+          <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-white">
+            Shri Swami Samarth Smart City, Nilanga
+          </h2>
 
-              <h2 className="text-2xl font-bold text-[var(--white)] lg:text-3xl">
-                Shri Swami Samarth Smart City,Nilanga
-              </h2>
-            </div>
+          <div className="flex justify-center items-center gap-4 mt-4">
+            {Links.map((item, index) => (
+              <Link
+                key={index}
+                href={item.Link}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Social media ${index + 1}`}
+                className="flex items-center justify-center border-2 text-xl bg-white rounded-full h-10 w-10 transition-all duration-300 hover:-translate-y-1 hover:scale-110 hover:text-white hover:shadow-lg"
+                style={{
+                  borderColor: item.color,
+                  color: item.color,
+                }}
+                onMouseEnter={(e) => {
+                  e.currentTarget.style.backgroundColor = item.color;
+                  e.currentTarget.style.color = "#ffffff";
+                }}
+                onMouseLeave={(e) => {
+                  e.currentTarget.style.backgroundColor = "#ffffff";
+                  e.currentTarget.style.color = item.color;
+                }}
+              >
+                {item.icon}
+              </Link>
+            ))}
+          </div>
+        </div>
 
-            {/* Social Media Icons */}
-            <div className="flex gap-4">
-              {Links.map((item, index) => (
-                <Link
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  key={index}
-                  href={item.Link}
-                  className="
-                    flex items-center justify-center
-                    border-2 text-xl
-                    bg-white
-                    aspect-square rounded-full
-                    h-[40px] w-[40px]
-                    transition-all duration-300 ease-in-out
-                    hover:-translate-y-2
-                    hover:scale-110
-                    hover:text-white
-                    hover:shadow-lg
-                    active:scale-95
-                  "
-                  style={{
-                    borderColor: item.color,
-                    color: item.color,
-                    "--social-color": item.color,
-                  }}
-                  onMouseEnter={(e) => {
-                    e.currentTarget.style.backgroundColor = item.color;
-                    e.currentTarget.style.color = "#ffffff";
-                  }}
-                  onMouseLeave={(e) => {
-                    e.currentTarget.style.backgroundColor = "#ffffff";
-                    e.currentTarget.style.color = item.color;
-                  }}
-                >
-                  {item.icon}
-                </Link>
-              ))}
-            </div>
+        {/* Second Row - Contact and Office Details */}
+        <div
+          className="
+            grid grid-cols-1
+            sm:grid-cols-2
+            lg:grid-cols-[1.15fr_1fr_1fr_1.15fr]
+            w-full text-white
+            px-3 sm:px-4 pb-6
+          "
+        >
+
+          {/* Contact Details */}
+          <div
+            className="
+              flex flex-col items-center justify-center
+              gap-4 py-6
+              border-b border-gray-400
+              sm:border-r sm:border-b-0
+              lg:items-start lg:pl-4
+            "
+          >
+            <Link
+              href="tel:+917050705078"
+              className="flex items-center gap-2 text-sm"
+            >
+              <span className="flex items-center justify-center border rounded-full h-[30px] w-[30px] text-lg shrink-0">
+                <IoCall />
+              </span>
+              7050705078
+            </Link>
+
+            <Link
+              href="mailto:info@smartcitynilanga.com"
+              className="flex items-center gap-2 text-sm"
+            >
+              <span className="flex items-center justify-center border rounded-full h-[30px] w-[30px] text-lg shrink-0">
+                <IoMailOpenOutline />
+              </span>
+              info@smartcitynilanga.com
+            </Link>
           </div>
 
-          {/* Second Row */}
-          <div className="w-full grid grid-cols-1 lg:grid-cols-4 gap-6 py-8 px-4 bg-[var(--accent2)] text-white">
+          {/* Site Office */}
+          <Link
+            href="https://maps.app.goo.gl/qnWYgxwf2sYhBaNJ6"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="
+              flex flex-col items-center justify-center
+              text-center gap-2 py-6 px-4
+              border-b border-gray-400
+              sm:border-b-0
+              lg:border-r
+            "
+          >
+            <h2 className="text-xl font-bold">
+              Site Office
+            </h2>
 
-            {/* Contact */}
-            <div className="footer-col flex flex-col gap-4 w-full lg:items-start items-center border-r-0 lg:border-r-1 border-gray-300">
+            <h3 className="text-lg font-bold text-[#f79b1c]">
+              Nilanga
+            </h3>
 
-              <Link
-                href={"tel:+917050705078"}
-                className="flex items-center text-white gap-2"
-                style={{ fontSize: "14px" }}
-              >
-                <div className="icon border text-lg aspect-square rounded-full h-[30px] flex items-center justify-center">
-                  <IoCall />
-                </div>
-                7050705078
-              </Link>
+            <p className="text-sm leading-6">
+              Shree Swami Samarth Smart City Nilanga,
+              Latur- 413521
+            </p>
+          </Link>
 
-              <Link
-                href={"mailto:info@smartcitynilanga.com"}
-                className="flex items-center text-white gap-2"
-                style={{ fontSize: "14px" }}
-              >
-                <div className="icon border text-lg aspect-square rounded-full h-[30px] flex items-center justify-center">
-                  <IoMailOpenOutline />
-                </div>
-                info@smartcitynilanga.com
-              </Link>
-            </div>
+          {/* Branch Office */}
+          <Link
+            href="https://maps.app.goo.gl/QuQuMunxpbsLfWV47"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="
+              flex flex-col items-center justify-center
+              text-center gap-2 py-6 px-4
+              border-b border-gray-400
+              sm:border-r sm:border-b-0
+              lg:border-r
+            "
+          >
+            <h2 className="text-xl font-bold">
+              Branch Office
+            </h2>
 
-            {/* Site Office */}
+            <h3 className="text-lg font-bold text-[#f79b1c]">
+              Latur
+            </h3>
+
+            <p className="text-sm leading-6">
+              Office no. 9/10, Ishaan Square,
+              Baarshi Ring Road, Latur- 413521
+            </p>
+          </Link>
+
+          {/* Head Office and Logo */}
+          <div
+            className="
+              flex flex-col
+              items-center justify-center
+              gap-4 py-6 px-3
+              lg:flex-row
+            "
+          >
             <Link
-              href="https://maps.app.goo.gl/8U4wMYC5hdDzdhTL9"
+              href="https://maps.app.goo.gl/gBMkN1fby53vQSVE6"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-col footer-col gap-2 w-full border-r-0 lg:border-r-1 border-gray-300"
+              className="
+                flex flex-col items-center
+                text-center gap-2
+                flex-1 w-full
+              "
             >
-              <h2 className="text-xl font-[700] text-white text-center">
-                Site Office
+              <h2 className="text-xl font-bold">
+                Head Office
               </h2>
 
-              <h3 className="text-lg font-[700] text-[#f79b1c] text-center">
-                Nilanga
+              <h3 className="text-lg font-bold text-[#f79b1c]">
+                Pune
               </h3>
 
-              <p className="text-white text-center">
-                Shree Swami Samarth Smart City Nilanga, Latur- 413521
+              <p className="text-sm leading-6">
+                1016, Nyati Empress, Viman Nagar,
+                Pune- 411014
               </p>
             </Link>
 
-            {/* Branch Office */}
+            {/* NVM Logo */}
             <Link
-              href="https://maps.app.goo.gl/QuQuMunxpbsLfWV47"
+              href="https://nvminfratech.com/"
               target="_blank"
               rel="noopener noreferrer"
-              className="flex flex-col footer-col gap-2 w-full border-r-0 lg:border-r-1 border-gray-300"
+              className="
+                flex items-center justify-center
+                bg-white rounded-lg p-2
+                w-[100px] h-[100px]
+                lg:w-[100px] lg:h-[120px]
+                shrink-0
+              "
             >
-              <h2 className="text-xl font-[700] text-white text-center">
-                Branch Office
-              </h2>
-
-              <h3 className="text-lg font-[700] text-[#f79b1c] text-center">
-                Latur
-              </h3>
-
-              <p className="text-white text-center">
-                Office no. 9/10, Ishaan Square, Baarshi Ring Road, Latur -413521
-              </p>
-            </Link>
-
-            {/* Head Office */}
-            <div className="flex footer-col gap-2 w-full lg:flex-row flex-col items-center lg:items-start justify-between">
-
-              <Link
-                href="https://maps.app.goo.gl/gBMkN1fby53vQSVE6"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex flex-col gap-2"
-              >
-                <h2 className="text-xl font-[700] text-white text-center">
-                  Head Office
-                </h2>
-
-                <h3 className="text-lg font-[700] text-[#f79b1c] text-center">
-                  Pune
-                </h3>
-
-                <p className="text-white text-center">
-                  1016, Nyati Empress, Viman Nagar, Pune- 411014
-                </p>
-              </Link>
-
-              <Link
-                href="https://nvminfratech.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex w-[100px] aspect-square bg-white rounded-md !h-full items-center justify-center relative"
-              >
-                <Image
-                  src={"/nvm logo.png"}
-                  alt="NVM Infratech logo"
-                  fill
-                  className="w-full h-full object-contain"
-                />
-              </Link>
-            </div>
-          </div>
-
-          {/* Third Row */}
-          <div className="flex items-center justify-between py-4 mt-4 text-xs w-full text-white border-t-1">
-            <p>©Copyrights reserved</p>
-
-            <Link href="/termsandcondition">
-              <p>Terms & Conditions</p>
+              <Image
+                src="/nvm logo.png"
+                alt="NVM Infratech logo"
+                width={150}
+                height={110}
+                className="w-full h-full object-contain"
+              />
             </Link>
           </div>
 
         </div>
+
+        {/* Third Row - Copyright and Links */}
+        <div
+          className="
+            flex flex-col sm:flex-row
+            items-center justify-between
+            gap-4 py-4 px-3
+            mt-1 text-xs text-white
+            border-t border-gray-400
+          "
+        >
+          <p className="text-center">
+            ©Copyrights reserved
+          </p>
+
+          <div className="flex flex-wrap items-center justify-center gap-6">
+            <Link
+              href="/termsandcondition"
+              className="transition-colors hover:text-[#f79b1c]"
+            >
+              Terms & Conditions
+            </Link>
+
+            <Link
+              href="/privacy-policy"
+              className="transition-colors hover:text-[#f79b1c]"
+            >
+              Privacy Policy
+            </Link>
+          </div>
+        </div>
+
       </div>
-    </>
+    </footer>
   );
 };
 

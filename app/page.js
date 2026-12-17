@@ -7,12 +7,12 @@ import Image from "next/image";
 
 export default function Home() {
   const data = [
-    { img: "/residential.jpg", title: "निवासी" },
-    { img: "/commercial.jpg", title: "व्यावसायिक" },
-    { img: "/school.jpg", title: "शाळा" },
-    { img: "/hospital.jpg", title: "हॉस्पिटल" },
-    { img: "/environment.jpg", title: "पर्यावरण" },
-    { img: "/economic.jpg", title: "आर्थिक विकास" },
+    { img: "/residential.jpeg", title: "निवासी" },
+    { img: "/commercial.jpeg", title: "व्यावसायिक" },
+    { img: "/school.jpeg", title: "शाळा" },
+    { img: "/hospital.jpeg", title: "हॉस्पिटल" },
+    { img: "/environment.jpeg", title: "पर्यावरण" },
+    { img: "/economic.jpeg", title: "आर्थिक विकास" },
   ];
 
   return (
@@ -40,6 +40,7 @@ export default function Home() {
                 alt={item.title}
                 width={400}
                 height={350}
+                className="rounded-xl"
               />
 
               <h3 className="text-2xl mb-4  mt-1 font-[600] capitalize text-[var(--accent)]">{item.title}</h3>

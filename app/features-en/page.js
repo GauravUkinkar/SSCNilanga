@@ -8,104 +8,6 @@ import HomeSlider2 from "@/components/HomeSlider2";
 import Image from "next/image";
 import React from "react";
 
-const features = [
-  {
-    title: "Spacious and secure",
-    image: "/feature1.jpg",
-    reverse: true,
-    background: true,
-    points: [
-      "First Smart City of Rural India",
-      "Grand 50-acres project with All-Inclusive Facilities",
-      "High-quality cemented roads furnished with greenery",
-      "Gated community with monitored areas and CCTV surveillance",
-      "Central command center",
-    ],
-  },
-  {
-    title: "Beautiful and well-planned amenities",
-    image: "/feature2.jpg",
-    reverse: false,
-    background: false,
-    points: [
-      "Beautifully landscaped gardens and open spaces",
-      "Decorated clubhouse for society events",
-      "High-quality ground and play area for children",
-      "Special provisions for senior citizens",
-      "Healthy, well-ventilated environment",
-      "Eco-friendly walking track",
-    ],
-  },
-  {
-    title: "Modern and extensive amenities for residents",
-    image: "/feature3.jpg",
-    reverse: true,
-    background: true,
-    points: [
-      "Modern and extensive amenities for residents",
-      "High-speed Wi-Fi and broadband",
-      "Rainwater harvesting",
-      "Disaster management and earthquake prevention measures",
-    ],
-  },
-  {
-    title: "Outdoor Recreation Grounds",
-    image: "/feature4.jpg",
-    reverse: false,
-    background: false,
-    points: [
-      "Football",
-      "Kabaddi",
-      "Lawn Tennis",
-      "Basketball",
-      "Gymnastics",
-      "Skating",
-      "Volleyball",
-      "Cricket",
-    ],
-  },
-  {
-    title: "Indoor Recreation",
-    image: "/feature5.jpg",
-    reverse: true,
-    background: true,
-    points: [
-      "Gymnasium",
-      "Table tennis",
-      "Badminton courts",
-      "Carrom board",
-      "Chess",
-      "Snooker/Billiards",
-      "Yoga",
-      "Swimming Pool",
-    ],
-  },
-  {
-    title: "Securing Your Bright Future",
-    image: "/feature6.jpg",
-    reverse: false,
-    background: false,
-    points: [
-      "National-level CBSE school for quality education in Nilanga",
-      "Advanced and Fully Equipped Multi-Specialty Healthcare",
-      "E-Transportation & Charging Station",
-      "First planned and integrated business centre in Nilanga",
-    ],
-  },
-  {
-    title: "City on the Rise, Economy Thriving!",
-    image: "/feature7.jpg",
-    reverse: true,
-    background: true,
-    points: [
-      "Now is the prime time to seize new economic opportunities",
-      "Anticipating significant development in the area",
-      "Business district conveniently located near the national highway",
-      "Helipad",
-    ],
-  },
-];
-
 const Features = () => {
   return (
     <>
@@ -117,64 +19,100 @@ const Features = () => {
 
       <HomeSlider2 />
 
-      {/* Features Sections */}
-      {features.map((feature, index) => (
-        <section
-          key={index}
-          className={`py-8 md:py-10 ${
-            feature.background ? "bg-[var(--accentLight)]" : "bg-white"
-          }`}
-        >
-          <div
-            className={`mx-auto grid w-full max-w-[1100px] grid-cols-1 items-center gap-6 px-5 md:gap-10 lg:grid-cols-2 lg:gap-12 ${
-              feature.reverse ? "" : ""
-            }`}
-          >
-            {/* Image */}
-            <div
-              className={`w-full min-w-0 ${
-                feature.reverse
-                  ? "order-1 lg:order-2"
-                  : "order-1 lg:order-1"
-              }`}
-            >
-              <div className="relative w-full aspect-[5/4] overflow-hidden rounded-2xl shadow-lg">
-                <Image
-                  src={feature.image}
-                  alt={feature.title}
-                  fill
-                  sizes="(max-width: 768px) 100vw, 50vw"
-                  className="object-cover"
-                />
-              </div>
-            </div>
+      {/* Feature 1 */}
+      <div className="parent py-4 bg-[var(--accentLight)]">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row-reverse gap-6">
+          <div className="w-full min-w-0 flex flex-col justify-center items-center">
+            <Image
+              src="/feature1.jpg"
+              alt="Spacious and secure"
+              width={500}
+              height={400}
+              className="block w-full max-w-[500px] h-auto rounded-2xl object-cover"
+            />
+          </div>
 
-            {/* Content */}
-            <div
-              className={`flex w-full min-w-0 flex-col items-start justify-center gap-4 ${
-                feature.reverse
-                  ? "order-2 lg:order-1"
-                  : "order-2 lg:order-2"
-              }`}
+          <div className="w-full min-w-0 px-3 flex flex-col justify-center items-center gap-2">
+            <h2 className="w-full min-w-0 text-2xl font-bold text-center break-words">
+              Spacious and secure
+            </h2>
+
+            <ul className="w-full min-w-0 !left-0 !pl-8">
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                First Smart City of Rural India
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                Grand 50-acre project with all-inclusive facilities
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                High-quality, spacious cement concrete roads with trees
+                on both sides
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                Secure and controlled single-gate entrance with CCTV
+                surveillance
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                Central control room
+              </li>
+            </ul>
+
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
             >
-              <h2 className="text-2xl font-bold text-black md:text-3xl">
-                {feature.title}
+              Partner with us
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Feature 2 */}
+      <div className="parent py-4">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row gap-8">
+          <div className="w-full min-w-0 flex flex-col justify-center items-center">
+            <Image
+              src="/feature2.jpg"
+              alt="Beautiful and well-planned amenities"
+              width={500}
+              height={400}
+              className="block w-full max-w-[500px] h-auto rounded-2xl object-cover"
+            />
+          </div>
+
+          <div className="w-full min-w-0 px-3 flex flex-col justify-center items-center">
+            <div className="w-full min-w-0 flex flex-col justify-center items-center gap-2">
+              <h2 className="w-full min-w-0 text-2xl font-bold text-center break-words">
+                Beautiful and well-planned amenities
               </h2>
 
-              <ul className="w-full list-none space-y-3 text-gray-600">
-                {feature.points.map((point, i) => (
-                  <li
-                    key={i}
-                    className="flex items-start gap-3 leading-relaxed"
-                  >
-                    <span>{point}</span>
-                  </li>
-                ))}
+              <ul className="w-full min-w-0 !left-0 !pl-8">
+                <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                  Beautifully landscaped gardens and open spaces
+                </li>
+                <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                  Well-equipped clubhouse for society events and functions
+                </li>
+                <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                  Quality playground and play area for children
+                </li>
+                <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                  Special facilities for senior citizens
+                </li>
+                <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                  Healthy environment with natural ventilation
+                </li>
+                <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                  Spacious and scenic walking track
+                </li>
               </ul>
 
               <button
                 type="button"
-                className="btn mt-2"
+                className="btn"
                 onClick={() =>
                   window.dispatchEvent(new Event("openEnglishPopup"))
                 }
@@ -183,8 +121,233 @@ const Features = () => {
               </button>
             </div>
           </div>
-        </section>
-      ))}
+        </div>
+      </div>
+
+      {/* Feature 3 */}
+      <div className="parent py-6 bg-[var(--accentLight)]">
+        <div className="mx-auto w-full max-w-[1000px] px-4 grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
+
+          {/* Content - Left side */}
+          <div className="w-full min-w-0 px-3 flex flex-col justify-center items-center gap-3 order-2 lg:order-1">
+            <h2 className="w-full min-w-0 text-2xl font-bold text-center break-words">
+              Modern and comfortable amenities for residents
+            </h2>
+
+            <ul className="w-full min-w-0 !left-0 !pl-8 space-y-3">
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                Regular and uninterrupted electricity, sewage disposal,
+                water and LPG supply through underground systems
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                High-speed Wi-Fi and broadband facilities
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                Rainwater harvesting
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                Equipped with disaster management and earthquake-resistant
+                systems
+              </li>
+            </ul>
+
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
+            >
+              Partner with us
+            </button>
+          </div>
+
+          {/* Image - Right side */}
+          <div className="w-full min-w-0 order-1 lg:order-2">
+            <Image
+              src="/feature3.jpg"
+              alt="Modern amenities"
+              width={500}
+              height={400}
+              className="block w-full h-auto rounded-2xl object-cover"
+            />
+          </div>
+        </div>
+      </div>
+
+      {/* Feature 4 */}
+      <div className="parent py-4">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row gap-8">
+          <div className="w-full min-w-0 flex flex-col justify-center items-center">
+            <Image
+              src="/feature4.jpg"
+              alt="Outdoor Recreation Grounds"
+              width={500}
+              height={400}
+              className="block w-full max-w-[500px] h-auto rounded-2xl object-cover"
+            />
+          </div>
+
+          <div className="w-full min-w-0 px-3 flex flex-col justify-center items-center gap-2">
+            <h2 className="w-full min-w-0 text-2xl font-bold text-center break-words">
+              Outdoor Recreation Grounds
+            </h2>
+
+            <ul className="w-full min-w-0 !left-0 !pl-8">
+              <li className="!w-full !text-left">Football</li>
+              <li className="!w-full !text-left">Kabaddi</li>
+              <li className="!w-full !text-left">Lawn Tennis</li>
+              <li className="!w-full !text-left">Basketball</li>
+              <li className="!w-full !text-left">Gymnastics</li>
+              <li className="!w-full !text-left">Skating</li>
+              <li className="!w-full !text-left">Volleyball</li>
+              <li className="!w-full !text-left">Cricket</li>
+            </ul>
+
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
+            >
+              Partner with us
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Feature 5 */}
+      <div className="parent py-4 bg-[var(--accentLight)]">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row-reverse gap-8">
+          <div className="w-full min-w-0 flex flex-col justify-center items-center">
+            <Image
+              src="/feature5.jpg"
+              alt="Indoor Recreation"
+              width={500}
+              height={400}
+              className="block w-full max-w-[500px] h-auto rounded-2xl object-cover"
+            />
+          </div>
+
+          <div className="w-full min-w-0 px-3 flex flex-col justify-center items-center gap-2">
+            <h2 className="w-full min-w-0 text-2xl font-bold text-center break-words">
+              Indoor Recreation Grounds
+            </h2>
+
+            <ul className="w-full min-w-0 !left-0 !pl-8">
+              <li className="!w-full !text-left">Gymnasium</li>
+              <li className="!w-full !text-left">Table Tennis</li>
+              <li className="!w-full !text-left">Badminton Courts</li>
+              <li className="!w-full !text-left">Carrom</li>
+              <li className="!w-full !text-left">Chess</li>
+              <li className="!w-full !text-left">Snooker</li>
+              <li className="!w-full !text-left">Yoga</li>
+              <li className="!w-full !text-left">Swimming Pool</li>
+            </ul>
+
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
+            >
+              Partner with us
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Feature 6 */}
+      <div className="parent py-4">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row gap-8">
+          <div className="w-full min-w-0 flex flex-col justify-center items-center">
+            <Image
+              src="/feature6.jpg"
+              alt="Securing Your Bright Future"
+              width={500}
+              height={400}
+              className="block w-full max-w-[500px] h-auto rounded-2xl object-cover"
+            />
+          </div>
+
+          <div className="w-full min-w-0 px-3 flex flex-col justify-center items-center gap-2">
+            <h2 className="w-full min-w-0 text-2xl font-bold text-center break-words">
+              Securing Your Bright Future
+            </h2>
+
+            <ul className="w-full min-w-0 !left-0 !pl-8">
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                National-level CBSE school in Nilanga for quality education
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                Advanced and fully equipped multi-specialty hospital
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                Electric transportation and charging station
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                First planned and integrated business centre in Nilanga
+              </li>
+            </ul>
+
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
+            >
+              Partner with us
+            </button>
+          </div>
+        </div>
+      </div>
+
+      {/* Feature 7 */}
+      <div className="parent py-4 bg-[var(--accentLight)]">
+        <div className="container !max-w-[1000px] flex flex-col lg:flex-row-reverse gap-8">
+          <div className="w-full min-w-0 flex flex-col justify-center items-center">
+            <Image
+              src="/feature7.jpg"
+              alt="City on the Rise, Economy Thriving"
+              width={500}
+              height={400}
+              className="block w-full max-w-[500px] h-auto rounded-2xl object-cover"
+            />
+          </div>
+
+          <div className="w-full min-w-0 px-3 flex flex-col justify-center items-center gap-2">
+            <h2 className="w-full min-w-0 text-2xl font-bold text-center break-words">
+              City on the Rise, Economy Thriving!
+            </h2>
+
+            <ul className="w-full min-w-0 !left-0 !pl-8">
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                The perfect time to seize new economic opportunities
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                An area expected to experience rapid development
+              </li>
+              <li className="!w-full !text-left [overflow-wrap:anywhere]">
+                Business district located alongside the national highway
+              </li>
+              <li className="!w-full !text-left">Helipad</li>
+            </ul>
+
+            <button
+              type="button"
+              className="btn"
+              onClick={() =>
+                window.dispatchEvent(new Event("openEnglishPopup"))
+              }
+            >
+              Partner with us
+            </button>
+          </div>
+        </div>
+      </div>
 
       <Footer />
     </>

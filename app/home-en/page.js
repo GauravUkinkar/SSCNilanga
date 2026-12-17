@@ -7,12 +7,12 @@ import Image from "next/image";
 
 export default function Home() {
   const data = [
-    { img: "/residential.jpg", title: "Residential" },
-    { img: "/commercial.jpg", title: "commercial" },
-    { img: "/school.jpg", title: "school" },
-    { img: "/hospital.jpg", title: "hospital" },
-    { img: "/environment.jpg", title: "environment" },
-    { img: "/economic.jpg", title: "economic growth" },
+    { img: "/residential.jpeg", title: "Residential" },
+    { img: "/commercial.jpeg", title: "commercial" },
+    { img: "/school.jpeg", title: "school" },
+    { img: "/hospital.jpeg", title: "hospital" },
+    { img: "/environment.jpeg", title: "environment" },
+    { img: "/economic.jpeg", title: "economic growth" },
   ];
 
   return (
@@ -32,7 +32,7 @@ export default function Home() {
               key={index}
               className=" flex flex-col items-center justify-center  "
             >
-              <Image src={item.img} alt={item.title} width={400} height={350} />
+              <Image src={item.img} alt={item.title} width={400} height={350} className="rounded-xl"/>
 
               <h3 className="text-2xl mb-4  mt-1 font-[600] capitalize text-[var(--accent)]">
                 {item.title}

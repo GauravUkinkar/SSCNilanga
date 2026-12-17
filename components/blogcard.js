@@ -11,7 +11,7 @@ const Blogcard = (props) => {
   return (
     <div className="bg-white shadow-lg rounded-2xl w-[350px] min-h-[400px] p-4 flex flex-col gap-2">
 
-      <div className="h-[200px] w-[320px] bg-red-500 rounded-lg relative overflow-hidden">
+      <div className="h-[200px] w-[320px] rounded-lg relative overflow-hidden">
         <Image
           src={props.img}
           alt={props.title || "Blog Image"}
