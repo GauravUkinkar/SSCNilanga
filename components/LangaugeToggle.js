@@ -9,9 +9,12 @@ const LangaugeToggle = () => {
   const pathname = usePathname();
 
   // Disable language toggle only on Terms & Conditions page
-  if (pathname === "/termsandcondition") {
+  if (pathname === "/termsandcondition" ||
+    pathname === "/privacypolicy"
+  ) {
     return null;
   }
+
 
   const getLanguageUrl = () => {
     // Home page

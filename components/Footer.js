@@ -248,7 +248,7 @@ const Footer = () => {
             </Link>
 
             <Link
-              href="/privacy-policy"
+              href="/privacypolicy"
               className="transition-colors hover:text-[#f79b1c]"
             >
               Privacy Policy

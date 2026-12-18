@@ -206,7 +206,7 @@ const centralbuisnessdistrcit = () => {
         <div className="container !max-w-[1000px] flex flex-col items-center text-center lg:flex-row-reverse lg:items-center lg:text-left gap-8">
           <div className="w-full min-w-0 flex justify-center items-center">
             <Image
-              src="/cbd5.jpg"
+              src="/cbd5.jpeg"
               alt="CBD"
               width={500}
               height={400}
