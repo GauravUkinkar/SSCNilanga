@@ -16,7 +16,7 @@ const HomeSliderMarathi = () => {
       text: "हो, इथे शांती आणि समृद्धी दोन्ही एकत्र नांदतात!",
     },
     {
-      image: "/SliderH1.jpeg",
+      image: "/SliderH6.jpg",
       text: "योग्य गुंतवणूक तीच जी भविष्यात परतावा देईल",
     },
     {

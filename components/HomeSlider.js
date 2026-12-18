@@ -15,7 +15,7 @@ const HomeSlider = () => {
       text: "Yes, here peace and prosperity coexist!",
     },
     {
-      image: "/SliderH1.jpeg",
+      image: "/SliderH6.jpg",
       text: "A wise investment that will yield returns in the future.",
     },
     {
